@@ -143,7 +143,7 @@ async function start() {
     let visibleCount = 0;
     for (const family of families) {
       const matching = family.genres.filter(genre => {
-        const words = [family.name, family.english, family.description, genre.id, genre.name, genre.english,
+        const words = [family.name, family.english, genre.id, genre.name, genre.english,
           genre.description, genre.origin, genre.era, ...genre.listen].join(' ').toLowerCase();
         return terms.every(term => words.includes(term));
       });
@@ -167,7 +167,7 @@ async function start() {
         item.append(link);
         list.append(item);
       }
-      group.append(summary, list);
+      group.append(summary, element('p', 'family-description', family.description), list);
       sections.push(group);
     }
     count.textContent = terms.length ? `${visibleCount} 种匹配风格` : label;
@@ -176,11 +176,13 @@ async function start() {
 
   function select(id, focus = false) {
     const genre = genres.get(id);
-    if (!genre || selected === id) return;
-    selected = id;
-    openFamilies.add(genre.family.id);
-    renderIndex();
-    renderDetail(genre, genres, tracks);
+    if (!genre) return;
+    if (selected !== id) {
+      selected = id;
+      openFamilies.add(genre.family.id);
+      renderIndex();
+      renderDetail(genre, genres, tracks);
+    }
     if (focus) detail.querySelector('h3').focus();
   }
 
