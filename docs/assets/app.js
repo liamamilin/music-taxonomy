@@ -184,10 +184,11 @@ async function start() {
     if (focus) detail.querySelector('h3').focus();
   }
 
-  select(location.hash.slice(1) || 'swing');
-  if (!selected) select('swing');
+  const initial = location.hash.slice(1);
+  select(genres.has(initial) ? initial : 'swing');
+  if (genres.has(initial)) detail.scrollIntoView({ behavior: 'instant', block: 'start' });
   search.addEventListener('input', renderIndex);
-  window.addEventListener('hashchange', () => select(location.hash.slice(1)));
+  window.addEventListener('hashchange', () => select(location.hash.slice(1) || 'swing'));
   document.querySelector('.atlas-grid').addEventListener('click', event => {
     const link = event.target.closest('a[href^="#"]');
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;

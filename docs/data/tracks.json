@@ -3,5 +3,80 @@
     "model": "Mureka V9.5",
     "candidate": 1,
     "durationSeconds": 207
+  },
+  "bebop": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 285
+  },
+  "punk-rock": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 96
+  },
+  "shoegaze": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 182
+  },
+  "deep-house": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 204
+  },
+  "detroit-techno": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 215
+  },
+  "boom-bap": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 193
+  },
+  "trap": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 80
+  },
+  "synth-pop": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 201
+  },
+  "mandopop-ballad": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 192
+  },
+  "neo-soul": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 220
+  },
+  "contemporary-rnb": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 177
+  },
+  "roots-reggae": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 184
+  },
+  "dub": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 214
+  },
+  "samba": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 111
+  },
+  "bossa-nova": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 180
   }
 }
