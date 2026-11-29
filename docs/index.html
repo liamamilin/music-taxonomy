@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ea">
+  <meta name="description" content="从流派到子风格，边听边分辨音乐中的节奏、音色与编制。">
+  <title>Music Taxonomy · 音乐风格图鉴</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="module" src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#atlas">跳到图鉴</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./" aria-label="Music Taxonomy 首页"><span class="brand-mark" aria-hidden="true"></span> Music Taxonomy</a>
+      <nav aria-label="主导航"><a href="#atlas">风格图鉴</a><a href="#method">分类方法</a><a href="https://github.com/liamamilin/music-taxonomy">GitHub ↗</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> A LISTENING ATLAS</p>
+        <h1 id="page-title">音乐风格<br>听觉图鉴<span>.</span></h1>
+        <p class="hero-summary">从流派到子风格，跟着节奏、音色和编制，听出音乐之间的亲缘与差异。</p>
+        <a class="explore" href="#atlas">探索风格 <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <canvas id="grooves" width="680" height="520"></canvas>
+        <span class="art-label">MUSIC<br>TAXONOMY</span>
+        <span class="art-coordinate">33⅓ RPM <i></i> SIDE A</span>
+      </div>
+    </section>
+    <section class="atlas wrap" id="atlas" aria-labelledby="atlas-title">
+      <div class="atlas-heading">
+        <div><h2 id="atlas-title">风格索引</h2><p id="catalog-count" class="index-caption"></p></div>
+        <div class="search-box">
+          <span class="glass" aria-hidden="true"></span>
+          <label class="visually-hidden" for="search">搜索风格、乐器或听辨特征</label>
+          <input id="search" type="search" placeholder="搜索风格或关键词" autocomplete="off">
+        </div>
+      </div>
+      <div class="atlas-grid">
+        <div id="index" class="genre-index" aria-label="流派与子风格"></div>
+        <article id="detail" class="detail" aria-label="风格详情"><p class="loading" role="status">正在装载风格目录…</p></article>
+      </div>
+      <noscript><p>请开启 JavaScript 浏览风格索引，或直接阅读<a href="./data/taxonomy.json">分类数据</a>。</p></noscript>
+    </section>
+    <section id="method" class="method wrap" aria-labelledby="method-title">
+      <h2 id="method-title">这张图怎么读</h2>
+      <div class="method-copy">
+        <p>树的路径是「音乐 → 曲风家族 → 子风格」。每个子风格有一个主要入口，方便浏览。跨流派的联系通过「相关风格」串起来，例如 Deep House 与 Neo-soul 都可以听到爵士和声的影响。</p>
+        <p>发源地、兴盛年代和听辨特征帮助你建立坐标。图鉴里的 Mureka 样曲用来突出特定的节奏、编制或制作方式。真实音乐的流派边界会重叠，也会随时间变化。</p>
+        <p class="sources"><a href="https://support.discogs.com/hc/en-us/articles/360005055213-Database-Guidelines-9-Genres-Styles">Discogs 分类</a><a href="https://musicbrainz.org/genres">MusicBrainz 术语</a><a href="https://arxiv.org/abs/1612.01840">FMA 数据集论文</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>Music Taxonomy</span><a href="https://github.com/liamamilin/music-taxonomy">查看项目源码 ↗</a></div></footer>
+</body>
+</html>
