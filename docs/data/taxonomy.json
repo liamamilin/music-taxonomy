@@ -2,7 +2,7 @@
   "sections": [
     {
       "id": "roots",
-      "name": "爵士、蓝调与灵魂乐"
+      "name": "爵士、蓝调、福音与灵魂乐"
     },
     {
       "id": "bands",
@@ -26,7 +26,15 @@
     },
     {
       "id": "traditions",
-      "name": "古典、器乐与戏曲传统"
+      "name": "欧洲古典与地方传统"
+    },
+    {
+      "id": "south-central-asia",
+      "name": "南亚与中亚传统"
+    },
+    {
+      "id": "east-southeast-asia",
+      "name": "东亚与东南亚传统"
     }
   ],
   "families": [
@@ -262,7 +270,8 @@
           ],
           "sound": [
             "keys",
-            "winds"
+            "winds",
+            "solo-voice"
           ]
         }
       ]
@@ -396,6 +405,107 @@
       ]
     },
     {
+      "id": "african-american-sacred",
+      "section": "roots",
+      "name": "非裔美国灵歌与福音乐",
+      "english": "African American Spirituals & Gospel",
+      "color": "#a2794e",
+      "description": "从灵歌的社群歌唱、巡演四重唱到教会与舞台的福音录音，听人声应答如何随编制和表演场景变化。",
+      "sources": [
+        {
+          "label": "美国国会图书馆：非裔美国福音乐",
+          "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/ritual-and-worship/african-american-gospel"
+        }
+      ],
+      "genres": [
+        {
+          "id": "african-american-spirituals",
+          "name": "非裔美国灵歌",
+          "english": "African American Spirituals",
+          "aliases": [
+            "黑人灵歌",
+            "Negro Spirituals"
+          ],
+          "entryType": "tradition",
+          "origin": "美国受奴役的非裔社群及其后代",
+          "era": "19 世纪已有收录，随后通过学校、合唱团及社群持续传承",
+          "description": "来自非裔美国社群的宗教歌唱，英语歌词常用圣经故事、祈求或盼望表达群体经验。这里聚焦无器乐伴奏的人声范例。",
+          "listen": [
+            "短领唱与群体反复应答",
+            "指向祈祷或圣经故事的歌词",
+            "合唱声音随着歌句逐步展开"
+          ],
+          "rhythm": [],
+          "sound": [
+            "group-vocals",
+            "unaccompanied-voice"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆：非裔美国灵歌",
+              "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/ritual-and-worship/spirituals/"
+            }
+          ]
+        },
+        {
+          "id": "jubilee-quartet",
+          "name": "禧年四重唱",
+          "english": "Jubilee Quartet",
+          "aliases": [
+            "Jubilee Singing",
+            "禧年四重奏"
+          ],
+          "entryType": "tradition",
+          "origin": "美国非裔院校、巡演和录音网络",
+          "era": "19 世纪末至 20 世纪上半叶发展",
+          "description": "四重唱歌手以紧密的人声编配演唱灵歌等曲目。本条聚焦早期无器乐的范例，重心在节奏咬字、声部应答与合和弦。",
+          "listen": [
+            "低音声部维持轮廓",
+            "紧密排列的多声部和声",
+            "领唱句和小组应答逐次交替"
+          ],
+          "rhythm": [],
+          "sound": [
+            "group-vocals",
+            "unaccompanied-voice"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆：非裔美国灵歌",
+              "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/ritual-and-worship/spirituals/"
+            }
+          ]
+        },
+        {
+          "id": "black-gospel",
+          "name": "非裔美国福音乐",
+          "english": "Black Gospel",
+          "aliases": [
+            "黑人福音",
+            "Gospel Music",
+            "Black Gospel Music"
+          ],
+          "entryType": "tradition",
+          "origin": "美国非裔教会、城市礼拜与录音场景",
+          "era": "20 世纪上半叶成形，之后形成多地和多代实践",
+          "description": "教会与舞台可以由主唱、唱诗班和钢琴等乐器推进。伸展的唱句、个人表达与群体应答交织在一起。",
+          "listen": [
+            "领唱即兴与唱诗班回应",
+            "钢琴或风琴和弦推进",
+            "反复唱句逐层增加音量与密度"
+          ],
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "group-vocals",
+            "solo-voice",
+            "keys"
+          ]
+        }
+      ]
+    },
+    {
       "id": "pop",
       "name": "流行音乐",
       "english": "Pop",
@@ -459,7 +569,8 @@
           "rhythm": [],
           "sound": [
             "acoustic-strings",
-            "keys"
+            "keys",
+            "solo-voice"
           ]
         },
         {
@@ -509,7 +620,8 @@
           "rhythm": [],
           "sound": [
             "keys",
-            "acoustic-strings"
+            "acoustic-strings",
+            "solo-voice"
           ],
           "parent": "cantopop",
           "sources": [
@@ -2636,6 +2748,108 @@
       ]
     },
     {
+      "id": "congolese-dance-music",
+      "section": "africa",
+      "name": "刚果伦巴与舞曲谱系",
+      "english": "Congolese Rumba & Dance Music",
+      "color": "#7f7344",
+      "description": "从两座刚果河畔城市的伦巴乐队入手，听合唱、吉他反复段及舞蹈口令怎样进入后来的舞曲制作。",
+      "sources": [
+        {
+          "label": "Afropop Worldwide：刚果音乐研究者 Lubangi Muniania 口述",
+          "url": "https://old.afropop.org/articles/the-state-of-congolese-music-2018-an-interview-with-lubangi-muniania"
+        }
+      ],
+      "genres": [
+        {
+          "id": "congolese-rumba",
+          "name": "刚果伦巴",
+          "english": "Congolese Rumba",
+          "aliases": [
+            "刚果鲁姆巴",
+            "Rumba Congolaise"
+          ],
+          "entryType": "tradition",
+          "origin": "刚果（金）金沙萨、刚果（布）布拉柴维尔等地",
+          "era": "20 世纪中叶的城市乐队和唱片场景中兴盛",
+          "description": "两岸音乐家把加勒比唱片语汇和本地旋律、歌词与舞步结合起来。中速的合唱和吉他之间的回答是许多录音的入口。",
+          "listen": [
+            "交错的电吉他短句",
+            "独唱与合唱反复应答",
+            "舒展的歌唱段及后续舞蹈段"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：刚果伦巴",
+              "url": "https://ich.unesco.org/en/RL/congolese-rumba-01711"
+            }
+          ]
+        },
+        {
+          "id": "soukous",
+          "name": "苏库斯",
+          "english": "Soukous",
+          "aliases": [
+            "苏古斯",
+            "苏库斯舞曲"
+          ],
+          "entryType": "style",
+          "origin": "刚果两岸乐队及其在东非、巴黎等地的演出网络",
+          "era": "20 世纪后半叶传播，称呼与刚果伦巴在一些语境中重叠",
+          "description": "这里聚焦用较长的 seben 舞蹈段推动的录音。几层明亮的电吉他分开走位，由贝斯和打击乐稳住持续的动感。",
+          "listen": [
+            "长时间重复并交错的电吉他",
+            "进入 seben 后更清晰的舞蹈脉冲",
+            "贝斯与打击乐让反复段持续向前"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electric-guitar"
+          ],
+          "sources": [
+            {
+              "label": "Afropop Worldwide：巴黎苏库斯现场的同期报道",
+              "url": "https://old.afropop.org/articles/best-of-the-beat-on-afropop-soukous-heyday-in-paris-1989"
+            }
+          ]
+        },
+        {
+          "id": "ndombolo",
+          "name": "恩敦博洛舞曲",
+          "english": "Ndombolo",
+          "aliases": [
+            "恩多姆博洛",
+            "Ndombolo Dance"
+          ],
+          "entryType": "style",
+          "origin": "刚果（金）金沙萨及区域舞池",
+          "era": "1990 年代后期广泛传播",
+          "description": "把快速吉他舞段、唱词与具体舞步联在一起。主持舞段的 atalaku 用口令和呼声提示乐队和舞者转换动作。",
+          "listen": [
+            "速度快、持续互锁的吉他和鼓",
+            "Atalaku 的呼喊与应答",
+            "舞步变换时反复乐句发生调整"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "group-vocals"
+          ]
+        }
+      ]
+    },
+    {
       "id": "arab-maqam",
       "section": "mena",
       "name": "阿拉伯马卡姆实践",
@@ -2665,7 +2879,8 @@
             "elastic"
           ],
           "sound": [
-            "acoustic-strings"
+            "acoustic-strings",
+            "solo-voice"
           ],
           "sources": [
             {
@@ -2781,6 +2996,111 @@
               "url": "https://catalogue.bnf.fr/ark%3A/12148/cb44438782c"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "persian-classical",
+      "section": "mena",
+      "name": "伊朗古典音乐",
+      "english": "Persian Classical Music",
+      "color": "#947054",
+      "description": "从拉迪夫的曲目传承进入达斯特加演出，再对照自由展开的声乐阿瓦兹与有拍的器乐曲式。",
+      "sources": [
+        {
+          "label": "联合国教科文组织：伊朗音乐的拉迪夫",
+          "url": "https://ich.unesco.org/en/RL/radif-of-Iranian-music-00279"
+        }
+      ],
+      "genres": [
+        {
+          "id": "persian-radif-tradition",
+          "name": "拉迪夫与达斯特加传统",
+          "english": "Radif and Dastgāh Tradition",
+          "aliases": [
+            "Radif",
+            "Dastgah",
+            "伊朗古典拉迪夫"
+          ],
+          "entryType": "tradition",
+          "origin": "伊朗的古典音乐与演出网络",
+          "era": "近代形成多个传承版本，持续由师徒与演奏实践保存",
+          "description": "拉迪夫是按达斯特加和阿瓦兹等调式组织的典范旋律素材。演奏者以学习到的曲调路线为基础，在特定乐段中即兴演奏或演唱。",
+          "listen": [
+            "曲调围绕调式骨干音展开",
+            "以声乐或弦乐呈现同一套旋律语汇",
+            "自由和有固定节拍的段落并存"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "acoustic-strings"
+          ]
+        },
+        {
+          "id": "persian-vocal-avaz",
+          "name": "伊朗声乐阿瓦兹",
+          "english": "Persian Vocal Āvāz",
+          "aliases": [
+            "Avaz",
+            "Āvāz"
+          ],
+          "entryType": "form",
+          "origin": "伊朗的达斯特加声乐演出",
+          "era": "在拉迪夫相关的演唱与录音传统中延续",
+          "description": "阿瓦兹一词也用于命名某些调式分支。本条聚焦通常按诗句展开的散拍独唱，可以由弦乐在歌句间应答。",
+          "listen": [
+            "诗句舒展在较自由的拍点上",
+            "Tahrir 一类的喉音转折与花腔",
+            "器乐在唱句间接续旋律"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "solo-voice",
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "Encyclopaedia Iranica：Āvāz 的声乐与调式用法",
+              "url": "https://www.iranicaonline.org/articles/avaz/"
+            }
+          ],
+          "parent": "persian-radif-tradition"
+        },
+        {
+          "id": "chaharmezrab",
+          "name": "恰哈尔梅兹拉布",
+          "english": "Chahārmezrāb",
+          "aliases": [
+            "Chaharmezrab",
+            "Chahar Mezrab",
+            "Čahārmeżrāb"
+          ],
+          "entryType": "form",
+          "origin": "伊朗古典器乐传统",
+          "era": "近代器乐曲目与演出传习中发展",
+          "description": "常由弹拨乐器演奏的有拍器乐段。反复的基础音型提供参照，独奏者在它周围发展较灵活的旋律变化。",
+          "listen": [
+            "连续回到同一个短拨弦音型",
+            "规则而较快的节拍",
+            "音型间插入更自由的短乐句"
+          ],
+          "rhythm": [
+            "meter-cycle"
+          ],
+          "sound": [
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "Encyclopaedia Iranica：Čahārmeżrāb 器乐曲式",
+              "url": "https://www.iranicaonline.org/articles/caharmezrab/"
+            }
+          ],
+          "parent": "persian-radif-tradition"
         }
       ]
     },
@@ -3031,8 +3351,366 @@
       ]
     },
     {
-      "id": "chinese-instrumental",
+      "id": "early-european-sacred",
       "section": "traditions",
+      "name": "欧洲早期礼仪与宗教声乐",
+      "english": "Early European Sacred Vocal Music",
+      "color": "#6c758a",
+      "description": "从单旋律礼仪圣咏进入拉丁复调声乐，比较经文吟唱、单首经文歌及弥撒常规经文的成套写作。",
+      "sources": [
+        {
+          "label": "美国国会图书馆：梵蒂冈文艺复兴音乐手稿展",
+          "url": "https://www.loc.gov/exhibits/vatican/music.html"
+        }
+      ],
+      "genres": [
+        {
+          "id": "gregorian-chant",
+          "name": "格里高利圣咏",
+          "english": "Gregorian Chant",
+          "aliases": [
+            "额我略圣咏",
+            "格列高利圣咏",
+            "Gregorian Plainchant",
+            "格里高利圣歌"
+          ],
+          "entryType": "tradition",
+          "origin": "中世纪拉丁教会及后继演唱传统",
+          "era": "中世纪礼仪曲目成形，手稿传布并在后世延续",
+          "description": "拉丁语礼仪单旋律歌唱。范例聚焦无器乐支撑的齐唱或领唱应答，歌词的发音与句法会改变乐句停连。",
+          "listen": [
+            "歌者共享同一条旋律",
+            "拉丁语经文支撑句法",
+            "连续的装饰音与无器乐的人声"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "unaccompanied-voice",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆：10 至 16 世纪礼仪圣咏手稿",
+              "url": "https://www.loc.gov/collections/tenth-to-sixteenth-century-liturgical-chants/about-this-collection/"
+            }
+          ]
+        },
+        {
+          "id": "renaissance-sacred-motet",
+          "name": "文艺复兴复调经文歌",
+          "english": "Renaissance Sacred Motet",
+          "aliases": [
+            "拉丁宗教经文歌",
+            "Renaissance Motet",
+            "复调经文歌"
+          ],
+          "entryType": "form",
+          "origin": "欧洲各地礼仪与教会合唱场景",
+          "era": "约 15 至 16 世纪有广泛创作",
+          "description": "本条聚焦以无伴奏合唱呈现的文艺复兴拉丁宗教经文歌。声部可以互相模仿，也可以同时发声，强调某个经文字句。",
+          "listen": [
+            "短旋律依次在多个声部进入",
+            "复调和较齐整的段落交替",
+            "经文句子的长度影响音乐段落"
+          ],
+          "rhythm": [],
+          "sound": [
+            "group-vocals",
+            "unaccompanied-voice"
+          ]
+        },
+        {
+          "id": "renaissance-polyphonic-mass",
+          "name": "文艺复兴复调弥撒曲",
+          "english": "Renaissance Polyphonic Mass",
+          "aliases": [
+            "文艺复兴弥撒",
+            "Polyphonic Mass",
+            "复调弥撒套曲"
+          ],
+          "entryType": "form",
+          "origin": "欧洲文艺复兴时期的天主教礼仪、宫廷与教会合唱",
+          "era": "约 15 至 16 世纪有广泛创作",
+          "description": "为弥撒常规经文安排成套复调音乐。相同的旋律材料可以在不同经文段落回返。本条以无伴奏合唱为听例。",
+          "listen": [
+            "从 Kyrie 到 Agnus Dei 的多段结构",
+            "歌词长度不同造成织体变化",
+            "跨段回来的底层旋律或动机"
+          ],
+          "rhythm": [],
+          "sound": [
+            "group-vocals",
+            "unaccompanied-voice"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆：帕莱斯特里纳《马尔切洛教皇弥撒曲》录音档案",
+              "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Palestrina_Di-Grazia-and-Owens.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hindustani",
+      "section": "south-central-asia",
+      "name": "北印度拉格声乐",
+      "english": "Hindustani Vocal Traditions",
+      "color": "#9a6c48",
+      "description": "以拉格的旋律规范和塔拉的循环节奏为参照，比较几种不同的声乐传统。",
+      "sources": [
+        {
+          "label": "Darbar 音乐节：北印度古典声乐演出格式",
+          "url": "https://darbar.org/performance-format-for-hindustani-classical-vocals-elements-of-a-classical-recital/"
+        },
+        {
+          "label": "Darbar 音乐节：图姆里与轻古典声乐",
+          "url": "https://darbar.org/an-introduction-to-light-classical-thumri-dadra-and-other-styles/"
+        }
+      ],
+      "genres": [
+        {
+          "id": "dhrupad",
+          "name": "德鲁帕德",
+          "english": "Dhrupad",
+          "aliases": [
+            "德鲁帕德唱法",
+            "达鲁帕德"
+          ],
+          "origin": "北印度",
+          "era": "至迟在 16 世纪形成重要传统",
+          "description": "一个完整呈现往往从展开拉格的无固定拍引子进入有节奏的作曲段。厚实的鼓音和持续音让人声线条格外清楚。",
+          "listen": [
+            "慢慢展开的 alap",
+            "Tanpura 持续音",
+            "有拍段中的 pakhawaj 双面鼓"
+          ],
+          "entryType": "form",
+          "rhythm": [
+            "elastic",
+            "meter-cycle"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion",
+            "solo-voice"
+          ]
+        },
+        {
+          "id": "khayal",
+          "name": "卡雅尔",
+          "english": "Khayal",
+          "aliases": [
+            "卡亚尔",
+            "Khyāl",
+            "Khyal"
+          ],
+          "origin": "北印度",
+          "era": "18 世纪发展成重要声乐形式",
+          "description": "围绕预作的短歌曲扩展旋律和节奏，即兴的速度、组合和弹性突出。一个演出可以先慢后快。",
+          "listen": [
+            "变形并回到短小固定唱句",
+            "塔布拉鼓提示循环落点",
+            "快速旋律跑句与滑音"
+          ],
+          "entryType": "form",
+          "rhythm": [
+            "elastic",
+            "meter-cycle"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion",
+            "solo-voice"
+          ]
+        },
+        {
+          "id": "thumri",
+          "name": "图姆里",
+          "english": "Thumri",
+          "aliases": [
+            "图姆丽",
+            "Thumrī"
+          ],
+          "origin": "北印度，勒克瑙与瓦拉纳西等地",
+          "era": "19 世纪以来广泛发展",
+          "description": "轻古典声乐强调歌词的情感和语义。演唱者会对同一句词反复换重音、速度和装饰，旋律可灵活处理相近的拉格语汇。",
+          "listen": [
+            "同一句词的多次演绎",
+            "以装饰音和滑音塑造语气",
+            "伴奏对唱句作出回应"
+          ],
+          "entryType": "form",
+          "rhythm": [
+            "elastic",
+            "meter-cycle"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion",
+            "solo-voice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carnatic",
+      "section": "south-central-asia",
+      "name": "南印度卡纳提克音乐",
+      "english": "Carnatic Music",
+      "color": "#a0794d",
+      "description": "以音乐会中的两种形式进入卡纳提克传统，比较成曲框架与展开即兴的方式。",
+      "sources": [
+        {
+          "label": "Darbar 音乐节：南印度卡纳提克音乐导论",
+          "url": "https://darbar.org/an-introduction-to-carnatic-music-south-indias-classical-tradition/"
+        },
+        {
+          "label": "印度 IGNOU：卡纳提克音乐技术术语",
+          "url": "https://egyankosh.ac.in/bitstream/123456789/47417/1/Unit-3.pdf"
+        }
+      ],
+      "genres": [
+        {
+          "id": "carnatic-kriti",
+          "name": "克里蒂",
+          "english": "Carnatic Kriti",
+          "aliases": [
+            "克里提",
+            "Krithi",
+            "Kṛti"
+          ],
+          "entryType": "form",
+          "origin": "南印度",
+          "era": "18–19 世纪重要曲目成形，此后持续创作",
+          "description": "卡纳提克音乐会的核心作曲形式之一。许多作品通过 pallavi、anupallavi 和 caraṇam 展开，歌者可在必要处变奏或即兴。",
+          "listen": [
+            "成曲段落和开头旋律的回返",
+            "Gamaka 装饰音显示拉格身份",
+            "小提琴应答与 mridangam 的节拍配合"
+          ],
+          "rhythm": [
+            "meter-cycle"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion"
+          ]
+        },
+        {
+          "id": "carnatic-rtp",
+          "name": "拉格姆·塔纳姆·帕拉维",
+          "english": "Rāgam Tānam Pallavi",
+          "aliases": [
+            "RTP",
+            "Ragam Tanam Pallavi",
+            "拉格·塔南·帕拉维"
+          ],
+          "entryType": "form",
+          "origin": "南印度音乐会传统",
+          "era": "19 世纪以来为重要的即兴形式",
+          "description": "先展开无固定节拍的拉格，再以有内在脉冲的 tānam 推进，最后以有 tāla 的短旋律和词句为骨架变化。",
+          "listen": [
+            "第一段疏展且没有固定拍",
+            "Tānam 的脉冲推进",
+            "最后一段围绕短句作节奏和旋律变化"
+          ],
+          "rhythm": [
+            "elastic",
+            "meter-cycle"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "central-asian-maqom",
+      "section": "south-central-asia",
+      "name": "中亚马卡姆与木卡姆套曲",
+      "english": "Central Asian Maqom & Muqam",
+      "color": "#8d7850",
+      "description": "对照布哈拉一带的沙什马卡姆与新疆维吾尔十二木卡姆，关注套曲、诗歌和表演场景的不同组织方式。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "shashmaqom",
+          "name": "沙什马卡姆",
+          "english": "Shashmaqom",
+          "aliases": [
+            "Shash Maqom",
+            "六套马卡姆",
+            "Шашмақом"
+          ],
+          "entryType": "tradition",
+          "origin": "乌兹别克斯坦、塔吉克斯坦，布哈拉是重要中心之一",
+          "era": "在中亚城市长期发展，沿当地师承延续",
+          "description": "声乐与器乐曲段按不同旋律体系组成套曲，伴随诗歌表演。编制可含多种琉特、弓弦和手鼓。",
+          "listen": [
+            "独立的器乐和声乐段连续展开",
+            "器乐音型围绕主唱或主体旋律",
+            "手鼓标记的节拍循环"
+          ],
+          "rhythm": [
+            "meter-cycle"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：沙什马卡姆音乐",
+              "url": "https://ich.unesco.org/en/RL/shashmaqom-music-00089"
+            }
+          ]
+        },
+        {
+          "id": "uyghur-twelve-muqam",
+          "name": "维吾尔十二木卡姆",
+          "english": "Uyghur Twelve Muqam",
+          "aliases": [
+            "十二木卡姆",
+            "On Ikki Muqam",
+            "Twelve Muqams"
+          ],
+          "entryType": "tradition",
+          "origin": "中国新疆，喀什等地是重要传承场景",
+          "era": "长期传承，20 世纪形成系统的录音和整理",
+          "description": "新疆维吾尔木卡姆中的一支，由十二套大型音乐组成。套曲把器乐、诗歌唱段和具有舞蹈节奏的段落安排在一起。",
+          "listen": [
+            "套曲中歌唱与器乐相互衔接",
+            "弹拨弦乐反复渲染旋律与节奏",
+            "后续舞蹈段的节奏推动"
+          ],
+          "rhythm": [
+            "meter-cycle"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "中国非遗数字博物馆：新疆维吾尔木卡姆艺术（十二木卡姆）",
+              "url": "https://www.ihchina.cn/project_details/12595/"
+            },
+            {
+              "label": "联合国教科文组织：新疆维吾尔木卡姆艺术",
+              "url": "https://ich.unesco.org/en/RL/uyghur-muqam-of-xinjiang-00109"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinese-instrumental",
+      "section": "east-southeast-asia",
       "name": "中国传统器乐",
       "english": "Chinese Instrumental Traditions",
       "color": "#75834d",
@@ -3131,7 +3809,7 @@
     },
     {
       "id": "chinese-opera",
-      "section": "traditions",
+      "section": "east-southeast-asia",
       "name": "中国戏曲",
       "english": "Chinese Opera Traditions",
       "color": "#aa5754",
@@ -3240,180 +3918,8 @@
       ]
     },
     {
-      "id": "hindustani",
-      "section": "traditions",
-      "name": "北印度拉格声乐",
-      "english": "Hindustani Vocal Traditions",
-      "color": "#9a6c48",
-      "description": "以拉格的旋律规范和塔拉的循环节奏为参照，比较几种不同的声乐传统。",
-      "sources": [
-        {
-          "label": "Darbar 音乐节：北印度古典声乐演出格式",
-          "url": "https://darbar.org/performance-format-for-hindustani-classical-vocals-elements-of-a-classical-recital/"
-        },
-        {
-          "label": "Darbar 音乐节：图姆里与轻古典声乐",
-          "url": "https://darbar.org/an-introduction-to-light-classical-thumri-dadra-and-other-styles/"
-        }
-      ],
-      "genres": [
-        {
-          "id": "dhrupad",
-          "name": "德鲁帕德",
-          "english": "Dhrupad",
-          "aliases": [
-            "德鲁帕德唱法",
-            "达鲁帕德"
-          ],
-          "origin": "北印度",
-          "era": "至迟在 16 世纪形成重要传统",
-          "description": "一个完整呈现往往从展开拉格的无固定拍引子进入有节奏的作曲段。厚实的鼓音和持续音让人声线条格外清楚。",
-          "listen": [
-            "慢慢展开的 alap",
-            "Tanpura 持续音",
-            "有拍段中的 pakhawaj 双面鼓"
-          ],
-          "entryType": "form",
-          "rhythm": [
-            "elastic",
-            "meter-cycle"
-          ],
-          "sound": [
-            "acoustic-strings",
-            "hand-percussion"
-          ]
-        },
-        {
-          "id": "khayal",
-          "name": "卡雅尔",
-          "english": "Khayal",
-          "aliases": [
-            "卡亚尔",
-            "Khyāl",
-            "Khyal"
-          ],
-          "origin": "北印度",
-          "era": "18 世纪发展成重要声乐形式",
-          "description": "围绕预作的短歌曲扩展旋律和节奏，即兴的速度、组合和弹性突出。一个演出可以先慢后快。",
-          "listen": [
-            "变形并回到短小固定唱句",
-            "塔布拉鼓提示循环落点",
-            "快速旋律跑句与滑音"
-          ],
-          "entryType": "form",
-          "rhythm": [
-            "elastic",
-            "meter-cycle"
-          ],
-          "sound": [
-            "acoustic-strings",
-            "hand-percussion"
-          ]
-        },
-        {
-          "id": "thumri",
-          "name": "图姆里",
-          "english": "Thumri",
-          "aliases": [
-            "图姆丽",
-            "Thumrī"
-          ],
-          "origin": "北印度，勒克瑙与瓦拉纳西等地",
-          "era": "19 世纪以来广泛发展",
-          "description": "轻古典声乐强调歌词的情感和语义。演唱者会对同一句词反复换重音、速度和装饰，旋律可灵活处理相近的拉格语汇。",
-          "listen": [
-            "同一句词的多次演绎",
-            "以装饰音和滑音塑造语气",
-            "伴奏对唱句作出回应"
-          ],
-          "entryType": "form",
-          "rhythm": [
-            "elastic",
-            "meter-cycle"
-          ],
-          "sound": [
-            "acoustic-strings",
-            "hand-percussion"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "carnatic",
-      "section": "traditions",
-      "name": "南印度卡纳提克音乐",
-      "english": "Carnatic Music",
-      "color": "#a0794d",
-      "description": "以音乐会中的两种形式进入卡纳提克传统，比较成曲框架与展开即兴的方式。",
-      "sources": [
-        {
-          "label": "Darbar 音乐节：南印度卡纳提克音乐导论",
-          "url": "https://darbar.org/an-introduction-to-carnatic-music-south-indias-classical-tradition/"
-        },
-        {
-          "label": "印度 IGNOU：卡纳提克音乐技术术语",
-          "url": "https://egyankosh.ac.in/bitstream/123456789/47417/1/Unit-3.pdf"
-        }
-      ],
-      "genres": [
-        {
-          "id": "carnatic-kriti",
-          "name": "克里蒂",
-          "english": "Carnatic Kriti",
-          "aliases": [
-            "克里提",
-            "Krithi",
-            "Kṛti"
-          ],
-          "entryType": "form",
-          "origin": "南印度",
-          "era": "18–19 世纪重要曲目成形，此后持续创作",
-          "description": "卡纳提克音乐会的核心作曲形式之一。许多作品通过 pallavi、anupallavi 和 caraṇam 展开，歌者可在必要处变奏或即兴。",
-          "listen": [
-            "成曲段落和开头旋律的回返",
-            "Gamaka 装饰音显示拉格身份",
-            "小提琴应答与 mridangam 的节拍配合"
-          ],
-          "rhythm": [
-            "meter-cycle"
-          ],
-          "sound": [
-            "acoustic-strings",
-            "hand-percussion"
-          ]
-        },
-        {
-          "id": "carnatic-rtp",
-          "name": "拉格姆·塔纳姆·帕拉维",
-          "english": "Rāgam Tānam Pallavi",
-          "aliases": [
-            "RTP",
-            "Ragam Tanam Pallavi",
-            "拉格·塔南·帕拉维"
-          ],
-          "entryType": "form",
-          "origin": "南印度音乐会传统",
-          "era": "19 世纪以来为重要的即兴形式",
-          "description": "先展开无固定节拍的拉格，再以有内在脉冲的 tānam 推进，最后以有 tāla 的短旋律和词句为骨架变化。",
-          "listen": [
-            "第一段疏展且没有固定拍",
-            "Tānam 的脉冲推进",
-            "最后一段围绕短句作节奏和旋律变化"
-          ],
-          "rhythm": [
-            "elastic",
-            "meter-cycle"
-          ],
-          "sound": [
-            "acoustic-strings",
-            "hand-percussion"
-          ]
-        }
-      ]
-    },
-    {
       "id": "gamelan",
-      "section": "traditions",
+      "section": "east-southeast-asia",
       "name": "印尼甘美兰",
       "english": "Indonesian Gamelan",
       "color": "#638072",
@@ -3470,6 +3976,459 @@
           ],
           "sound": [
             "metal-percussion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "japanese-traditional",
+      "section": "east-southeast-asia",
+      "name": "日本宫廷、能乐与地方器乐",
+      "english": "Japanese Court, Theatre & Regional Music",
+      "color": "#835d66",
+      "description": "从雅乐的礼仪合奏、能乐舞台到津轻三味线的地方器乐，比较不同场景怎样用音色标示时间。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "japanese-gagaku",
+          "name": "日本雅乐",
+          "english": "Gagaku",
+          "aliases": [
+            "雅乐",
+            "日本雅楽",
+            "Gagaku Court Music"
+          ],
+          "entryType": "tradition",
+          "origin": "日本宫廷及相关寺社传统",
+          "era": "自古代宫廷传承，曲目与编制历经演变",
+          "description": "宫廷演奏包含歌、舞与器乐。本条聚焦管乐合奏里管子各有职责的器乐范例，笙的持续和音可以与筚篥、笛的旋律同时听见。",
+          "listen": [
+            "笙的持续和音",
+            "筚篥与横笛重叠的旋律声部",
+            "稀疏鼓点提示大段落"
+          ],
+          "rhythm": [],
+          "sound": [
+            "winds"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：日本雅乐",
+              "url": "https://ich.unesco.org/en/RL/gagaku-00265"
+            }
+          ]
+        },
+        {
+          "id": "noh-hayashi",
+          "name": "能乐囃子",
+          "english": "Noh Hayashi",
+          "aliases": [
+            "能楽囃子",
+            "Hayashi for Noh",
+            "能乐伴奏"
+          ],
+          "entryType": "form",
+          "origin": "日本能舞台",
+          "era": "中世能乐中发展，随剧目与流派传承",
+          "description": "以能管与数种鼓组成的舞台伴奏。鼓手的呼声可以与击打一起提示拍点、动作或唱段，打击乐和笛声在不同演出段落有不同分工。",
+          "listen": [
+            "有穿透力的能管",
+            "小鼓和大鼓的不同音色",
+            "鼓手呼声与乐器之间的留白"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "winds",
+            "hand-percussion"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：能乐剧场",
+              "url": "https://ich.unesco.org/en/lists?RL=00012"
+            },
+            {
+              "label": "the 能：能乐囃子的乐器与声部",
+              "url": "https://www.the-noh.com/en/world/music.html"
+            }
+          ]
+        },
+        {
+          "id": "tsugaru-jamisen",
+          "name": "津轻三味线",
+          "english": "Tsugaru-jamisen",
+          "aliases": [
+            "津軽三味線",
+            "Tsugaru Shamisen",
+            "津轻三弦"
+          ],
+          "entryType": "tradition",
+          "origin": "日本东北地区津轻一带",
+          "era": "近代由民歌伴奏和独奏实践逐渐发展",
+          "description": "三味线的拨弦、击弦与快速乐句形成带打击感的器乐声音。独奏常用反复句开展变化，也可和地方民歌唱段相配。",
+          "listen": [
+            "拨子击弦和琴皮并发的声音",
+            "快速短句与弹性的停顿",
+            "同一主题反复并加入变奏"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "日本国际交流基金会：津轻三味线演出资料",
+              "url": "https://ny.jpf.go.jp/event/hiromitsu-agatsuma-nama-itcho-tsugaru-shamisen/"
+            },
+            {
+              "label": "洗足学园传统音乐数字图书馆：津轻曲目与演奏",
+              "url": "https://senzoku-online.jp/traditional/English/contents/07-tsugaru.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "korean-traditional",
+      "section": "east-southeast-asia",
+      "name": "韩国声乐与器乐传统",
+      "english": "Korean Vocal & Instrumental Traditions",
+      "color": "#8d6647",
+      "description": "把板索里的叙事唱腔、散调的器乐节拍推进，以及农乐和四物乐的鼓锣配合放在同一浏览入口。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "pansori",
+          "name": "板索里",
+          "english": "Pansori",
+          "aliases": [
+            "盘索里",
+            "판소리",
+            "Pansori Epic Chant"
+          ],
+          "entryType": "tradition",
+          "origin": "朝鲜半岛南部，后在韩国多地传承",
+          "era": "至少自 18 世纪见有记载",
+          "description": "一名歌者与一名鼓手协作讲述长篇故事。歌者在歌唱、说白和动作之间切换，鼓手用节奏与呼应托住叙事。",
+          "listen": [
+            "同一歌者的叙述和唱腔交替",
+            "单面鼓提示长短节拍",
+            "鼓手或观众的应声参与段落"
+          ],
+          "rhythm": [
+            "meter-cycle",
+            "elastic"
+          ],
+          "sound": [
+            "solo-voice",
+            "hand-percussion"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：板索里叙事歌唱",
+              "url": "https://ich.unesco.org/en/RL/pansori-epic-chant-00070"
+            }
+          ]
+        },
+        {
+          "id": "korean-sanjo",
+          "name": "散调",
+          "english": "Korean Sanjo",
+          "aliases": [
+            "산조",
+            "Sanjo",
+            "韩国散调"
+          ],
+          "entryType": "form",
+          "origin": "朝鲜半岛南部，在韩国不同乐器流派中延续",
+          "era": "19 世纪末以来形成多支演奏流派",
+          "description": "典型演出用一种独奏乐器配杖鼓。多个速度和节拍段落依次展开，本条选伽倻琴一类的弦乐散调为听例。",
+          "listen": [
+            "独奏和杖鼓的问答",
+            "从舒缓段落逐步进入快节拍",
+            "弦乐按弦滑动与细小音高变化"
+          ],
+          "rhythm": [
+            "meter-cycle",
+            "elastic"
+          ],
+          "sound": [
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "韩国国立国乐院：散调鉴赏与演奏示范",
+              "url": "https://www.youtube.com/watch?v=wNwcRETpGOI"
+            }
+          ]
+        },
+        {
+          "id": "nongak",
+          "name": "韩国农乐",
+          "english": "Nongak",
+          "aliases": [
+            "농악",
+            "Pungmul",
+            "풍물"
+          ],
+          "entryType": "tradition",
+          "origin": "韩国多地社区",
+          "era": "地方传统经长期传承，在节庆和公共演出中延续",
+          "description": "社区演奏把鼓锣、舞步、队形和礼仪连成一体。不同地区保留自己的节拍、编制安排与舞动方式。",
+          "listen": [
+            "小锣发出的节奏提示和大锣长余响",
+            "鼓锣层层交织",
+            "节拍段落与舞步和队形配合"
+          ],
+          "rhythm": [
+            "meter-cycle",
+            "offbeat"
+          ],
+          "sound": [
+            "metal-percussion"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：韩国农乐",
+              "url": "https://ich.unesco.org/en/RL/nongak-community-band-music-dance-and-rituals-in-the-republic-of-korea-00717"
+            }
+          ]
+        },
+        {
+          "id": "samulnori",
+          "name": "四物乐",
+          "english": "Samulnori",
+          "aliases": [
+            "사물놀이",
+            "Samul Nori"
+          ],
+          "entryType": "tradition",
+          "origin": "韩国，首尔的舞台演出是重要传播场景",
+          "era": "1970 年代末以室内舞台形态发展",
+          "description": "以小锣、大锣、杖鼓和鼓这四件打击乐器，把多地农乐等节奏重编成紧凑的演出段落。",
+          "listen": [
+            "清楚分开的两件锣与两件鼓",
+            "重复节拍在不同声部间传递",
+            "速度与力度随着段落推进"
+          ],
+          "rhythm": [
+            "meter-cycle",
+            "offbeat"
+          ],
+          "sound": [
+            "metal-percussion"
+          ],
+          "sources": [
+            {
+              "label": "韩国国立民俗博物馆：四物乐条目",
+              "url": "https://folkency.nfm.go.kr/en/topic/detail/12018"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mongolian-traditional",
+      "section": "east-southeast-asia",
+      "name": "蒙古声乐与马头琴",
+      "english": "Mongolian Vocal & Fiddle Traditions",
+      "color": "#6d7751",
+      "description": "从独唱的气息、呼麦的泛音和马头琴的弓弦听几类在蒙古语文化社群中传承的音乐实践。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "urtiin-duu",
+          "name": "蒙古族长调民歌",
+          "english": "Urtiin Duu",
+          "aliases": [
+            "长调",
+            "Urtyn Duu",
+            "蒙古长调"
+          ],
+          "entryType": "tradition",
+          "origin": "蒙古国与中国内蒙古等蒙古族社群",
+          "era": "世代口传，随地方风格和演出场景延续",
+          "description": "旋律由长而舒展的音节、滑音与装饰组成。歌唱在仪式、聚会和舞台都可听见，也能由马头琴等承托。",
+          "listen": [
+            "一个词在多个音高间展开",
+            "很长的唱句与气息跨度",
+            "滑音、颤音与高低音区变化"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：蒙古族长调民歌",
+              "url": "https://ich.unesco.org/en/RL/urtiin-duu-traditional-folk-long-song-00115"
+            }
+          ]
+        },
+        {
+          "id": "mongolian-khoomei",
+          "name": "蒙古呼麦",
+          "english": "Mongolian Khöömei",
+          "aliases": [
+            "Khoomei",
+            "Khöömii",
+            "蒙古泛音唱法"
+          ],
+          "entryType": "tradition",
+          "origin": "蒙古国西部阿尔泰等地及更广的蒙古语文化社群",
+          "era": "长期口传，在民间表演和现代舞台延续",
+          "description": "本条聚焦蒙古国呼麦实践。演唱者维持基音或低音，再通过共鸣突出上方的泛音旋律，使同一声源听起来有多个层次。",
+          "listen": [
+            "低音持续不退",
+            "上方清亮而可追踪的泛音",
+            "两层声音随气息与口腔共鸣变化"
+          ],
+          "rhythm": [],
+          "sound": [
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：蒙古国的呼麦艺术",
+              "url": "https://ich.unesco.org/en/RL/mongolian-art-of-singing-khoomei-00210"
+            }
+          ]
+        },
+        {
+          "id": "morin-khuur-music",
+          "name": "马头琴传统音乐",
+          "english": "Traditional Morin Khuur Music",
+          "aliases": [
+            "马头琴",
+            "Morin Khuur",
+            "Horsehead Fiddle"
+          ],
+          "entryType": "tradition",
+          "origin": "蒙古国及蒙古族社群",
+          "era": "长期传承，独奏、歌唱伴奏和舞台演出延续至今",
+          "description": "两弦弓弦乐器可独奏、伴随叙事和长调，也有模仿马步或其他声音的曲目。本条聚焦带有弓弦呼吸的演奏。",
+          "listen": [
+            "两弦弓奏的粗细与音区对照",
+            "拉弓、换弓和滑音的质感",
+            "重复音型或长音与旋律句交替"
+          ],
+          "rhythm": [],
+          "sound": [
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：马头琴传统音乐",
+              "url": "https://ich.unesco.org/en/RL/traditional-music-of-the-morin-khuur-00068"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vietnamese-traditional",
+      "section": "east-southeast-asia",
+      "name": "越南宫廷、曲馆与民间合奏",
+      "english": "Vietnamese Court & Chamber Traditions",
+      "color": "#886b47",
+      "description": "以顺化宫廷礼仪合奏、北方歌唱与南方才子音乐为入口，比较打击节奏怎样和歌唱、弦乐互动。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "nha-nhac",
+          "name": "越南雅乐",
+          "english": "Nhã Nhạc",
+          "aliases": [
+            "Nha Nhac",
+            "顺化宫廷雅乐"
+          ],
+          "entryType": "tradition",
+          "origin": "越南，顺化阮朝宫廷为重要传承场景",
+          "era": "历史跨多个王朝，19 世纪在阮朝制度化",
+          "description": "在特定宫廷典礼里把音乐、舞与乐队编制结合。打击声部常发出节奏和程序提示。本条聚焦器乐合奏范例。",
+          "listen": [
+            "鼓和锣为段落提供标记",
+            "吹奏与弦乐按礼仪编制合奏",
+            "乐队声部随礼节次序进入"
+          ],
+          "rhythm": [],
+          "sound": [
+            "winds",
+            "acoustic-strings",
+            "metal-percussion"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：越南宫廷雅乐",
+              "url": "https://ich.unesco.org/en/RL/nha-nhac-vietnamese-court-music-00074"
+            }
+          ]
+        },
+        {
+          "id": "ca-tru",
+          "name": "越南歌筹",
+          "english": "Ca Trù",
+          "aliases": [
+            "Ca Tru",
+            "歌筹",
+            "Ả đào"
+          ],
+          "entryType": "tradition",
+          "origin": "越南北部",
+          "era": "长期传承，在礼仪、娱乐与专业演唱中有多种场景",
+          "description": "女歌手唱诗并敲 phách，弦乐手弹奏 đàn đáy。欣赏者也可用 trống chầu 鼓对表演作出回应。",
+          "listen": [
+            "独唱与歌者手中的节拍声",
+            "Đàn đáy 的低沉拨弦应答",
+            "评赏鼓点进入歌唱停顿"
+          ],
+          "rhythm": [],
+          "sound": [
+            "solo-voice",
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：越南歌筹",
+              "url": "https://ich.unesco.org/en/USL/ca-tru-singing-00309"
+            }
+          ]
+        },
+        {
+          "id": "don-ca-tai-tu",
+          "name": "越南南部才子音乐",
+          "english": "Đờn Ca Tài Tử",
+          "aliases": [
+            "Don Ca Tai Tu",
+            "才子乐",
+            "南部才子弹唱"
+          ],
+          "entryType": "tradition",
+          "origin": "越南南部与湄公河三角洲",
+          "era": "近代扎根南部社群，在聚会及演出中延续",
+          "description": "歌者和乐手以共享曲目为骨架，运用装饰、节奏和旋律变化。常可听见月琴、琴筝和适应地方语汇的拨弦乐器。",
+          "listen": [
+            "人声和弦乐围绕共同曲调变化",
+            "滑音与装饰在多个声部之间流动",
+            "小组合奏在歌句间轮流填充"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "solo-voice",
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：越南南部才子音乐",
+              "url": "https://ich.unesco.org/en/RL/art-of-don-ca-tai-tu-music-and-song-in-south-viet-nam-00733"
+            }
           ]
         }
       ]
@@ -4021,6 +4980,138 @@
       "to": "baroque-concerto-grosso",
       "kind": "compare",
       "note": "对照四个独立声部交换主题和小组独奏与全奏交替的器乐对话。"
+    },
+    {
+      "from": "japanese-gagaku",
+      "to": "nha-nhac",
+      "kind": "compare",
+      "note": "都具有宫廷礼仪场景，比较管乐旋律的叠合、打击提示和由礼仪决定的段落安排。"
+    },
+    {
+      "from": "japanese-gagaku",
+      "to": "noh-hayashi",
+      "kind": "compare",
+      "note": "对照宫廷合奏的持续和音，与舞台鼓手呼声、能管和动作留白的配合。"
+    },
+    {
+      "from": "noh-hayashi",
+      "to": "pansori",
+      "kind": "compare",
+      "note": "都可听到打击乐和人声对动作或唱句的提示，能乐的器乐合奏和板索里的歌者与鼓手分工不同。"
+    },
+    {
+      "from": "nongak",
+      "to": "samulnori",
+      "kind": "influence",
+      "note": "地方农乐的打击乐声部和节奏被音乐家重编进四件乐器的室内舞台表演。"
+    },
+    {
+      "from": "tsugaru-jamisen",
+      "to": "korean-sanjo",
+      "kind": "compare",
+      "note": "对照拨弦独奏如何以主题反复、快速短句和不同节拍的展开组织演出。"
+    },
+    {
+      "from": "urtiin-duu",
+      "to": "mongolian-khoomei",
+      "kind": "compare",
+      "note": "都需要细听气息和音高变化，长调用悠长的歌唱线条，呼麦可使持续音上的泛音格外清楚。"
+    },
+    {
+      "from": "urtiin-duu",
+      "to": "morin-khuur-music",
+      "kind": "compare",
+      "note": "马头琴可以为长调伴奏，比较弓奏拉长的旋律怎样延接呼吸和歌句。"
+    },
+    {
+      "from": "ca-tru",
+      "to": "don-ca-tai-tu",
+      "kind": "compare",
+      "note": "对照北方歌筹里的歌者自敲节拍与评赏鼓，和南方才子音乐中多件弦乐围绕曲目变化。"
+    },
+    {
+      "from": "shashmaqom",
+      "to": "uyghur-twelve-muqam",
+      "kind": "compare",
+      "note": "都能在器乐、唱诗和节奏段落间转换，可比较具体套曲里段落的编排、功能与乐队规模。"
+    },
+    {
+      "from": "shashmaqom",
+      "to": "moroccan-al-ala",
+      "kind": "compare",
+      "note": "对照中亚沙什马卡姆与北非安达卢西亚套曲如何让歌诗、旋律体系和节奏段落衔接。"
+    },
+    {
+      "from": "persian-vocal-avaz",
+      "to": "arab-taqsim",
+      "kind": "compare",
+      "note": "对照散拍中建立调式路线和突出停留音的手法，也可分别听诗句、花腔和器乐句法。"
+    },
+    {
+      "from": "persian-vocal-avaz",
+      "to": "chaharmezrab",
+      "kind": "compare",
+      "note": "在同一伊朗古典传统里，一项可用诗歌与人声展开旋律，另一项可听有固定拍的器乐音型怎样反复。"
+    },
+    {
+      "from": "son-cubano",
+      "to": "congolese-rumba",
+      "kind": "influence",
+      "note": "古巴 Son 等加勒比唱片进入刚果城市音乐网络，本地音乐家再用自己的语言与吉他语汇重编。"
+    },
+    {
+      "from": "congolese-rumba",
+      "to": "soukous",
+      "kind": "influence",
+      "note": "刚果伦巴的吉他织体、合唱和舞蹈反复段在多地演出和唱片中发展为更长、更快的舞段。"
+    },
+    {
+      "from": "soukous",
+      "to": "ndombolo",
+      "kind": "influence",
+      "note": "Soukous 的长吉他舞段为后来的 Ndombolo 提供一条脉络，Ndombolo 又发展出新的舞步安排与口令。"
+    },
+    {
+      "from": "african-american-spirituals",
+      "to": "jubilee-quartet",
+      "kind": "influence",
+      "note": "灵歌进入非裔院校和巡演组合曲目，经小组歌手重新安排为对答与和声。"
+    },
+    {
+      "from": "african-american-spirituals",
+      "to": "black-gospel",
+      "kind": "influence",
+      "note": "灵歌提供歌词主题和集体应答语汇，和赞美诗、布鲁斯、教会演唱等实践一道参与塑造福音乐。"
+    },
+    {
+      "from": "black-gospel",
+      "to": "southern-soul",
+      "kind": "influence",
+      "note": "教会里的领唱、合唱应答和逐步推高情绪的唱法进入南方灵魂乐的录音。"
+    },
+    {
+      "from": "black-gospel",
+      "to": "hard-bop",
+      "kind": "influence",
+      "note": "部分硬波普作品将福音乐的短句、应答和节奏力度转入爵士小组合奏。"
+    },
+    {
+      "from": "gregorian-chant",
+      "to": "african-american-spirituals",
+      "kind": "compare",
+      "note": "在所选的无器乐范例中，比较共享旋律和领唱应答分别怎样组织人声群体。"
+    },
+    {
+      "from": "gregorian-chant",
+      "to": "renaissance-polyphonic-mass",
+      "kind": "influence",
+      "note": "文艺复兴时期部分弥撒谱曲采用已有圣咏旋律作骨架，也发展了从其他曲目借用旋律的做法。"
+    },
+    {
+      "from": "renaissance-polyphonic-mass",
+      "to": "renaissance-sacred-motet",
+      "kind": "compare",
+      "note": "两种都可听到复调模仿，比较礼仪成套经文和独立经文设置怎样安排材料。"
     }
   ],
   "facets": {
@@ -4120,6 +5211,14 @@
       {
         "id": "rap",
         "label": "说唱或 Toasting"
+      },
+      {
+        "id": "solo-voice",
+        "label": "独唱主导"
+      },
+      {
+        "id": "unaccompanied-voice",
+        "label": "无器乐伴奏的人声"
       }
     ]
   }
