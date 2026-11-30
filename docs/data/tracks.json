@@ -163,5 +163,100 @@
     "model": "Mureka V7.6",
     "candidate": 1,
     "durationSeconds": 165
+  },
+  "chaharmezrab": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 204
+  },
+  "classical-string-quartet": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 202
+  },
+  "carnatic-rtp": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 219
+  },
+  "jiangnan-sizhu": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 152
+  },
+  "hawaiian-slack-key": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 212
+  },
+  "jazz-manouche": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 179
+  },
+  "blues-rock": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 149
+  },
+  "minimal-techno": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 150
+  },
+  "colombian-cumbia": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 183
+  },
+  "gqom": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 152
+  },
+  "romantic-piano-nocturne": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 169
+  },
+  "shashmaqom": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 217
+  },
+  "guangdong-music": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 164
+  },
+  "free-jazz": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 206
+  },
+  "psychedelic-rock": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 197
+  },
+  "liquid-dnb": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 161
+  },
+  "cumbia-sonidera": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 192
+  },
+  "soukous": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 168
+  },
+  "instrumental-surf-rock": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 186
   }
 }
