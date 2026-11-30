@@ -733,7 +733,12 @@
           "sound": [
             "electric-guitar",
             "winds"
-          ]
+          ],
+          "song": {
+            "title": "Clock on the One",
+            "mode": "instrumental",
+            "prompt": "Early-1970s band funk instrumental around 101 BPM. Establish a sharp unison hit on beat one, then interlock a buoyant bass line, dry muted sixteenth-note guitar chops and split drum accents. Short horn jabs answer in the gaps. Build a compact bass-and-drums break and bring the band back on the one."
+          }
         },
         {
           "id": "motown-soul",
@@ -1078,7 +1083,13 @@
               "label": "英国 V&A：Hallyu! 韩国流行文化展览",
               "url": "https://www.vam.ac.uk/articles/hallyu-the-korean-wave-about-the-exhibition"
             }
-          ]
+          ],
+          "song": {
+            "title": "신호등 위로",
+            "mode": "vocal",
+            "prompt": "Contemporary Korean idol-group pop. Trade the supplied Korean verse across two distinct lead singers before a sharp rhythmic prechorus and a bright, synchronized, harmonized hook. Add a brief rhythmic spoken answer, then build a last chorus over crisp dance drums and clear synth accents.",
+            "lyrics": "[Verse]\n비어 있는 길에 발을 맞춰\n깜빡이는 불빛을 세어 봐\n오늘의 떨림을 숨기지 마\n손을 뻗어 여기 내게 닿아\n\n[Refrain]\n신호등 위로 번지는 빛\n한 걸음 더, 우리 색을 그려\n밤이 끝나도 멈추지 마\n이 순간을 함께 불러"
+          }
         },
         {
           "id": "city-pop",
@@ -2010,7 +2021,12 @@
           "sound": [
             "electric-guitar",
             "acoustic-strings"
-          ]
+          ],
+          "song": {
+            "title": "A Booth by the Jukebox",
+            "mode": "instrumental",
+            "prompt": "Small-band 1950s honky-tonk country instrumental in a danceable two-step. Walking bolt-upright bass and snare backbeat support pedal steel glissandi, crisp acoustic rhythm guitar and short fiddle and piano fills. State an original steel-led tune and repeat it after a fiddle turnaround. Warm barroom recording."
+          }
         },
         {
           "id": "nashville-sound",
@@ -2030,7 +2046,13 @@
           "sound": [
             "acoustic-strings",
             "group-vocals"
-          ]
+          ],
+          "song": {
+            "title": "Leave the Porch Light Burning",
+            "mode": "vocal",
+            "prompt": "Early-1960s Nashville Sound country ballad in English. Clear central baritone, soft string voicings and a close mixed backing choir. Keep the drums and upright bass understated, and let piano fill the gaps between the supplied lines. Finish with a short warm string cadence.",
+            "lyrics": "[Verse]\nYou left your cup beside the bread\nThe creases in your coat still show\nI meant to ask what time you left\nThe passing trucks were breathing slow\n\n[Refrain]\nPut the kettle back, leave a little room\nI'll keep the porch light burning through"
+          }
         }
       ]
     },
@@ -2102,7 +2124,12 @@
               "label": "Fairport Convention：乐队与英国民谣摇滚的历史",
               "url": "https://www.fairportconvention.com/fairport-history/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Lantern at the Stile",
+            "mode": "instrumental",
+            "prompt": "British folk-rock instrumental with an original traditional-style fiddle dance tune over electric bass and a live kit backbeat. A picked acoustic guitar leads the opening phrase, electric guitar doubles short melodic fragments, and the fiddle ornaments the same tune through two contrasting band passages."
+          }
         },
         {
           "id": "taiwan-campus-folk",
@@ -3893,7 +3920,12 @@
               "label": "秘鲁文化部：瓦伊拉什古老与现代变体的遗产说明",
               "url": "https://geoportal.cultura.gob.pe/assets/patinmaterial/archivos/doc/ba_57b6133ebaa79.pdf"
             }
-          ]
+          ],
+          "song": {
+            "title": "Steps in the Mantaro Valley",
+            "mode": "instrumental",
+            "prompt": "Instrumental huaylarsh dance illustration from central Peru. Alto saxophones and clarinet state a brisk original phrase in concert with fiddle and bright harp. Keep springing repeated accents for the dancers’ steps. Alternate two compact strains with a clear ensemble entrance after each short break."
+          }
         }
       ]
     },
@@ -3975,7 +4007,13 @@
               "label": "特立尼达和多巴哥国家图书馆：狂欢节演出传统",
               "url": "https://www.nalis.gov.tt/resources/tt-content-guide/carnival/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Follow the Painted Line",
+            "mode": "vocal",
+            "prompt": "Create one original English vocal song called “Follow the Painted Line”. Fast Trinidad carnival soca, driving kick and shaker, layered keyboard and bass, group call-and-response and a short percussion break. Use this original verse and chorus and return to the chorus at the end.",
+            "lyrics": "[Verse]\nTie that ribbon, step in time\nFollow the red and painted line\nBag on the step, hands in the sun\nCall to the street, we move as one\n\n[Refrain]\nForward, one more time\nFollow that painted line"
+          }
         },
         {
           "id": "trinidad-steelband",
@@ -4051,7 +4089,12 @@
               "label": "联合国教科文组织：多米尼加梅伦格音乐与舞蹈",
               "url": "https://ich.unesco.org/es/RL/la-musica-y-el-baile-del-merengue-en-la-republica-dominicana-01162"
             }
-          ]
+          ],
+          "song": {
+            "title": "One More Turn on the Patio",
+            "mode": "instrumental",
+            "prompt": "Dominican merengue típico instrumental. Button accordion carries an original brisk two-beat melody while güira scrapes continuously and tambora answers on both heads. Place short saxophone responses between accordion runs, keep the rhythmic voices distinct and settle into a brief clean ensemble ending."
+          }
         },
         {
           "id": "dominican-bachata",
@@ -4909,7 +4952,12 @@
               "label": "联合国教科文组织：索索巴拉文化空间",
               "url": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009"
             }
-          ]
+          ],
+          "song": {
+            "title": "Wood and Gourd Resonance",
+            "mode": "instrumental",
+            "prompt": "Original solo balafon study inspired by the wooden-key and gourd-resonator sound of the Sosso-Bala tradition. Use a repeated melodic cell with contrasting pitched replies and soft mallet articulations. Let the resonators ring; develop a new melody explicitly composed as a timbre example."
+          }
         }
       ]
     },
@@ -6181,7 +6229,12 @@
               "label": "the 能：能乐囃子的乐器与声部",
               "url": "https://www.the-noh.com/en/world/music.html"
             }
-          ]
+          ],
+          "song": {
+            "title": "A Breath on the Empty Stage",
+            "mode": "instrumental",
+            "prompt": "Japanese Noh hayashi illustration with a penetrating nohkan flute, soft shoulder drum, sharp hip drum and wide silence between phrase cues. Include brief breathlike drummer calls as percussion cues in a sparse theatrical dialogue. Let one flute flourish carry through to a measured drum closing."
+          }
         },
         {
           "id": "tsugaru-jamisen",
@@ -6334,7 +6387,12 @@
               "label": "联合国教科文组织：韩国农乐",
               "url": "https://ich.unesco.org/en/RL/nongak-community-band-music-dance-and-rituals-in-the-republic-of-korea-00717"
             }
-          ]
+          ],
+          "song": {
+            "title": "Gongs across the Village Yard",
+            "mode": "instrumental",
+            "prompt": "Korean nongak village percussion ensemble illustration. Let a bright small kkwaenggwari cue pattern changes, a big jing sustain across them, and janggu and buk weave layered strokes beneath. Build from a walking pulse into a lively ensemble section, with clearly audible variations tied to the dancers’ steps."
+          }
         },
         {
           "id": "samulnori",

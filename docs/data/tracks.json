@@ -363,5 +363,60 @@
     "model": "Mureka V7.6",
     "candidate": 1,
     "durationSeconds": 185
+  },
+  "korean-idol-pop": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 55
+  },
+  "funk": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 162
+  },
+  "honky-tonk-country": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 181
+  },
+  "british-folk-rock": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 152
+  },
+  "huaylarsh": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 216
+  },
+  "dominican-merengue": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 156
+  },
+  "sosso-bala-performance": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 191
+  },
+  "noh-hayashi": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 155
+  },
+  "nongak": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 192
+  },
+  "soca": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 202
+  },
+  "nashville-sound": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 225
   }
 }
