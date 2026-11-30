@@ -128,7 +128,10 @@ function subtypeSection(children) {
 function sourceList(sources) {
   const group = element('details', 'details-notes');
   const list = element('ul', 'reference-list');
+  const seenUrls = new Set();
   for (const { label, url } of sources) {
+    if (seenUrls.has(url)) continue;
+    seenUrls.add(url);
     const item = element('li');
     const link = element('a', '', label);
     link.href = url;
