@@ -113,6 +113,18 @@ function relatedSection(links) {
   return block;
 }
 
+function subtypeSection(children) {
+  const section = element('section', 'related-block');
+  const list = element('ul', 'subtype-list');
+  for (const child of children) {
+    const item = element('li');
+    item.append(genreLink(child, ''));
+    list.append(item);
+  }
+  section.append(element('h4', '', '直接子类'), list);
+  return section;
+}
+
 function sourceList(sources) {
   const group = element('details', 'details-notes');
   const list = element('ul', 'reference-list');
@@ -145,9 +157,11 @@ function facetTags(genre, facets, applyFacet) {
   return group;
 }
 
-function renderDetail(genre, track, relations, facets, applyFacet) {
+function renderDetail(genre, { track, relations, facets, applyFacet, ancestors, children }) {
   const { family, section, song } = genre;
-  const path = element('p', 'breadcrumb', `${section.name} / ${family.name}`);
+  const path = element('nav', 'breadcrumb', `${section.name} / ${family.name}`);
+  path.setAttribute('aria-label', '分类路径');
+  for (const ancestor of ancestors) path.append(' / ', genreLink(ancestor, ''));
   const heading = element('h3', '', genre.name);
   heading.tabIndex = -1;
   const description = element('p', 'genre-description', genre.description);
@@ -167,7 +181,8 @@ function renderDetail(genre, track, relations, facets, applyFacet) {
   content.push(description, metadata, element('p', 'listen-title', '听辨线索'), listen);
   const tags = facetTags(genre, facets, applyFacet);
   if (tags.childElementCount) content.push(tags);
-  content.push(trackCard(genre, track));
+  if (song || !children.length) content.push(trackCard(genre, track));
+  if (children.length) content.push(subtypeSection(children));
   if (relations.length) content.push(relatedSection(relations));
   if (song) {
     const notes = element('details', 'details-notes');
@@ -192,7 +207,7 @@ function searchable(text) {
 
 async function start() {
   const [{ sections, families, relations, facets }, tracks] = await Promise.all([
-    loadJSON('./data/taxonomy.json?v=3'), loadJSON('./data/tracks.json'),
+    loadJSON('./data/taxonomy.json?v=4'), loadJSON('./data/tracks.json'),
   ]);
   const facetLabels = Object.fromEntries(Object.entries(facets).map(([axis, choices]) =>
     [axis, new Map(choices.map(({ id, label }) => [id, label]))]));
@@ -213,6 +228,19 @@ async function start() {
       genres.set(genre.id, { ...genre, family, section, searchText: searchable(words.join(' ')) });
     }
   }
+  const childrenByParent = new Map();
+  for (const genre of genres.values()) {
+    if (!genre.parent) continue;
+    if (!childrenByParent.has(genre.parent)) childrenByParent.set(genre.parent, []);
+    childrenByParent.get(genre.parent).push(genre);
+  }
+
+  function ancestorsOf(genre) {
+    const ancestors = [];
+    for (let parent = genres.get(genre.parent); parent; parent = genres.get(parent.parent)) ancestors.unshift(parent);
+    return ancestors;
+  }
+
   const linksByGenre = new Map(Array.from(genres.keys(), id => [id, []]));
   for (const { from, to, kind, note } of relations) {
     const isInfluence = kind === 'influence';
@@ -220,8 +248,48 @@ async function start() {
     linksByGenre.get(to).push({ genre: genres.get(from), label: isInfluence ? '受其影响' : '对照听', note });
   }
   const openFamilies = new Set();
+  const openBranches = new Set();
   const label = `${sections.length} 个分区 · ${families.length} 个家族 · ${genres.size} 个条目 · ${Object.keys(tracks).length} 首试听`;
   let selected = null;
+
+  function renderGenre(genre, { matches, visible, filtering }) {
+    const item = element('li');
+    const row = element('div', 'genre-row');
+    const link = genreLink(genre, 'genre-link');
+    if (genre.id === selected) link.setAttribute('aria-current', 'true');
+    if (!matches.has(genre.id)) {
+      link.classList.add('genre-context');
+      link.append(element('span', 'visually-hidden', '（匹配条目的上级）'));
+    }
+    row.append(link);
+    item.append(row);
+
+    const children = childrenByParent.get(genre.id)?.filter(child => visible.has(child.id));
+    if (children?.length) {
+      const childList = element('ul', 'genre-children');
+      childList.id = `children-${genre.id}`;
+      for (const child of children) childList.append(renderGenre(child, { matches, visible, filtering }));
+      const toggle = element('button', 'branch-toggle');
+      toggle.type = 'button';
+      toggle.setAttribute('aria-controls', childList.id);
+      const setOpen = (open) => {
+        childList.hidden = !open;
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', `${open ? '收起' : '展开'}${genre.name}的子类`);
+        toggle.textContent = open ? '−' : '+';
+      };
+      setOpen(filtering || openBranches.has(genre.id));
+      toggle.addEventListener('click', () => {
+        const open = childList.hidden;
+        setOpen(open);
+        if (open) openBranches.add(genre.id);
+        else openBranches.delete(genre.id);
+      });
+      row.prepend(toggle);
+      item.append(childList);
+    }
+    return item;
+  }
 
   function renderIndex() {
     const terms = searchable(search.value).trim().split(/\s+/).filter(Boolean);
@@ -252,12 +320,13 @@ async function start() {
       const summary = element('summary');
       summary.append(element('span', 'family-dot'), element('span', '', family.name), element('span', 'family-en', family.english));
       const list = element('ul');
+      const matches = new Set(matching.map(genre => genre.id));
+      const visible = new Set(matches);
       for (const genre of matching) {
-        const item = element('li');
-        const link = genreLink(genre, 'genre-link');
-        if (genre.id === selected) link.setAttribute('aria-current', 'true');
-        item.append(link);
-        list.append(item);
+        for (const ancestor of ancestorsOf(genre)) visible.add(ancestor.id);
+      }
+      for (const genre of family.genres) {
+        if (!genre.parent && visible.has(genre.id)) list.append(renderGenre(genres.get(genre.id), { matches, visible, filtering }));
       }
       group.append(summary, element('p', 'family-description', family.description), list);
       sectionGroups.get(family.section).push(group);
@@ -287,9 +356,15 @@ async function start() {
     if (!genre) return;
     if (selected !== id) {
       selected = id;
+      const ancestors = ancestorsOf(genre);
+      const children = childrenByParent.get(id) ?? [];
       openFamilies.add(genre.family.id);
+      for (const ancestor of ancestors) openBranches.add(ancestor.id);
+      if (children.length) openBranches.add(id);
       renderIndex();
-      renderDetail(genre, tracks[id], linksByGenre.get(id), facetLabels, applyFacet);
+      renderDetail(genre, {
+        track: tracks[id], relations: linksByGenre.get(id), facets: facetLabels, applyFacet, ancestors, children,
+      });
     }
     if (focus) detail.querySelector('h3').focus();
   }

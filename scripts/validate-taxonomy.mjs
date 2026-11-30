@@ -34,14 +34,21 @@ for (const option of [...entryTypes.values(), ...soundFacets.values(), ...rhythm
 assert.deepEqual(new Set(families.map((family) => family.section)), new Set(sectionsById.keys()),
   'Each section must exist and contain a family');
 
+const parents = new Map();
 for (const family of families) {
   assert(family.genres.length > 0, `Empty family: ${family.id}`);
+  const entriesInFamily = new Set(family.genres.map((entry) => entry.id));
   validateSources(family.sources);
   for (const entry of family.genres) {
     assert(entry.name && entry.english && entry.description && entry.origin && entry.era && entry.listen.length,
       `Missing catalog information: ${entry.id}`);
     assert(Array.isArray(entry.aliases), `Missing aliases array: ${entry.id}`);
     assert(entryTypes.has(entry.entryType), `Unknown entry type for ${entry.id}: ${entry.entryType}`);
+    if (entry.parent !== undefined) {
+      assert(entriesInFamily.has(entry.parent) && entry.id !== entry.parent,
+        `Invalid parent for ${entry.id}: ${entry.parent}`);
+      parents.set(entry.id, [entry.parent]);
+    }
     assert(entry.sources?.length || family.sources.length, `Missing sources for ${entry.id}`);
     validateSources(entry.sources ?? []);
     for (const [axis, allowed] of [['rhythm', rhythmFacets], ['sound', soundFacets]]) {
@@ -64,16 +71,20 @@ for (const { from, to, kind, note } of relations) {
   if (kind === 'influence') influences.get(from).push(to);
 }
 
-const visited = new Set();
-function visit(id, path) {
-  assert(!path.has(id), `Influence cycle through ${[...path, id].join(' → ')}`);
-  if (visited.has(id)) return;
-  path.add(id);
-  for (const target of influences.get(id)) visit(target, path);
-  path.delete(id);
-  visited.add(id);
+function assertAcyclic(edges, label) {
+  const visited = new Set();
+  function visit(id, path) {
+    assert(!path.has(id), `${label} cycle through ${[...path, id].join(' → ')}`);
+    if (visited.has(id)) return;
+    path.add(id);
+    for (const target of edges.get(id) ?? []) visit(target, path);
+    path.delete(id);
+    visited.add(id);
+  }
+  for (const id of edges.keys()) visit(id, new Set());
 }
-for (const id of influences.keys()) visit(id, new Set());
+assertAcyclic(parents, 'Parent');
+assertAcyclic(influences, 'Influence');
 
 const audio = new URL('audio/', docs);
 const trackIds = Object.keys(tracks);
@@ -84,4 +95,4 @@ for (const id of trackIds) {
   assert(tracks[id].durationSeconds > 0, `Missing track duration for ${id}`);
   assert(statSync(new URL(`${id}.mp3`, audio)).size > 0, `Empty audio file for ${id}`);
 }
-console.log(`${sectionsById.size} sections, ${familiesById.size} families, ${entriesById.size} entries, ${relations.length} relations, ${trackIds.length} tracks validated.`);
+console.log(`${sectionsById.size} sections, ${familiesById.size} families, ${entriesById.size} entries, ${parents.size} parent links, ${relations.length} associations, ${trackIds.length} tracks validated.`);

@@ -463,6 +463,92 @@
           ]
         },
         {
+          "id": "cantopop",
+          "name": "粤语流行",
+          "english": "Cantopop",
+          "aliases": [
+            "粤语流行音乐",
+            "粤语歌",
+            "Canto Pop"
+          ],
+          "entryType": "collection",
+          "origin": "中国香港为主要制作中心，在粤语社群中传播",
+          "era": "1970 年代起广泛发展",
+          "description": "粤语演唱的流行制作可包含电视剧主题曲、抒情曲、舞曲和摇滚编制。地方媒体、影视与唱片共同参与了传播。",
+          "listen": [
+            "粤语歌词与旋律线相互配合",
+            "清楚的主唱和副歌",
+            "编曲可在弦乐、流行乐队与电子制作间变化"
+          ],
+          "rhythm": [],
+          "sound": [],
+          "sources": [
+            {
+              "label": "香港 M+：粤语流行的影像与唱片文化",
+              "url": "https://www.mplus.org.hk/en/mediatheque/canto-cocktail/"
+            }
+          ]
+        },
+        {
+          "id": "cantopop-ballad",
+          "name": "粤语抒情流行",
+          "english": "Cantopop Ballad",
+          "aliases": [
+            "粤语抒情歌",
+            "粤语情歌"
+          ],
+          "entryType": "style",
+          "origin": "中国香港及粤语录音市场",
+          "era": "1970 年代后伴随影视及唱片广泛传播",
+          "description": "聚焦粤语流行中的抒情歌曲。歌手在照顾粤语字调和咬字的同时，用拖音、伴奏层次与副歌反复组织情绪。",
+          "listen": [
+            "保持清楚粤语咬字的旋律",
+            "中慢速钢琴或弦乐编排",
+            "从叙事主歌进入舒展副歌"
+          ],
+          "rhythm": [],
+          "sound": [
+            "keys",
+            "acoustic-strings"
+          ],
+          "parent": "cantopop",
+          "sources": [
+            {
+              "label": "香港 M+：粤语流行的影像与唱片文化",
+              "url": "https://www.mplus.org.hk/en/mediatheque/canto-cocktail/"
+            }
+          ]
+        },
+        {
+          "id": "korean-idol-pop",
+          "name": "韩国偶像流行",
+          "english": "K-pop Idol Music",
+          "aliases": [
+            "K-pop 偶像音乐",
+            "韩团流行"
+          ],
+          "entryType": "collection",
+          "origin": "韩国首尔为重要制作中心",
+          "era": "1990 年代以来出现多代制作与表演实践",
+          "description": "本条聚焦韩国偶像团体的歌曲与舞台。编曲可从舞曲转到说唱、R&B 或抒情段落，经常利用成员声线和群舞共同塑造副歌。",
+          "listen": [
+            "多名成员分配主唱和说唱段",
+            "同一首曲内明显的段落与质地变化",
+            "与群舞和记忆点配合的副歌"
+          ],
+          "rhythm": [],
+          "sound": [
+            "group-vocals",
+            "electronic-beats"
+          ],
+          "sources": [
+            {
+              "label": "英国 V&A：Hallyu! 韩国流行文化展览",
+              "url": "https://www.vam.ac.uk/articles/hallyu-the-korean-wave-about-the-exhibition"
+            }
+          ]
+        },
+        {
           "id": "city-pop",
           "name": "城市流行",
           "english": "City Pop",
@@ -559,6 +645,70 @@
             "electric-guitar",
             "group-vocals"
           ]
+        },
+        {
+          "id": "hardcore-punk",
+          "name": "硬核朋克",
+          "english": "Hardcore Punk",
+          "aliases": [
+            "硬派朋克",
+            "Hardcore"
+          ],
+          "entryType": "style",
+          "origin": "美国华盛顿特区、南加州等场景及其国际网络",
+          "era": "1970 年代末至 1980 年代初成形",
+          "description": "把朋克乐队的冲击力进一步集中到短段落、高速度和强烈发声。不同地区常用独立发行、低成本演出和地方社群联结。",
+          "listen": [
+            "快速、紧密的鼓和失真吉他",
+            "很短或骤停的段落",
+            "粗粝短促的喊唱"
+          ],
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "Dischord Records：Minor Threat 录音档案",
+              "url": "https://dischord.com/band/minor-threat"
+            }
+          ],
+          "parent": "punk-rock"
+        },
+        {
+          "id": "pop-punk",
+          "name": "流行朋克",
+          "english": "Pop Punk",
+          "aliases": [
+            "流朋",
+            "Pop-Punk"
+          ],
+          "entryType": "style",
+          "origin": "美国、英国及其他地区",
+          "era": "1970 年代有先声，1990–2000 年代广泛传播",
+          "description": "把朋克常用的快速吉他和鼓与流行曲的旋律记忆点结合起来。短段落通常直接推到清楚、易跟唱的副歌。",
+          "listen": [
+            "有推动力的强力和弦",
+            "旋律明确的大副歌",
+            "稳定反拍与短小和声填句"
+          ],
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "摇滚名人堂：Green Day 与流行朋克",
+              "url": "https://rockhall.com/inductees/green-day/"
+            }
+          ],
+          "parent": "punk-rock"
         },
         {
           "id": "shoegaze",
@@ -748,6 +898,89 @@
           "sound": [
             "electric-guitar"
           ]
+        },
+        {
+          "id": "extreme-metal",
+          "name": "极端金属",
+          "english": "Extreme Metal",
+          "aliases": [
+            "极限金属"
+          ],
+          "entryType": "collection",
+          "origin": "美国、欧洲等地重金属场景",
+          "era": "1980 年代以后在多个场景形成",
+          "description": "这里以死亡金属和黑金属代表金属中的两个极端声音方向。两者共享若干高强度手法，各自的唱腔、吉他织体和场景有具体传统。",
+          "listen": [
+            "高强度失真吉他不同程度叠加",
+            "快速鼓点可与慢段落形成反差",
+            "主唱声音常重质地和冲击"
+          ],
+          "rhythm": [],
+          "sound": [
+            "electric-guitar"
+          ],
+          "sources": [
+            {
+              "label": "挪威国家图书馆：黑金属展览与馆藏",
+              "url": "https://www.nb.no/pressemeldinger/norsk-black-metal-i-utstilling-bok-og-arrangementer-pa-nasjonalbiblioteket/"
+            }
+          ]
+        },
+        {
+          "id": "death-metal",
+          "name": "死亡金属",
+          "english": "Death Metal",
+          "aliases": [
+            "死亡重金属"
+          ],
+          "entryType": "style",
+          "origin": "美国等地，佛罗里达与瑞典等录音场景各自形成传统",
+          "era": "1980 年代末至 1990 年代初发展",
+          "description": "低沉喉音与高密度的失真吉他经常同时出现。快速鼓组、停顿和变速使同一首曲内的吉他乐句具有不同重力。",
+          "listen": [
+            "低沉或扭曲的喉音",
+            "厚重短促的失真吉他乐句",
+            "双底鼓、快速段和突然减速"
+          ],
+          "rhythm": [],
+          "sound": [
+            "electric-guitar"
+          ],
+          "sources": [
+            {
+              "label": "Relapse Records：Death 的早期死亡金属录音档案",
+              "url": "https://www.relapse.com/products/death-scream-bloody-gore-reissue-2xcd"
+            }
+          ],
+          "parent": "extreme-metal"
+        },
+        {
+          "id": "black-metal",
+          "name": "黑金属",
+          "english": "Black Metal",
+          "aliases": [
+            "黑色金属"
+          ],
+          "entryType": "style",
+          "origin": "英国、欧洲大陆和北欧等地，挪威场景是重要一支",
+          "era": "1980 年代有早期录音，1990 年代发展多支场景",
+          "description": "以 1990 年代北欧实践为听例，尖锐人声和快速颤音拨弦常叠成连贯音墙，鼓可以迅速推进，也可退到远处。",
+          "listen": [
+            "连续颤音拨弦产生的音墙",
+            "高而粗粝的尖啸式嗓音",
+            "快速打击与稀疏或遥远的层次"
+          ],
+          "rhythm": [],
+          "sound": [
+            "electric-guitar"
+          ],
+          "sources": [
+            {
+              "label": "挪威国家图书馆：挪威黑金属馆藏展览",
+              "url": "https://www.nb.no/pressemeldinger/norsk-black-metal-i-utstilling-bok-og-arrangementer-pa-nasjonalbiblioteket/"
+            }
+          ],
+          "parent": "extreme-metal"
         }
       ]
     },
@@ -915,6 +1148,298 @@
       "description": "鼓机、合成器和采样塑造节拍与音色。相邻舞曲风格可以从底鼓、贝斯和段落推进里分辨。",
       "genres": [
         {
+          "id": "house",
+          "name": "浩室",
+          "english": "House",
+          "aliases": [
+            "浩斯",
+            "House Music",
+            "豪斯舞曲"
+          ],
+          "entryType": "collection",
+          "origin": "美国芝加哥，后由多个城市的舞池传播",
+          "era": "1980 年代兴起",
+          "description": "浩室从迪斯科与俱乐部 DJ 的混音实践发展出来。不同分支共享舞池循环，常用人声、和弦或低音乐句的差异改变重心。",
+          "listen": [
+            "四拍底鼓提供稳定脉冲",
+            "适合衔接的重复乐句",
+            "打击乐和人声或合成器逐层进出"
+          ],
+          "rhythm": [
+            "four-on-floor"
+          ],
+          "sound": [
+            "electronic-beats",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "芝加哥旅游局：浩室的俱乐部历史",
+              "url": "https://www.choosechicago.com/blog/music/the-history-of-house-music-in-chicago/"
+            }
+          ]
+        },
+        {
+          "id": "acid-house",
+          "name": "酸性浩室",
+          "english": "Acid House",
+          "aliases": [
+            "酸浩室",
+            "迷幻浩室"
+          ],
+          "entryType": "style",
+          "origin": "美国芝加哥，随后在英国锐舞场景传播",
+          "era": "1980 年代中后期成形",
+          "description": "以可辨认的 TB-303 式贝斯线为支点。短音序反复运行，滑音、重音和谐振滤波的变化带来强烈的音色起伏。",
+          "listen": [
+            "重复而尖滑的合成低音",
+            "谐振滤波明显开合",
+            "稳定四拍底鼓和稀疏的鼓机声部"
+          ],
+          "rhythm": [
+            "four-on-floor"
+          ],
+          "sound": [
+            "electronic-beats",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "RA Exchange：Phuture 成员 DJ Pierre 口述酸性浩室",
+              "url": "https://ra.co/exchange/749"
+            }
+          ],
+          "parent": "house"
+        },
+        {
+          "id": "french-filter-house",
+          "name": "法式滤波浩室",
+          "english": "French Filter House",
+          "aliases": [
+            "法式浩室",
+            "Filtered French House"
+          ],
+          "entryType": "style",
+          "origin": "法国巴黎等地",
+          "era": "1990 年代中后期至 2000 年代初兴盛",
+          "description": "这支浩室常切取迪斯科和放克的短片段，以滤波、循环和四拍节拍编排。它是更宽泛的 French Touch 中的一类舞曲实践。",
+          "listen": [
+            "放克或迪斯科短采样循环",
+            "滤波扫开时出现高频与细节",
+            "底鼓配合有弹性的贝斯动机"
+          ],
+          "rhythm": [
+            "four-on-floor",
+            "offbeat"
+          ],
+          "sound": [
+            "electronic-beats",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "法国国家工业产权局：法国电子音乐与 French Touch 档案",
+              "url": "https://www.inpi.fr/sites/default/files/sagaelectro_version%202025.pdf"
+            }
+          ],
+          "parent": "house"
+        },
+        {
+          "id": "techno",
+          "name": "科技舞曲",
+          "english": "Techno",
+          "aliases": [
+            "Techno Music",
+            "铁克诺"
+          ],
+          "entryType": "collection",
+          "origin": "美国底特律，后在欧洲及其他地区形成多支场景",
+          "era": "1980 年代起发展",
+          "description": "以机器节拍、重复音型及声部变化组织舞池时间。底特律早期实践尤其结合同步鼓机、合成器与带未来感的旋律。",
+          "listen": [
+            "鼓机提供持续拍点",
+            "音序器控制的反复乐句",
+            "通过音色和声部增减形成推进"
+          ],
+          "rhythm": [
+            "four-on-floor"
+          ],
+          "sound": [
+            "electronic-beats",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "密歇根州立大学博物馆：底特律机器音乐",
+              "url": "https://museum.msu.edu/exhibition/detroit-and-the-rise-of-machine-music/"
+            }
+          ]
+        },
+        {
+          "id": "minimal-techno",
+          "name": "极简科技舞曲",
+          "english": "Minimal Techno",
+          "aliases": [
+            "极简 Techno"
+          ],
+          "entryType": "style",
+          "origin": "美国底特律等地，后有跨地区演变",
+          "era": "1990 年代初中期成形",
+          "description": "用较少的音组和打击乐建立紧密的循环。细小的重音、短音色和出现时机的变化在稀疏织体里变得清楚。",
+          "listen": [
+            "少数打击乐声部在同一脉冲内错位",
+            "重复短音符的细小变化",
+            "持续四拍底鼓提供参照"
+          ],
+          "rhythm": [
+            "four-on-floor",
+            "offbeat"
+          ],
+          "sound": [
+            "electronic-beats",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "Red Bull Music Academy：Robert Hood 讲述创作与极简 Techno",
+              "url": "https://www.redbullmusicacademy.com/lectures/robert-hood/"
+            }
+          ],
+          "parent": "techno"
+        },
+        {
+          "id": "drum-and-bass",
+          "name": "鼓打贝斯",
+          "english": "Drum and Bass",
+          "aliases": [
+            "鼓与贝斯",
+            "Drum & Bass",
+            "DnB",
+            "D&B"
+          ],
+          "entryType": "collection",
+          "origin": "英国锐舞与俱乐部场景",
+          "era": "1990 年代成形",
+          "description": "高速的碎拍与低频承担骨架，鼓的重音与贝斯的速度感可以明显错位。与 Jungle 的称呼在起源时期及若干场景里重叠。",
+          "listen": [
+            "高速而有切分的打击乐",
+            "在鼓拍间独立运动的次低音",
+            "短循环通过鼓型和音色变化推进"
+          ],
+          "rhythm": [
+            "breakbeats",
+            "offbeat"
+          ],
+          "sound": [
+            "electronic-beats",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "RA Exchange：Fabio 与 Grooverider 的英国舞池口述",
+              "url": "https://ra.co/exchange/605"
+            }
+          ]
+        },
+        {
+          "id": "liquid-dnb",
+          "name": "液态鼓打贝斯",
+          "english": "Liquid Drum and Bass",
+          "aliases": [
+            "Liquid DnB",
+            "Liquid Funk",
+            "液态 DnB"
+          ],
+          "entryType": "style",
+          "origin": "英国及后继国际俱乐部场景",
+          "era": "1990 年代末至 2000 年代初兴起",
+          "description": "在鼓打贝斯的高速碎拍上，把注意力分给更平滑的和声、旋律或灵魂乐式人声。Liquid Funk 是早期常用的称呼之一。",
+          "listen": [
+            "持续快速而相对平滑的碎拍",
+            "有爵士或灵魂乐色彩的和弦",
+            "连绵的次低音托住旋律"
+          ],
+          "rhythm": [
+            "breakbeats"
+          ],
+          "sound": [
+            "electronic-beats",
+            "keys",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "Fabio 口述：DJ 选曲与 Liquid Funk",
+              "url": "https://ra.co/features/3631"
+            }
+          ],
+          "parent": "drum-and-bass"
+        },
+        {
+          "id": "uk-garage",
+          "name": "英国车库舞曲",
+          "english": "UK Garage",
+          "aliases": [
+            "英式车库",
+            "UKG"
+          ],
+          "entryType": "collection",
+          "origin": "英国，伦敦是重要场景",
+          "era": "1990 年代兴起",
+          "description": "英国 DJ 和制作人把美国俱乐部浩室等素材放进更快、更切分的混音与再制作。初期四拍做法与后来两步车库在同一场景并存。",
+          "listen": [
+            "有弹性的切分鼓点与打击乐",
+            "深低音与短采样循环",
+            "常见拆切或变速的 R&B 式人声"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electronic-beats",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "Dreem Teem 口述：英国车库舞曲的早期场景",
+              "url": "https://daily.redbullmusicacademy.com/2018/01/dreem-teem-interview/"
+            }
+          ]
+        },
+        {
+          "id": "two-step-garage",
+          "name": "两步车库舞曲",
+          "english": "2-Step Garage",
+          "aliases": [
+            "2 Step",
+            "Two Step Garage",
+            "两步车库"
+          ],
+          "entryType": "style",
+          "origin": "英国，伦敦等地",
+          "era": "1990 年代后半期兴起",
+          "description": "用跳跃的底鼓代替每拍都落下的底鼓，留下的空隙让切分低音、人声采样和细密的小打击更突出。",
+          "listen": [
+            "留出空拍、落点跳跃的底鼓",
+            "跳跃的踩镲和反拍军鼓",
+            "变调或切片的人声与贝斯"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electronic-beats",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "英国 V&A：英国黑人音乐与车库舞曲展览资料",
+              "url": "https://www.vam.ac.uk/articles/the-music-is-black-large-print-guide"
+            }
+          ],
+          "parent": "uk-garage"
+        },
+        {
           "id": "deep-house",
           "name": "深浩室",
           "english": "Deep House",
@@ -943,7 +1468,8 @@
           "sound": [
             "electronic-beats",
             "keys"
-          ]
+          ],
+          "parent": "house"
         },
         {
           "id": "detroit-techno",
@@ -973,7 +1499,8 @@
           "sound": [
             "electronic-beats",
             "synths"
-          ]
+          ],
+          "parent": "techno"
         },
         {
           "id": "chicago-house",
@@ -1004,7 +1531,8 @@
           "sound": [
             "electronic-beats",
             "synths"
-          ]
+          ],
+          "parent": "house"
         },
         {
           "id": "jungle",
@@ -1197,6 +1725,104 @@
       "description": "从斯卡的明亮反拍，经雷鬼乐队与 Dub 录音室，到为音响系统创作的 Dancehall。",
       "genres": [
         {
+          "id": "reggae",
+          "name": "雷鬼",
+          "english": "Reggae",
+          "aliases": [
+            "雷吉",
+            "牙买加雷鬼"
+          ],
+          "entryType": "collection",
+          "origin": "牙买加金斯敦及各地牙买加音乐社群",
+          "era": "1960 年代末成形",
+          "description": "从斯卡与 Rocksteady 的场景发展而来，乐队通常突出低音和反拍。不同分支围绕叙事、声音系统和录音方式继续演变。",
+          "listen": [
+            "乐句间短促的反拍和弦",
+            "走向清楚的低音乐句",
+            "鼓点有时把重心摆到第三拍"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "keys"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：牙买加雷鬼音乐",
+              "url": "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398"
+            },
+            {
+              "label": "史密森尼：从斯卡到根源雷鬼的音乐脉络",
+              "url": "https://folklife.si.edu/magazine/black-history-in-roots-reggae-music"
+            }
+          ]
+        },
+        {
+          "id": "lovers-rock",
+          "name": "情人摇滚",
+          "english": "Lovers Rock",
+          "aliases": [
+            "情歌雷鬼",
+            "Lover’s Rock"
+          ],
+          "entryType": "style",
+          "origin": "英国伦敦的加勒比移民与后代社群",
+          "era": "1970 年代中后期兴起",
+          "description": "英国黑人音乐场景中的抒情雷鬼。轻柔主唱、合唱和爱情歌词与雷鬼低音及反拍同在。",
+          "listen": [
+            "轻柔而旋律化的人声和声",
+            "雷鬼低音与反拍吉他",
+            "慢到中速的乐队律动"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "英国 V&A：Lovers Rock 的音乐和社群档案",
+              "url": "https://www.vam.ac.uk/articles/the-music-is-black-large-print-guide"
+            }
+          ],
+          "parent": "reggae"
+        },
+        {
+          "id": "rocksteady",
+          "name": "洛克斯泰迪",
+          "english": "Rocksteady",
+          "aliases": [
+            "稳拍乐",
+            "Rock Steady"
+          ],
+          "entryType": "style",
+          "origin": "牙买加金斯敦",
+          "era": "1960 年代中后期兴盛",
+          "description": "比许多早期斯卡更从容的节拍给低音和歌唱留出空间。Rocksteady 也为后来雷鬼乐队提供了重要的节奏与人声语汇。",
+          "listen": [
+            "缓于多数早期斯卡的反拍",
+            "有旋律的电贝斯走向",
+            "小组合唱或层叠人声"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼：从斯卡到根源雷鬼的音乐脉络",
+              "url": "https://folklife.si.edu/magazine/black-history-in-roots-reggae-music"
+            }
+          ]
+        },
+        {
           "id": "roots-reggae",
           "name": "根源雷鬼",
           "english": "Roots Reggae",
@@ -1225,7 +1851,8 @@
           "sound": [
             "electric-guitar",
             "keys"
-          ]
+          ],
+          "parent": "reggae"
         },
         {
           "id": "dub",
@@ -1325,6 +1952,42 @@
       "description": "用桑巴和波萨诺瓦对照两种声音，从鲜明的集体打击乐走到近距离的吉他切分。",
       "genres": [
         {
+          "id": "samba-tradition",
+          "name": "桑巴",
+          "english": "Samba",
+          "aliases": [
+            "Samba Carioca",
+            "里约桑巴谱系"
+          ],
+          "entryType": "collection",
+          "origin": "巴西多地，里约热内卢和巴伊亚有重要传统",
+          "era": "20 世纪的城市、社区与节庆场景持续发展",
+          "description": "这里聚焦里约流行桑巴谱系，由小编制歌唱和狂欢节游行条目向下浏览。巴伊亚 Samba de Roda 等地方传统也保有各自的曲目和表演方法。",
+          "listen": [
+            "低鼓与更细的节奏声部交织",
+            "拨弦或打击乐提示切分",
+            "合唱反复回应短小领唱段"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "巴西 IPHAN：里约桑巴的传统范畴",
+              "url": "https://bibliotecadigital.iphan.gov.br/items/f10c8eeb-ff29-48b0-8c92-d12f38a01fa9"
+            },
+            {
+              "label": "联合国教科文组织：巴伊亚 Samba de Roda",
+              "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-reconcavo-of-bahia-00101"
+            }
+          ]
+        },
+        {
           "id": "samba",
           "name": "里约小编制桑巴",
           "english": "Rio Small-ensemble Samba",
@@ -1343,8 +2006,7 @@
             "lyrics": "[Verse]\nQuando a loja fecha a porta\nTem risada no portão\nUma mesa na calçada\nJá virou roda no chão\n\n[Chorus]\nDeixa a luz da rua acesa\nDeixa a roda continuar\nQuem chegou de mão vazia\nTem lugar pra se sentar\n\n[Verse]\nO vizinho traz dois copos\nEu ajeito o violão\nLá de cima alguém responde\nBatucando no balcão\n\n[Chorus]\nDeixa a luz da rua acesa\nDeixa a roda continuar\nQuem chegou de mão vazia\nTem lugar pra se sentar"
           },
           "aliases": [
-            "桑巴",
-            "Samba"
+            "小编制桑巴"
           ],
           "entryType": "style",
           "rhythm": [
@@ -1354,7 +2016,8 @@
             "acoustic-strings",
             "hand-percussion",
             "group-vocals"
-          ]
+          ],
+          "parent": "samba-tradition"
         },
         {
           "id": "bossa-nova",
@@ -1409,7 +2072,8 @@
           "sound": [
             "hand-percussion",
             "group-vocals"
-          ]
+          ],
+          "parent": "samba-tradition"
         }
       ],
       "section": "americas",
@@ -2204,6 +2868,99 @@
             "acoustic-strings",
             "keys"
           ]
+        },
+        {
+          "id": "baroque-concerto-grosso",
+          "name": "巴洛克大协奏曲",
+          "english": "Baroque Concerto Grosso",
+          "aliases": [
+            "大合奏协奏曲",
+            "Concerto Grosso"
+          ],
+          "entryType": "form",
+          "origin": "欧洲，意大利等地的弦乐合奏传统",
+          "era": "17 世纪末至 18 世纪上半叶兴盛",
+          "description": "由小组独奏者和更大的合奏声部交替或对话，音乐的强弱、音色与密度随编制变化。",
+          "listen": [
+            "小组独奏 concertino 与全奏的对照",
+            "通奏低音维持和声骨架",
+            "动机在不同规模的声部之间流动"
+          ],
+          "rhythm": [],
+          "sound": [
+            "acoustic-strings",
+            "keys"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆：亨德尔大协奏曲演出节目册",
+              "url": "https://blogs.loc.gov/music/files/2014/04/Program.Akamus.04.05.2014.pdf"
+            }
+          ],
+          "parent": "baroque-instrumental"
+        },
+        {
+          "id": "classical-string-quartet",
+          "name": "古典主义弦乐四重奏",
+          "english": "Classical-period String Quartet",
+          "aliases": [
+            "维也纳古典弦乐四重奏"
+          ],
+          "entryType": "form",
+          "origin": "欧洲中部，维也纳等场景",
+          "era": "18 世纪后半叶至 19 世纪初",
+          "description": "以古典主义时期的两把小提琴、中提琴和大提琴为例，主题和伴奏角色在四个声部之间转移。四重奏创作延续到其他时期。",
+          "listen": [
+            "四个弦乐声部的主题接力",
+            "高低声部之间的问答",
+            "清楚的句尾与主题回返"
+          ],
+          "rhythm": [],
+          "sound": [
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆：音乐史原始文献",
+              "url": "https://www.loc.gov/collections/moldenhauer-archives/articles-and-essays/guide-to-archives/music-history/"
+            },
+            {
+              "label": "美国国会图书馆：Minguet 四重奏节目与馆藏",
+              "url": "https://blogs.loc.gov/music/files/2017/11/Minguet-Quartett-Program-for-11.17.17.pdf"
+            }
+          ],
+          "parent": "classical-period-instrumental"
+        },
+        {
+          "id": "romantic-piano-nocturne",
+          "name": "浪漫主义钢琴夜曲",
+          "english": "Romantic Piano Nocturne",
+          "aliases": [
+            "钢琴夜曲",
+            "Piano Nocturne"
+          ],
+          "entryType": "form",
+          "origin": "欧洲，钢琴演奏与出版网络",
+          "era": "19 世纪兴盛",
+          "description": "这里选取 Field 与 Chopin 所代表的钢琴夜曲脉络。伴奏衬托歌唱性旋律，部分作品用更紧张的中段对照起初的声音。",
+          "listen": [
+            "钢琴上接近歌唱的旋律",
+            "跨音域的分解和弦衬托",
+            "具有弹性的句末与速度"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "keys"
+          ],
+          "sources": [
+            {
+              "label": "肖邦研究院：夜曲作品体裁与渊源",
+              "url": "https://chopin.nifc.pl/en/chopin/gatunki/11_nokturny"
+            }
+          ],
+          "parent": "romantic-instrumental"
         }
       ]
     },
@@ -3174,6 +3931,96 @@
       "to": "algiers-sanaa",
       "kind": "compare",
       "note": "两个地方传统都传习以 nūba 组织的曲目，比较节奏段落、歌唱与器乐在套曲里的顺序。"
+    },
+    {
+      "from": "acid-house",
+      "to": "deep-house",
+      "kind": "compare",
+      "note": "在共同四拍底鼓上，对照酸性浩室的滑音滤波低音与深浩室的电钢琴和声。"
+    },
+    {
+      "from": "french-filter-house",
+      "to": "dance-pop",
+      "kind": "compare",
+      "note": "两者可共享四拍舞池脉冲，比较滤波采样循环和流行单曲主副歌如何分配注意力。"
+    },
+    {
+      "from": "detroit-techno",
+      "to": "minimal-techno",
+      "kind": "influence",
+      "note": "Robert Hood 等人在底特律场景里发展更稀疏的 Techno 组织，通过少量打击乐和反复动机推进。"
+    },
+    {
+      "from": "minimal-techno",
+      "to": "deep-house",
+      "kind": "compare",
+      "note": "同是四拍舞曲，可以对照少声部循环与丰富、带切分的电钢琴和声。"
+    },
+    {
+      "from": "jungle",
+      "to": "drum-and-bass",
+      "kind": "compare",
+      "note": "两者在历史称呼和声音上重叠。这里从切碎的鼓、人声与 Dub 痕迹切入 Jungle，再比较 DnB 的不同制作分支。"
+    },
+    {
+      "from": "house",
+      "to": "uk-garage",
+      "kind": "influence",
+      "note": "美国浩室等舞曲通过唱片和英国俱乐部传播，当地 DJ 与制作人采用更快、更切分的做法。"
+    },
+    {
+      "from": "two-step-garage",
+      "to": "deep-house",
+      "kind": "compare",
+      "note": "对照被移开而留下空拍的底鼓与每一拍都落下的浩室底鼓。"
+    },
+    {
+      "from": "ska",
+      "to": "rocksteady",
+      "kind": "influence",
+      "note": "牙买加制作人在共同的俱乐部、录音室和歌手网络中改变了节拍速度和低音布局。"
+    },
+    {
+      "from": "rocksteady",
+      "to": "reggae",
+      "kind": "influence",
+      "note": "Rocksteady 的重低音、电声乐队和歌唱语汇为后来的雷鬼提供了直接来源。"
+    },
+    {
+      "from": "lovers-rock",
+      "to": "roots-reggae",
+      "kind": "compare",
+      "note": "两者可共享反拍和低音，比较柔软的抒情合唱与偏根源雷鬼的鼓点和叙事传统。"
+    },
+    {
+      "from": "hardcore-punk",
+      "to": "pop-punk",
+      "kind": "compare",
+      "note": "都可能以快速乐队推进，分别听粗粝短促的喊唱和旋律化的副歌。"
+    },
+    {
+      "from": "hardcore-punk",
+      "to": "thrash-metal",
+      "kind": "influence",
+      "note": "许多激流金属乐队吸收了硬核朋克的速度、停止与重起和紧迫的复合动机。"
+    },
+    {
+      "from": "death-metal",
+      "to": "black-metal",
+      "kind": "compare",
+      "note": "从这里选取的录音范例，比较低沉喉音与较高尖啸，以及厚重短乐句和连续颤音织体。"
+    },
+    {
+      "from": "mandopop-ballad",
+      "to": "cantopop-ballad",
+      "kind": "compare",
+      "note": "都可用钢琴与弦乐推进情绪，注意普通话和粤语歌词与旋律走向相互配合的方式。"
+    },
+    {
+      "from": "classical-string-quartet",
+      "to": "baroque-concerto-grosso",
+      "kind": "compare",
+      "note": "对照四个独立声部交换主题和小组独奏与全奏交替的器乐对话。"
     }
   ],
   "facets": {
