@@ -293,5 +293,10 @@
     "model": "Mureka V7.6",
     "candidate": 1,
     "durationSeconds": 197
+  },
+  "taiwan-campus-folk": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 111
   }
 }

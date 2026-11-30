@@ -2132,7 +2132,13 @@
               "label": "台北流行音乐中心 · 台湾流行音乐常设展",
               "url": "https://www.tmc.taipei/en/blog/show/TMC-Permanent-Exhibition"
             }
-          ]
+          ],
+          "song": {
+            "title": "操场外的木棉",
+            "mode": "vocal",
+            "prompt": "Taiwanese campus folk, late-1970s singer-songwriter sound. Original Mandarin lyrics delivered in a plain student voice, picked acoustic steel-string guitar and small group unison joining the second refrain. One answering guitar line and a natural decrescendo. No full drum kit.",
+            "lyrics": "[Verse]\n借来的吉他少一根弦\n我背着它绕过旧操场\n木棉落在没写完的信\n风把纸页翻回了开头\n\n[Refrain]\n我们沿着同一条小路走\n把没说的事留给枝头\n等明年木棉再开的时候\n你会记得那封信还没寄走"
+          }
         }
       ]
     },
