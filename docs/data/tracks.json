@@ -513,5 +513,85 @@
     "model": "Mureka V9.5",
     "candidate": 1,
     "durationSeconds": 222
+  },
+  "zanzibar-taarab": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 233
+  },
+  "bongo-flava": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 231
+  },
+  "grime": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 179
+  },
+  "uk-drill": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 193
+  },
+  "reggaeton": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 117
+  },
+  "latin-trap": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 107
+  },
+  "arab-taqsim": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 190
+  },
+  "lovers-rock": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 202
+  },
+  "rocksteady": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 168
+  },
+  "dance-pop": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 158
+  },
+  "haitian-konpa": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 245
+  },
+  "mauritian-sega-tipik": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 202
+  },
+  "rockabilly": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 117
+  },
+  "garage-rock": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 177
+  },
+  "grunge": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 167
+  },
+  "hardcore-punk": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 98
   }
 }
