@@ -18,7 +18,7 @@
     },
     {
       "id": "africa",
-      "name": "非洲流行音乐"
+      "name": "非洲城市与地方音乐"
     },
     {
       "id": "mena",
@@ -35,6 +35,10 @@
     {
       "id": "east-southeast-asia",
       "name": "东亚与东南亚传统"
+    },
+    {
+      "id": "oceania",
+      "name": "大洋洲与太平洋传统"
     }
   ],
   "families": [
@@ -2543,6 +2547,370 @@
       ]
     },
     {
+      "id": "andean-community",
+      "section": "americas",
+      "name": "安第斯高地歌舞与合奏",
+      "english": "Andean Highland Songs & Ensembles",
+      "color": "#8d704b",
+      "description": "以秘鲁高地的歌曲、阿伊马拉排箫合奏和曼塔罗地区的舞蹈为例，比较地方编制与节奏如何配合表演。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "huayno",
+          "name": "瓦伊诺",
+          "english": "Huayno",
+          "aliases": [
+            "Huayño",
+            "Waynu",
+            "瓦伊纽"
+          ],
+          "entryType": "collection",
+          "origin": "秘鲁、玻利维亚等安第斯高地，地域变体众多",
+          "era": "长期口传，20 世纪以来有多种地方录音",
+          "description": "Huayno 是安第斯舞蹈歌曲的大类。这里取秘鲁高地部分录音，歌句常与短器乐主题交替，反复的节奏适合成对或群体舞动。",
+          "listen": [
+            "短而易回返的歌唱旋律",
+            "二分脉冲下的长短节奏",
+            "各地弦乐、吹管等不同的伴奏"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼 Folkways：秘鲁 Huayno 田野录音",
+              "url": "https://folkways.si.edu/huayno-music-of-peru-vol-1/latin-world/music/album/smithsonian"
+            }
+          ]
+        },
+        {
+          "id": "aymara-sikuri",
+          "name": "阿伊马拉锡库里合奏",
+          "english": "Aymara Sikuri Ensembles",
+          "aliases": [
+            "Sikuri",
+            "Siku",
+            "齐库里"
+          ],
+          "entryType": "tradition",
+          "origin": "秘鲁与玻利维亚高原，普诺及的的喀喀湖周边等地",
+          "era": "社群传统长期传承，在节庆、庆典和现代合奏中延续",
+          "description": "本条选取把一条排箫旋律分给互补声部演奏的做法。合奏者分工吹奏，鼓的脉冲可以把多组呼吸和步伐连起来。",
+          "listen": [
+            "两组排箫的互补发声",
+            "同类吹管以不同音区叠置",
+            "鼓保持集体行进的脉冲"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "winds"
+          ],
+          "sources": [
+            {
+              "label": "秘鲁国会：锡库与锡库里合奏的安第斯遗产资料",
+              "url": "https://comunicaciones.congreso.gob.pe/noticias/sustentan-en-la-comision-de-educacion-del-parlamento-andino-que-siku-y-sikuri-sean-declarados-referentes-del-patrimonio-cultural-andino/"
+            }
+          ]
+        },
+        {
+          "id": "huaylarsh",
+          "name": "曼塔罗瓦伊拉什",
+          "english": "Huaylarsh",
+          "aliases": [
+            "Huaylash",
+            "Waylarsh",
+            "曼塔罗舞曲"
+          ],
+          "entryType": "form",
+          "origin": "秘鲁中部曼塔罗山谷、万卡约周边",
+          "era": "地方庆典长期传承，近现代发展多种舞台编制",
+          "description": "Huaylarsh 的舞步、队列和节奏共同组织表演。本条聚焦带有典型地方乐队的范例，以萨克斯、单簧管、小提琴和竖琴配合舞者。",
+          "listen": [
+            "管乐和弦乐在同一主题上配合",
+            "脚步和乐句共同标示重音",
+            "反复乐句对应舞步组合"
+          ],
+          "rhythm": [],
+          "sound": [
+            "winds",
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "秘鲁文化部：瓦伊拉什古老与现代变体的遗产说明",
+              "url": "https://geoportal.cultura.gob.pe/assets/patinmaterial/archivos/doc/ba_57b6133ebaa79.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trinidad-carnival",
+      "section": "americas",
+      "name": "特立尼达狂欢节音乐",
+      "english": "Trinidad Carnival Musics",
+      "color": "#b37448",
+      "description": "从歌手的时事歌词进入巡游的歌舞和钢鼓乐队，比较相交的狂欢节场景如何形成各自的声音。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "trinidad-calypso",
+          "name": "卡利普索",
+          "english": "Trinidad Calypso",
+          "aliases": [
+            "卡里普索",
+            "Calypso",
+            "Kaiso"
+          ],
+          "entryType": "style",
+          "origin": "特立尼达和多巴哥，尤以特立尼达的狂欢节表演为代表",
+          "era": "19 世纪末至 20 世纪上半叶经演出与录音广传",
+          "description": "歌手以时事观察、讽刺和讲故事与听众交锋。反复副歌、合唱应答和律动清楚的乐队伴奏帮助歌词进入公共场合。",
+          "listen": [
+            "节奏分明的故事唱词",
+            "容易回唱的副歌",
+            "小乐队短句回应领唱"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "solo-voice",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "特立尼达和多巴哥国家图书馆：卡利普索档案",
+              "url": "https://www.nalis.gov.tt/resources/tt-content-guide/calypso/"
+            },
+            {
+              "label": "史密森尼 Folkways：Lord Invader 卡利普索录音",
+              "url": "https://folkways.si.edu/lord-invader/calypso/caribbean-world/music/album/smithsonian"
+            }
+          ]
+        },
+        {
+          "id": "soca",
+          "name": "索卡舞曲",
+          "english": "Soca",
+          "aliases": [
+            "索卡",
+            "Soca Music"
+          ],
+          "entryType": "style",
+          "origin": "特立尼达和多巴哥，后进入加勒比其他狂欢节",
+          "era": "1970 年代以来发展成多个巡游与舞池分支",
+          "description": "索卡延续狂欢节的歌舞语境，以更强调舞步和群体参与的循环推动歌曲。本条取速度较快的巡游制作作范例。",
+          "listen": [
+            "连续驱动舞步的底鼓和高频打击声",
+            "反复出现的短副歌和指令性唱句",
+            "快速层叠的贝斯及键盘动机"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electronic-beats",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "特立尼达和多巴哥国家图书馆：卡利普索档案",
+              "url": "https://www.nalis.gov.tt/resources/tt-content-guide/calypso/"
+            },
+            {
+              "label": "特立尼达和多巴哥国家图书馆：狂欢节演出传统",
+              "url": "https://www.nalis.gov.tt/resources/tt-content-guide/carnival/"
+            }
+          ]
+        },
+        {
+          "id": "trinidad-steelband",
+          "name": "特立尼达钢鼓乐队",
+          "english": "Trinidad Steelband",
+          "aliases": [
+            "钢鼓合奏",
+            "Steelpan Orchestra",
+            "Steel Band"
+          ],
+          "entryType": "tradition",
+          "origin": "特立尼达和多巴哥的街区、狂欢节与 Panorama 演出",
+          "era": "20 世纪中叶形成钢鼓乐队实践",
+          "description": "不同大小和音区的钢鼓组成乐队，可把同一曲调安排成高音旋律、中音切分和低音轮廓。本条聚焦狂欢节音乐的钢鼓合奏。",
+          "listen": [
+            "钢鼓在高、中、低音区的清脆击奏",
+            "相同动机在不同声部轮换",
+            "密集织体中仍清楚的合奏重音"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "metal-percussion"
+          ],
+          "sources": [
+            {
+              "label": "特立尼达和多巴哥国家图书馆：钢鼓乐队档案",
+              "url": "https://www.nalis.gov.tt/resources/tt-content-guide/steelband/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dominican-dance",
+      "section": "americas",
+      "name": "多米尼加舞曲",
+      "english": "Dominican Dance Music",
+      "color": "#a9655a",
+      "description": "比较典型梅伦格的手风琴和鼓与巴恰塔的拨弦节拍，可从两种成对跳舞的音乐听起。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "dominican-merengue",
+          "name": "多米尼加梅伦格",
+          "english": "Dominican Merengue",
+          "aliases": [
+            "梅伦格",
+            "Merengue Típico",
+            "Merengue"
+          ],
+          "entryType": "tradition",
+          "origin": "多米尼加共和国，民间与都市舞池均有不同分支",
+          "era": "19 世纪以来发展，20 世纪传播增广",
+          "description": "成对舞蹈与反复乐句相伴。本条选典型梅伦格的小编制范例，手风琴唱出旋律，tambora 双面鼓与 güira 金属刮奏塑造走步。",
+          "listen": [
+            "手风琴连贯的短旋律",
+            "Tambora 的双面鼓点",
+            "Güira 持续刮奏给出细密拍点"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [],
+          "sources": [
+            {
+              "label": "联合国教科文组织：多米尼加梅伦格音乐与舞蹈",
+              "url": "https://ich.unesco.org/es/RL/la-musica-y-el-baile-del-merengue-en-la-republica-dominicana-01162"
+            }
+          ]
+        },
+        {
+          "id": "dominican-bachata",
+          "name": "多米尼加巴恰塔",
+          "english": "Dominican Bachata",
+          "aliases": [
+            "巴恰塔",
+            "Bachata"
+          ],
+          "entryType": "tradition",
+          "origin": "多米尼加共和国及其侨民网络",
+          "era": "20 世纪发展成鲜明的吉他歌曲与舞蹈实践",
+          "description": "这里聚焦用原声吉他两声部演奏的范例，歌唱常叙述感情与日常。吉他、贝斯、邦戈和 güira 分层配合，方便听舞步的起落。",
+          "listen": [
+            "高音乐句与分解和弦之间的吉他应答",
+            "邦戈和金属刮奏的细节",
+            "情歌主唱与重复的舞步脉冲"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：多米尼加巴恰塔",
+              "url": "https://ich.unesco.org/es/RL/la-bachata-dominicana-01514"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "haitian-performance",
+      "section": "americas",
+      "name": "海地行进与舞厅音乐",
+      "english": "Haitian Processional & Dance Music",
+      "color": "#9a7147",
+      "description": "把街道行进中的分工和舞厅乐队中的分层节拍分开听，比较这两类实践各自的队伍、乐器和场景。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "haitian-rara",
+          "name": "海地拉拉行进乐",
+          "english": "Haitian Rara",
+          "aliases": [
+            "拉拉",
+            "Rara",
+            "Haitian Rara Festival"
+          ],
+          "entryType": "tradition",
+          "origin": "海地各地社区和复活节前的行进活动",
+          "era": "长期随社区游行与节令演出传承",
+          "description": "沿街移动的参与者以歌唱、鼓乐与号管组成声音队伍。一些号管各吹少数音，旋律或音型由多名吹奏者接续。",
+          "listen": [
+            "竹或金属号管互相补位",
+            "维持行进的鼓乐与摇器",
+            "领唱和随队群声交替"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "winds",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼 Folkways：海地 Rara 和多米尼加 Gaga 的节庆录音",
+              "url": "https://folkways.si.edu/caribbean-revels-haitian-rara-and-dominican-gaga/latin-world/music/album/smithsonian"
+            }
+          ]
+        },
+        {
+          "id": "haitian-konpa",
+          "name": "海地孔帕舞曲",
+          "english": "Haitian Konpa",
+          "aliases": [
+            "Konpa",
+            "Compas",
+            "Kompa",
+            "Compas Direct"
+          ],
+          "entryType": "style",
+          "origin": "海地太子港等都市场景，后由海地社群跨地传播",
+          "era": "1950 年代的舞厅乐队兴起，随后发展为多种编制",
+          "description": "孔帕通过稳定的舞步脉冲组织歌唱和乐队伴奏。早期大乐队与后来的吉他组合、电子编制在各自场景持续演奏。",
+          "listen": [
+            "持续的中速舞蹈律动",
+            "吉他或吹管填句交替",
+            "人声合唱和乐队短句穿插"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：海地 Compas",
+              "url": "https://ich.unesco.org/en/RL/the-compas-of-haiti-02273"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "west-african-pop",
       "section": "africa",
       "name": "西非高生活与城市流行",
@@ -2845,6 +3213,429 @@
           "sound": [
             "electric-guitar",
             "group-vocals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "swahili-coast",
+      "section": "africa",
+      "name": "斯瓦希里海岸合奏",
+      "english": "Swahili Coastal Ensembles",
+      "color": "#597f78",
+      "description": "以桑给巴尔为入口，比较斯瓦希里语歌唱在剧场式大乐队和婚庆小合奏中的处理。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "zanzibar-taarab",
+          "name": "桑给巴尔塔拉卜",
+          "english": "Zanzibari Taarab",
+          "aliases": [
+            "塔拉布",
+            "Taarab",
+            "Tarabu"
+          ],
+          "entryType": "tradition",
+          "origin": "坦桑尼亚桑给巴尔及斯瓦希里海岸",
+          "era": "19 世纪末至 20 世纪在宫廷、俱乐部与婚庆场景发展",
+          "description": "塔拉卜以斯瓦希里语诗歌和旋律演唱为中心。本条聚焦桑给巴尔管弦型编制，小提琴、乌德琴、卡农琴和手鼓等声部围绕歌唱展开。",
+          "listen": [
+            "旋律领唱在诗句末延展",
+            "弓弦与拨弦补写歌唱旋律",
+            "手鼓低拍贯穿唱段与器乐过门"
+          ],
+          "rhythm": [],
+          "sound": [
+            "solo-voice",
+            "acoustic-strings",
+            "hand-percussion"
+          ],
+          "sources": [
+            {
+              "label": "桑给巴尔塔拉卜田野研究：20 世纪的音乐俱乐部与编制",
+              "url": "https://www.routledge.com/Taarab-Music-in-Zanzibar-in-the-Twentieth-Century-A-Story-of-Old-is-Gold-and-Flying-Spirits/Fargion/p/book/9781138247246"
+            }
+          ]
+        },
+        {
+          "id": "zanzibar-kidumbak",
+          "name": "桑给巴尔基敦巴克",
+          "english": "Zanzibari Kidumbak",
+          "aliases": [
+            "Kidumbak",
+            "基敦巴克"
+          ],
+          "entryType": "tradition",
+          "origin": "坦桑尼亚桑给巴尔",
+          "era": "20 世纪小型聚会与婚庆演出中延续",
+          "description": "两只调音不同的小陶鼓为婚庆小乐队定下脉冲。小提琴提示换歌，低音乐器与摇响器支撑从熟悉的歌曲片段串接到舞蹈的一段表演。",
+          "listen": [
+            "两只陶鼓的不同音高",
+            "小提琴短句为歌唱转接",
+            "熟悉的歌句逐次加快并接成串曲"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "hand-percussion",
+            "acoustic-strings",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "印度洋历史声音档案：桑给巴尔 Kidumbak 田野录音与乐队口述",
+              "url": "https://www.phoi.io/index.php/Articles/Display/Details/id/550"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tanzanian-urban",
+      "section": "africa",
+      "name": "坦桑尼亚都市音乐",
+      "english": "Tanzanian Urban Music",
+      "color": "#9c7647",
+      "description": "从达累斯萨拉姆出发，对照斯瓦希里语流行说唱和超高速电子舞池的声线与节奏。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "bongo-flava",
+          "name": "邦戈流行",
+          "english": "Bongo Flava",
+          "aliases": [
+            "Bongo Flavour",
+            "邦戈弗拉瓦",
+            "Bongo Fleva"
+          ],
+          "entryType": "collection",
+          "origin": "坦桑尼亚达累斯萨拉姆等城市",
+          "era": "1990 年代成长，此后形成多样流行录音",
+          "description": "这类坦桑尼亚都市流行歌曲借鉴嘻哈和 R&B 等语汇，也吸纳本地舞曲与语言。本条聚焦斯瓦希里语主唱和说唱并用的录音。",
+          "listen": [
+            "斯瓦希里语说唱与旋律唱句轮换",
+            "钩子明显的短副歌",
+            "电子节拍给连贯词句留空"
+          ],
+          "rhythm": [],
+          "sound": [
+            "rap",
+            "electronic-beats"
+          ],
+          "sources": [
+            {
+              "label": "坦桑尼亚都市音乐田野研究：嘻哈与 Bongo Flava",
+              "url": "https://www.journals.codesria.org/index.php/ad/en/article/view/968"
+            }
+          ]
+        },
+        {
+          "id": "singeli",
+          "name": "辛格利舞曲",
+          "english": "Singeli",
+          "aliases": [
+            "辛盖利",
+            "Singeli Music"
+          ],
+          "entryType": "style",
+          "origin": "坦桑尼亚达累斯萨拉姆",
+          "era": "21 世纪初以来的街区派对与制作人场景",
+          "description": "快速电子节拍以极短的打击乐和旋律片段形成循环，MC 可以用斯瓦希里语短句、应答和呼喊穿插在其中。",
+          "listen": [
+            "极快且重复的打击乐循环",
+            "高音短句与采样不断回返",
+            "MC 以紧密的节奏短句切入"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electronic-beats",
+            "rap",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "Bandcamp Daily：制作人 Sisso 与 Maiko 口述 Singeli",
+              "url": "https://daily.bandcamp.com/features/sisso-maiko-nyege-nyege-interview"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kenyan-luo-music",
+      "section": "africa",
+      "name": "肯尼亚卢奥鼓乐与流行",
+      "english": "Kenyan Luo Popular & Drum Music",
+      "color": "#907a49",
+      "description": "比较卢奥地区的吉他舞曲与鼓乐演出，再沿曲目联系听它们进入肯尼亚的都市舞台。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "benga",
+          "name": "本加舞曲",
+          "english": "Benga",
+          "aliases": [
+            "本加",
+            "Benga Beat"
+          ],
+          "entryType": "style",
+          "origin": "肯尼亚西部卢奥地区，后由不同语言的乐队传播",
+          "era": "20 世纪中叶至 1970 年代形成并广传",
+          "description": "电吉他、贝斯与歌唱构成流动的舞曲织体。早期卢奥音乐家把地方歌唱和器乐句法带进电声乐队，随后各地有自己的 Benga 做法。",
+          "listen": [
+            "快速、清楚的电吉他交错乐句",
+            "有独立轮廓的活动贝斯",
+            "歌唱段与长器乐舞段交替"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "国际非洲音乐图书馆：肯尼亚 Benga 与卢奥音乐田野研究",
+              "url": "https://journal.ru.ac.za/index.php/africanmusic/article/download/1888/965"
+            }
+          ]
+        },
+        {
+          "id": "ohangla",
+          "name": "奥汉格拉",
+          "english": "Ohangla",
+          "aliases": [
+            "Ohangla Music",
+            "奥杭格拉"
+          ],
+          "entryType": "tradition",
+          "origin": "肯尼亚西部卢奥社群，现代演出遍及多地",
+          "era": "地方仪式与聚会传统延续，当代进入电声舞台",
+          "description": "本条沿鼓乐和歌唱两个入口聆听。鼓手用重复节奏推动舞动，歌手与群体以应答、重复或口头叙述发展唱段。",
+          "listen": [
+            "鼓组反复节奏和突然加重的回合",
+            "领唱与群声回应",
+            "节奏随舞者动作和场景改变"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "内罗毕大学：肯尼亚西亚亚县 Ohangla 的田野研究",
+              "url": "https://erepository.uonbi.ac.ke/items/8e1c8205-b775-4bae-9570-8f5c3938db17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indian-ocean-dance",
+      "section": "africa",
+      "name": "西印度洋岛屿歌舞",
+      "english": "Western Indian Ocean Island Music",
+      "color": "#8c765c",
+      "description": "比较毛里求斯、罗德里格斯和留尼汪的地方歌舞，细听鼓、摇器和克里奥尔语应答的组合。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "mauritian-sega-tipik",
+          "name": "毛里求斯传统塞加",
+          "english": "Mauritian Sega Tipik",
+          "aliases": [
+            "Sega Typique",
+            "塞加舞曲"
+          ],
+          "entryType": "tradition",
+          "origin": "毛里求斯主岛",
+          "era": "由历代毛里求斯克里奥尔社群传承，延续至当代",
+          "description": "演唱、鼓与舞步彼此配合。领唱可以就日常话题即兴，舞者和歌者常在三角铁、摇器与大鼓组成的节奏中回应。",
+          "listen": [
+            "手拍 ravann 框鼓",
+            "三角铁和 maravann 摇器分工",
+            "克里奥尔语领唱和合唱应答"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "hand-percussion",
+            "metal-percussion",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：毛里求斯传统塞加",
+              "url": "https://ich.unesco.org/en/RL/traditional-mauritian-sega-01003"
+            }
+          ]
+        },
+        {
+          "id": "rodrigues-sega-tambour",
+          "name": "罗德里格斯鼓乐塞加",
+          "english": "Rodrigues Sega Tambour",
+          "aliases": [
+            "Sega Tambour",
+            "罗岛塞加"
+          ],
+          "entryType": "tradition",
+          "origin": "毛里求斯罗德里格斯岛",
+          "era": "岛上社群长期传承，至今用于聚会和节庆",
+          "description": "由鼓和其他敲击、摇响乐器支持的歌舞。领唱为人群组织唱段，歌曲可以随参与者和当下事件而变。",
+          "listen": [
+            "大鼓持续的舞蹈脉冲",
+            "重复而有变体的唱段",
+            "歌者、舞者与打击乐相互提示"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "hand-percussion",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：罗德里格斯鼓乐塞加",
+              "url": "https://ich.unesco.org/en/lists?RL=01257"
+            }
+          ]
+        },
+        {
+          "id": "reunion-maloya",
+          "name": "留尼汪马洛亚",
+          "english": "Réunion Maloya",
+          "aliases": [
+            "Maloya",
+            "马洛亚"
+          ],
+          "entryType": "tradition",
+          "origin": "留尼汪岛",
+          "era": "在岛上受奴役者及其后代的社群中发展，后进入公开演出",
+          "description": "Maloya 把克里奥尔语的领唱与应答、舞动和有层次的打击声连在一起。本条聚焦以传统打击乐伴奏的演出。",
+          "listen": [
+            "Roulèr 大鼓打出低音重心",
+            "Kayamb 摇器形成密集纹理",
+            "领唱随群声回应伸展或缩短唱句"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "hand-percussion",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：留尼汪 Maloya",
+              "url": "https://ich.unesco.org/en/RL/maloya-00249"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mande-jeli",
+      "section": "africa",
+      "name": "曼德叙事乐人与器乐",
+      "english": "Mandé Jeli & Instrumental Traditions",
+      "color": "#8f6b46",
+      "description": "由杰利的唱述和科拉琴进入曼德的职业乐人传统，再对照围绕索索巴拉保存的木琴曲目。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "mande-jeli-performance",
+          "name": "曼德杰利唱述",
+          "english": "Mandé Jeli Performance",
+          "aliases": [
+            "曼德贾利",
+            "Jaliya",
+            "Jeli",
+            "Mandé Griot"
+          ],
+          "entryType": "tradition",
+          "origin": "西非曼德文化区，如马里、几内亚、塞内加尔、冈比亚等地",
+          "era": "世代传承，在酬答、纪念活动和公开演出中延续",
+          "description": "杰利是组织谱系赞颂、叙事和音乐的一类职业乐人。不同家族与演出采用歌唱、说述、科拉琴、弦乐或巴拉丰等不同组合。",
+          "listen": [
+            "赞颂或故事段落在唱与说之间转换",
+            "短器乐动机承托较长人声句",
+            "歌者与乐手对话或自行伴奏"
+          ],
+          "rhythm": [],
+          "sound": [
+            "solo-voice",
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼 Folkways：曼德 Jaliya 演出录音与说明",
+              "url": "https://folkways.si.edu/badenya-manden-jaliya-in-new-york-city/islamica-world/music/album/smithsonian"
+            }
+          ]
+        },
+        {
+          "id": "mande-jeli-kora",
+          "name": "杰利科拉琴唱奏",
+          "english": "Kora Performance in Mandé Jaliya",
+          "aliases": [
+            "科拉琴",
+            "Kora",
+            "曼德科拉"
+          ],
+          "entryType": "form",
+          "origin": "西非塞内冈比亚及曼德乐人网络",
+          "era": "随曲目与家族长期传承，有现代独奏和合奏录音",
+          "description": "这里聚焦杰利使用科拉琴的唱奏范例。两手可把重复的伴奏与即时的短变奏分开，使人声叙述在持续拨弦中保有空间。",
+          "listen": [
+            "连续交错拨奏的高低音",
+            "循环伴奏里插入更快的旋律装饰",
+            "人声唱句与琴音相间"
+          ],
+          "rhythm": [],
+          "sound": [
+            "acoustic-strings",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼 Folkways：Foday Musa Suso 的冈比亚科拉琴录音",
+              "url": "https://folkways.si.edu/foday-musa-suso/kora-music-from-the-gambia/islamica-world/album/smithsonian"
+            }
+          ],
+          "parent": "mande-jeli-performance"
+        },
+        {
+          "id": "sosso-bala-performance",
+          "name": "索索巴拉史诗演奏",
+          "english": "Sosso-Bala Performance",
+          "aliases": [
+            "Sosso Bala",
+            "索索巴拉文化空间"
+          ],
+          "entryType": "tradition",
+          "origin": "几内亚尼亚加索拉的曼丁文化场景",
+          "era": "与曼丁历史和史诗传承长期相连",
+          "description": "受托者传习围绕一件历史巴拉丰的曲目与演奏实践。木制音板与葫芦共鸣器发声，使其在以人声为中心的叙事文化中具有明确音色。",
+          "listen": [
+            "木音板和葫芦共鸣的短音",
+            "反复动机间插入旋律变化",
+            "曲目与地方史诗和记忆相连"
+          ],
+          "rhythm": [],
+          "sound": [],
+          "sources": [
+            {
+              "label": "联合国教科文组织：索索巴拉文化空间",
+              "url": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009"
+            }
           ]
         }
       ]
@@ -4432,6 +5223,282 @@
           ]
         }
       ]
+    },
+    {
+      "id": "maori-vocal-performance",
+      "section": "oceania",
+      "name": "毛利歌舞与吟唱",
+      "english": "Māori Song, Chant & Dance",
+      "color": "#6f7754",
+      "description": "从哈卡的集体动作、动作歌到悼歌，对照毛利语声线、文字和身体动作各自如何参与表演。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "maori-haka",
+          "name": "毛利哈卡",
+          "english": "Māori Haka",
+          "aliases": [
+            "哈卡",
+            "Haka"
+          ],
+          "entryType": "form",
+          "origin": "奥特亚罗瓦／新西兰的毛利社群",
+          "era": "各地长期传承，也在社区活动与比赛中继续创作",
+          "description": "哈卡结合集体发声和动作，题材与场景包括迎接、纪念、表达立场等多种用途。本条聚焦众人跟随同一文字和节拍提示的演出。",
+          "listen": [
+            "同时发声的节奏化毛利语",
+            "躯干和手脚动作标出重音",
+            "领场呼声与集体回应"
+          ],
+          "rhythm": [],
+          "sound": [
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "新西兰 Te Ara：毛利卡帕哈卡表演形式",
+              "url": "https://teara.govt.nz/en/kapa-haka/page-1"
+            }
+          ]
+        },
+        {
+          "id": "maori-waiata-a-ringa",
+          "name": "毛利动作歌",
+          "english": "Waiata-ā-ringa",
+          "aliases": [
+            "Waiata a Ringa",
+            "Action Song"
+          ],
+          "entryType": "form",
+          "origin": "奥特亚罗瓦／新西兰",
+          "era": "20 世纪毛利舞台、社群和公共演出中发展",
+          "description": "歌者用手势与身体动作传达歌词内容或节拍。歌曲可由群体齐唱或合唱，以共同的歌词与动作维持队列的步调。",
+          "listen": [
+            "同一句旋律随集体动作前进",
+            "手势与词句含义对应",
+            "群体持续的歌唱与步伐"
+          ],
+          "rhythm": [],
+          "sound": [
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "新西兰 Te Ara：1960 年毛利动作歌演出与访谈录像",
+              "url": "https://teara.govt.nz/mi/video/43926/nga-parakitihi-waiata-a-ringa-i-te-tau-1960"
+            }
+          ]
+        },
+        {
+          "id": "maori-waiata-tangi",
+          "name": "毛利悼歌",
+          "english": "Waiata Tangi",
+          "aliases": [
+            "Waiata Tangi",
+            "Māori Lament"
+          ],
+          "entryType": "form",
+          "origin": "奥特亚罗瓦／新西兰毛利社群",
+          "era": "传统曲目长期口传，也有珍重保存的文字与录音",
+          "description": "吟唱者用悼歌表达失去、乡土、亲族和记忆。这里以无器乐伴奏的吟唱为听例，句长与词的内容和呼吸关系紧密。",
+          "listen": [
+            "贴着词句运动的旋律",
+            "乐句在停顿和终止后回到相关动机",
+            "无器乐支撑的人声音色"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "unaccompanied-voice"
+          ],
+          "sources": [
+            {
+              "label": "新西兰 Te Ara：毛利传统歌曲与悼歌",
+              "url": "https://teara.govt.nz/en/traditional-maori-songs-waiata-tawhito"
+            },
+            {
+              "label": "新西兰 Te Ara：毛利悼歌《E pā tō hau》录音实例",
+              "url": "https://teara.govt.nz/en/music/44160/e-pa-to-hau"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hawaiian-performance",
+      "section": "oceania",
+      "name": "夏威夷吟唱、呼啦与吉他",
+      "english": "Hawaiian Chant, Hula & Guitar",
+      "color": "#6e7f6a",
+      "description": "从独立吟唱、伴随舞步的歌唱及松弦吉他三个入口听夏威夷的文字、身体动作和器乐。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "hawaiian-oli",
+          "name": "夏威夷奥利吟唱",
+          "english": "Hawaiian Oli",
+          "aliases": [
+            "Oli",
+            "夏威夷吟诵"
+          ],
+          "entryType": "form",
+          "origin": "夏威夷群岛的夏威夷语文化场景",
+          "era": "长期传承，在仪式、迎接和公开演出中有不同用法",
+          "description": "以人声带出诗句、记忆和场合的吟唱。这里选取独立演唱的范例，听字句、停连和音节装饰怎样决定旋律。",
+          "listen": [
+            "夏威夷语字句直接塑造声线",
+            "词尾延长或多次转音",
+            "无器乐伴奏下的人声起音和气息"
+          ],
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "solo-voice",
+            "unaccompanied-voice"
+          ],
+          "sources": [
+            {
+              "label": "夏威夷大学：Oli 的教学与公开资料",
+              "url": "https://www.hawaii.edu/kawaihapai/hana-list/oli/"
+            }
+          ]
+        },
+        {
+          "id": "hula-kahiko",
+          "name": "古典风格呼啦",
+          "english": "Hula Kahiko",
+          "aliases": [
+            "传统呼啦",
+            "古典呼拉舞",
+            "Kahiko"
+          ],
+          "entryType": "tradition",
+          "origin": "夏威夷群岛",
+          "era": "传统曲目经师承与近现代的复兴运动延续",
+          "description": "演出以舞者的手势、脚步和吟唱实现同一段文本。Ipu 或鼓等打击乐可用来提示节拍和动作转换。",
+          "listen": [
+            "与舞步一致的葫芦打击或鼓点",
+            "吟唱紧扣歌词及手势",
+            "重复动作和乐句之间的转换"
+          ],
+          "rhythm": [],
+          "sound": [
+            "hand-percussion"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼 Folkways：夏威夷音乐的吟唱、舞蹈和弦乐录音",
+              "url": "https://folkways.si.edu/na-leo-hawaii/music/article/smithsonian"
+            }
+          ]
+        },
+        {
+          "id": "hawaiian-slack-key",
+          "name": "夏威夷松弦吉他",
+          "english": "Hawaiian Slack-key Guitar",
+          "aliases": [
+            "Kī Hōʻalu",
+            "Ki Hoalu",
+            "Slack Key Guitar",
+            "松弦吉他"
+          ],
+          "entryType": "tradition",
+          "origin": "夏威夷群岛",
+          "era": "19 世纪吉他传入后发展，录音与舞台实践长期延续",
+          "description": "演奏者使用不同的松弦定弦建立共鸣，以指弹同时处理低音、和弦与高音旋律。这里聚焦吉他独奏的声音。",
+          "listen": [
+            "开放弦余音与和弦共鸣",
+            "交替低音支撑高音旋律",
+            "拇指与高音手指彼此独立"
+          ],
+          "rhythm": [],
+          "sound": [
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼 Folkways：夏威夷音乐的吟唱、舞蹈和弦乐录音",
+              "url": "https://folkways.si.edu/na-leo-hawaii/music/article/smithsonian"
+            },
+            {
+              "label": "夏威夷大学：夏威夷弦乐与松弦吉他的馆藏演出",
+              "url": "https://www.hawaii.edu/news/2022/10/14/a-century-of-hawaiian-strings/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yolngu-performance",
+      "section": "oceania",
+      "name": "约尔恩古歌唱与乐舞",
+      "english": "Yolŋu Song & Dance",
+      "color": "#87745d",
+      "description": "以东北阿纳姆地约尔恩古音乐人在公开演出中呈现的唱段与乐舞为例，聚焦歌声、击节和动作的分工。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "yolngu-manikay",
+          "name": "约尔恩古马尼凯",
+          "english": "Yolŋu Manikay",
+          "aliases": [
+            "Manikay",
+            "Yolngu Clan Songs"
+          ],
+          "entryType": "tradition",
+          "origin": "澳大利亚北领地东北阿纳姆地，约尔恩古社群",
+          "era": "曲目随家族和地方传承，有公开唱片与演出范例",
+          "description": "马尼凯是一类与族群关系、地方记忆和公开或仪式场景相连的歌曲。本条用公开演出中的击节、人声和持续声部为听例。",
+          "listen": [
+            "短而清楚的吟唱旋律回返",
+            "击节木棒标示推进和句尾",
+            "持续的吹奏声部托住人声"
+          ],
+          "rhythm": [],
+          "sound": [
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "澳大利亚国家博物馆：约尔恩古社群由来及文化词汇",
+              "url": "https://www.nma.gov.au/exhibitions/yalangbara/glossary"
+            },
+            {
+              "label": "阿德莱德艺术节：约尔恩古音乐人的 Bunggul 公开演出资料",
+              "url": "https://2020.adelaidefestival.com.au/events/bunggul/"
+            }
+          ]
+        },
+        {
+          "id": "yolngu-bunggul",
+          "name": "约尔恩古布恩古尔乐舞",
+          "english": "Yolŋu Buŋgul",
+          "aliases": [
+            "Bunggul",
+            "Buŋgul",
+            "Yolngu Bunggul"
+          ],
+          "entryType": "form",
+          "origin": "澳大利亚东北阿纳姆地，约尔恩古社群",
+          "era": "传统演出长期延续，也有公开舞台版本",
+          "description": "本条聚焦布恩古尔的公开乐舞演出。歌唱与舞蹈通过击节组织段落，舞者和歌手的职责各有分工。",
+          "listen": [
+            "击节和持续音提示动作转换",
+            "歌唱段与舞者的步伐配合",
+            "脉冲和重复唱句带动群体表演"
+          ],
+          "rhythm": [],
+          "sound": [],
+          "sources": [
+            {
+              "label": "阿德莱德艺术节：Bunggul 公开舞台节目",
+              "url": "https://2020.adelaidefestival.com.au/events/bunggul/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "relations": [
@@ -5112,6 +6179,144 @@
       "to": "renaissance-sacred-motet",
       "kind": "compare",
       "note": "两种都可听到复调模仿，比较礼仪成套经文和独立经文设置怎样安排材料。"
+    },
+    {
+      "from": "zanzibar-taarab",
+      "to": "zanzibar-kidumbak",
+      "kind": "compare",
+      "note": "两者共享一些斯瓦希里语曲目，比较弦乐队支撑领唱和两只小鼓引导婚庆串曲的声音。"
+    },
+    {
+      "from": "zanzibar-taarab",
+      "to": "iraqi-maqam",
+      "kind": "compare",
+      "note": "对照手鼓、拨弦乐器和歌唱声部的分工，也听歌词语言、旋律路线和演出场景的差异。"
+    },
+    {
+      "from": "bongo-flava",
+      "to": "latin-trap",
+      "kind": "compare",
+      "note": "两者可以用说唱和旋律化副歌处理本地语言，比较斯瓦希里语叙述与西语 Trap 中半速、低频的安排。"
+    },
+    {
+      "from": "bongo-flava",
+      "to": "singeli",
+      "kind": "compare",
+      "note": "在同一城市音乐网络里对照常见的单曲主副歌与高速舞池循环。"
+    },
+    {
+      "from": "singeli",
+      "to": "jungle",
+      "kind": "compare",
+      "note": "两者都有高速运动感，比较 Singeli 的短击打循环与 Jungle 中被重组的碎拍和低频。"
+    },
+    {
+      "from": "benga",
+      "to": "soukous",
+      "kind": "compare",
+      "note": "都能听到长舞段中互锁的电吉他，可以对照吉他短句、低音和领唱在不同地区的搭配。"
+    },
+    {
+      "from": "benga",
+      "to": "ohangla",
+      "kind": "compare",
+      "note": "卢奥歌唱中的叙述与应答可进入吉他舞曲或鼓乐环境，比较哪一声部带动表演。"
+    },
+    {
+      "from": "mauritian-sega-tipik",
+      "to": "rodrigues-sega-tambour",
+      "kind": "compare",
+      "note": "比较两岛的领唱应答、舞步及大鼓与其他打击乐的配合。"
+    },
+    {
+      "from": "mauritian-sega-tipik",
+      "to": "reunion-maloya",
+      "kind": "compare",
+      "note": "对照克里奥尔语领唱与群体应答，也可比较框鼓与留尼汪传统大鼓的不同打击音色。"
+    },
+    {
+      "from": "mande-jeli-performance",
+      "to": "sosso-bala-performance",
+      "kind": "compare",
+      "note": "从史诗、纪念和公开演出的场景听人声唱述与木琴曲目怎样保存地方记忆。"
+    },
+    {
+      "from": "mande-jeli-kora",
+      "to": "hawaiian-slack-key",
+      "kind": "compare",
+      "note": "都能在同一件乐器上听到持续伴奏和高音变化，两种弹拨技术各有自己的音色和手指分工。"
+    },
+    {
+      "from": "huayno",
+      "to": "huaylarsh",
+      "kind": "compare",
+      "note": "对照以歌句推动的高地舞曲和以典型合奏、脚步重音组织的曼塔罗地方舞段。"
+    },
+    {
+      "from": "aymara-sikuri",
+      "to": "haitian-rara",
+      "kind": "compare",
+      "note": "两种公开节庆合奏都可由多名吹奏者接续声音，比较排箫、号管与鼓在队伍行进中的职责。"
+    },
+    {
+      "from": "trinidad-calypso",
+      "to": "soca",
+      "kind": "influence",
+      "note": "卡利普索的狂欢节歌唱和节奏语汇进入索卡创作，后者以巡游和舞池中的持续脉冲为重要表演目标。"
+    },
+    {
+      "from": "trinidad-calypso",
+      "to": "trinidad-steelband",
+      "kind": "compare",
+      "note": "同一类狂欢节旋律可由词曲歌手演唱，也可按高低钢鼓重新编配。"
+    },
+    {
+      "from": "soca",
+      "to": "dominican-merengue",
+      "kind": "compare",
+      "note": "比较两类舞蹈配乐的持续推力，一类使用巡游声响与电子编配，一类选手风琴和鼓的典型范例。"
+    },
+    {
+      "from": "dominican-merengue",
+      "to": "dominican-bachata",
+      "kind": "compare",
+      "note": "同为成对舞蹈的音乐，比较手风琴和鼓撑起的快速舞步与吉他彼此应答的拍点。"
+    },
+    {
+      "from": "haitian-konpa",
+      "to": "dominican-bachata",
+      "kind": "compare",
+      "note": "对照两类加勒比舞曲里的吉他填句和节拍分工，注意合唱与领唱在各自场景的位置。"
+    },
+    {
+      "from": "maori-haka",
+      "to": "maori-waiata-a-ringa",
+      "kind": "compare",
+      "note": "比较集体动作里的语言重音和旋律歌唱如何配合手势。"
+    },
+    {
+      "from": "maori-waiata-tangi",
+      "to": "hawaiian-oli",
+      "kind": "compare",
+      "note": "在选取的无器乐人声范例里，对照各自文字、呼吸和句尾伸展。"
+    },
+    {
+      "from": "hawaiian-oli",
+      "to": "hula-kahiko",
+      "kind": "compare",
+      "note": "在独立吟唱和传统风格的舞蹈表演之间，比较有无打击提示以及词句与动作的配合。"
+    },
+    {
+      "from": "hula-kahiko",
+      "to": "urtiin-duu",
+      "kind": "compare",
+      "note": "对照动作和共同节拍如何决定夏威夷舞段，也可比较蒙古长调怎样在较自由的气息中展开旋律。"
+    },
+    {
+      "from": "yolngu-manikay",
+      "to": "yolngu-bunggul",
+      "kind": "compare",
+      "note": "从公开演出里对照单独聆听唱段与一同观看舞步、击节和唱段时的组织方式。"
     }
   ],
   "facets": {
