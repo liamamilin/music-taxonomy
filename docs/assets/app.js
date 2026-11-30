@@ -3,6 +3,14 @@ const detail = document.querySelector('#detail');
 const search = document.querySelector('#search');
 const audioOnly = document.querySelector('#audio-only');
 const count = document.querySelector('#catalog-count');
+const facetPanel = document.querySelector('#catalog-filters');
+const facetCount = document.querySelector('#facet-count');
+const clearFacets = document.querySelector('#clear-facets');
+const filters = {
+  entryType: document.querySelector('#entry-type-filter'),
+  rhythm: document.querySelector('#rhythm-filter'),
+  sound: document.querySelector('#sound-filter'),
+};
 
 function element(tag, className, content) {
   const node = document.createElement(tag);
@@ -119,14 +127,32 @@ function sourceList(sources) {
   return group;
 }
 
-function renderDetail(genre, track, relations) {
+function facetTags(genre, facets, applyFacet) {
+  const group = element('ul', 'tags facet-tags');
+  group.setAttribute('aria-label', '可筛选的声音特征');
+  for (const axis of ['rhythm', 'sound']) {
+    for (const id of genre[axis]) {
+      const item = element('li');
+      const label = facets[axis].get(id);
+      const tag = element('button', '', label);
+      tag.type = 'button';
+      tag.setAttribute('aria-label', `筛选${label}`);
+      tag.addEventListener('click', () => applyFacet(axis, id));
+      item.append(tag);
+      group.append(item);
+    }
+  }
+  return group;
+}
+
+function renderDetail(genre, track, relations, facets, applyFacet) {
   const { family, section, song } = genre;
   const path = element('p', 'breadcrumb', `${section.name} / ${family.name}`);
   const heading = element('h3', '', genre.name);
   heading.tabIndex = -1;
   const description = element('p', 'genre-description', genre.description);
   const metadata = element('dl', 'meta');
-  const fields = [['起源或主要场景', genre.origin], ['时期', genre.era]];
+  const fields = [['类型', facets.entryType.get(genre.entryType)], ['起源或主要场景', genre.origin], ['时期', genre.era]];
   if (genre.aliases.length) fields.push(['别名', genre.aliases.join(' / ')]);
   for (const [label, value] of fields) {
     const pair = element('div');
@@ -138,7 +164,10 @@ function renderDetail(genre, track, relations) {
   const content = [path, heading];
   if (genre.english !== genre.name) content.push(element('p', 'subtitle', genre.english));
   else heading.style.marginBottom = '16px';
-  content.push(description, metadata, element('p', 'listen-title', '听辨线索'), listen, trackCard(genre, track));
+  content.push(description, metadata, element('p', 'listen-title', '听辨线索'), listen);
+  const tags = facetTags(genre, facets, applyFacet);
+  if (tags.childElementCount) content.push(tags);
+  content.push(trackCard(genre, track));
   if (relations.length) content.push(relatedSection(relations));
   if (song) {
     const notes = element('details', 'details-notes');
@@ -162,16 +191,25 @@ function searchable(text) {
 }
 
 async function start() {
-  const [{ sections, families, relations }, tracks] = await Promise.all([
-    loadJSON('./data/taxonomy.json'), loadJSON('./data/tracks.json'),
+  const [{ sections, families, relations, facets }, tracks] = await Promise.all([
+    loadJSON('./data/taxonomy.json?v=3'), loadJSON('./data/tracks.json'),
   ]);
+  const facetLabels = Object.fromEntries(Object.entries(facets).map(([axis, choices]) =>
+    [axis, new Map(choices.map(({ id, label }) => [id, label]))]));
+  for (const [axis, select] of Object.entries(filters)) {
+    select.add(new Option('全部', ''));
+    for (const [id, label] of facetLabels[axis]) select.add(new Option(label, id));
+  }
+  facetPanel.hidden = false;
   const sectionById = new Map(sections.map(section => [section.id, section]));
   const genres = new Map();
   for (const family of families) {
     const section = sectionById.get(family.section);
     for (const genre of family.genres) {
       const words = [section.name, family.name, family.english, genre.id, genre.name, genre.english,
-        ...genre.aliases, genre.description, genre.origin, genre.era, ...genre.listen];
+        ...genre.aliases, genre.description, genre.origin, genre.era, ...genre.listen,
+        facetLabels.entryType.get(genre.entryType), ...genre.rhythm.map(id => facetLabels.rhythm.get(id)),
+        ...genre.sound.map(id => facetLabels.sound.get(id))];
       genres.set(genre.id, { ...genre, family, section, searchText: searchable(words.join(' ')) });
     }
   }
@@ -182,17 +220,25 @@ async function start() {
     linksByGenre.get(to).push({ genre: genres.get(from), label: isInfluence ? '受其影响' : '对照听', note });
   }
   const openFamilies = new Set();
-  const label = `${sections.length} 个分区 · ${families.length} 个家族 · ${genres.size} 种风格 · ${Object.keys(tracks).length} 首试听`;
+  const label = `${sections.length} 个分区 · ${families.length} 个家族 · ${genres.size} 个条目 · ${Object.keys(tracks).length} 首试听`;
   let selected = null;
 
   function renderIndex() {
     const terms = searchable(search.value).trim().split(/\s+/).filter(Boolean);
-    const filtering = terms.length > 0 || audioOnly.checked;
+    const { value: entryType } = filters.entryType;
+    const { value: rhythm } = filters.rhythm;
+    const { value: sound } = filters.sound;
+    const activeFacets = [entryType, rhythm, sound].filter(Boolean).length;
+    const filtering = terms.length > 0 || audioOnly.checked || activeFacets > 0;
+    facetCount.textContent = activeFacets ? `已选 ${activeFacets} 项` : '';
+    clearFacets.hidden = activeFacets === 0;
     const sectionGroups = new Map(sections.map(section => [section.id, []]));
     let visibleCount = 0;
     for (const family of families) {
-      const matching = family.genres.filter(({ id }) => (!audioOnly.checked || tracks[id]) &&
-        terms.every(term => genres.get(id).searchText.includes(term)));
+      const matching = family.genres.filter(genre =>
+        (!audioOnly.checked || tracks[genre.id]) && (!entryType || genre.entryType === entryType) &&
+        (!rhythm || genre.rhythm.includes(rhythm)) && (!sound || genre.sound.includes(sound)) &&
+        terms.every(term => genres.get(genre.id).searchText.includes(term)));
       if (!matching.length) continue;
       visibleCount += matching.length;
       const group = element('details', 'family');
@@ -224,8 +270,16 @@ async function start() {
       group.append(element('h3', 'catalog-section-title', section.name), ...matches);
       groups.push(group);
     }
-    count.textContent = filtering ? `${visibleCount} 种匹配风格` : label;
-    index.replaceChildren(...(groups.length ? groups : [element('p', 'empty', '没有匹配风格。试试其他关键词或调整试听筛选。')]));
+    count.textContent = filtering ? `${visibleCount} 个匹配条目` : label;
+    index.replaceChildren(...(groups.length ? groups : [element('p', 'empty', '没有匹配条目。试试其他关键词或调整筛选条件。')]));
+  }
+
+  function applyFacet(axis, id) {
+    search.value = '';
+    filters[axis].value = id;
+    facetPanel.open = true;
+    renderIndex();
+    filters[axis].focus();
   }
 
   function select(id, focus = false) {
@@ -235,7 +289,7 @@ async function start() {
       selected = id;
       openFamilies.add(genre.family.id);
       renderIndex();
-      renderDetail(genre, tracks[id], linksByGenre.get(id));
+      renderDetail(genre, tracks[id], linksByGenre.get(id), facetLabels, applyFacet);
     }
     if (focus) detail.querySelector('h3').focus();
   }
@@ -245,6 +299,12 @@ async function start() {
   if (genres.has(initial)) detail.scrollIntoView({ behavior: 'instant', block: 'start' });
   search.addEventListener('input', renderIndex);
   audioOnly.addEventListener('change', renderIndex);
+  facetPanel.addEventListener('change', renderIndex);
+  clearFacets.addEventListener('click', () => {
+    for (const select of Object.values(filters)) select.value = '';
+    renderIndex();
+    filters.entryType.focus();
+  });
   window.addEventListener('hashchange', () => select(location.hash.slice(1) || 'swing'));
   document.querySelector('.atlas-grid').addEventListener('click', event => {
     const link = event.target.closest('a[href^="#"]');

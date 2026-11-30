@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f5f3ea">
   <meta name="description" content="从流派到子风格，边听边分辨音乐中的节奏、音色与编制。">
   <title>Music Taxonomy · 音乐风格图鉴</title>
-  <link rel="stylesheet" href="./assets/style.css?v=2">
-  <script type="module" src="./assets/app.js?v=2"></script>
+  <link rel="stylesheet" href="./assets/style.css?v=3">
+  <script type="module" src="./assets/app.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#atlas">跳到图鉴</a>
@@ -40,19 +40,29 @@
           <label class="audio-filter"><input id="audio-only" type="checkbox"> 索引仅显示有试听的风格</label>
         </div>
       </div>
+      <details class="catalog-filters" id="catalog-filters" hidden>
+        <summary>按类型和听感筛选 <span id="facet-count"></span></summary>
+        <div class="facet-controls">
+          <label>条目类型<select id="entry-type-filter"></select></label>
+          <label>节奏<select id="rhythm-filter"></select></label>
+          <label>音色与编制<select id="sound-filter"></select></label>
+          <button type="button" id="clear-facets" hidden>清除这三项筛选</button>
+        </div>
+      </details>
       <div class="atlas-grid">
-        <div id="index" class="genre-index" aria-label="流派与子风格"></div>
-        <article id="detail" class="detail" aria-label="风格详情"><p class="loading" role="status">正在装载风格目录…</p></article>
+        <div id="index" class="genre-index" aria-label="分区、家族与条目"></div>
+        <article id="detail" class="detail" aria-label="条目详情"><p class="loading" role="status">正在装载风格目录…</p></article>
       </div>
       <noscript><p>请开启 JavaScript 浏览风格索引，或直接阅读<a href="./data/taxonomy.json">分类数据</a>。</p></noscript>
     </section>
     <section id="method" class="method wrap" aria-labelledby="method-title">
       <h2 id="method-title">这张图怎么读</h2>
       <div class="method-copy">
-        <p>索引路径由「分区 → 家族 → 风格」组成。分区提供浏览入口，家族承载曲风谱系或演奏传统，末级风格提供可听辨的范例。地区、时期和中英文别名可以跨分区查找。</p>
+        <p>索引路径由「分区 → 家族 → 条目」组成。分区提供浏览入口，家族承载谱系或演奏传统。条目类型说明它记录的是曲风、风格集合、演奏传统、曲式或时期范式。例如，巴洛克器乐是时期范式，京剧是演奏传统，Soleá 是表演形式。</p>
+        <p>节奏和音色标签可以跨家族组合筛选。点条目上的标签也能查找相同特征。标签以本图鉴选取的声音范例为准，可随作品和编制变化。</p>
         <p>「影响了」和「受其影响」标出音乐语言怎样传递。「对照听」指出适合比较的节奏、音色或编制，例如深浩室与新灵魂乐的电钢琴和声。</p>
         <p>Mureka 样曲用来突出条目的声音特征。各条目和家族的资料链接提供历史、演奏或录音背景。</p>
-        <p class="sources"><a href="https://support.discogs.com/hc/en-us/articles/360005055213-Database-Guidelines-9-Genres-Styles">Discogs 分类</a><a href="https://musicbrainz.org/genres">MusicBrainz 术语</a><a href="https://arxiv.org/abs/1612.01840">FMA 数据集论文</a><a href="https://www.w3.org/TR/skos-reference/#semantic-relations">SKOS 关系模型</a></p>
+        <p class="sources"><a href="https://support.discogs.com/hc/en-us/articles/360005055213-Database-Guidelines-9-Genres-Styles">Discogs 分类</a><a href="https://musicbrainz.org/genres">MusicBrainz 术语</a><a href="https://arxiv.org/abs/1612.01840">FMA 数据集论文</a><a href="https://www.w3.org/TR/skos-reference/#semantic-relations">SKOS 关系模型</a><a href="https://www.loc.gov/marc/authority/ad382.html">美国国会图书馆演奏编制</a></p>
       </div>
     </section>
   </main>

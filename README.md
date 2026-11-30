@@ -2,16 +2,16 @@
 
 [打开图鉴](https://liamamilin.github.io/music-taxonomy/)
 
-从分区和家族浏览风格，按中英文名称、别名、地区或听辨特征搜索。图鉴包含 6 个分区、19 个家族、66 种风格，其中 16 种已上线 Mureka 试听。
+图鉴包含 7 个分区、27 个家族、83 个条目，其中 16 个已有 Mureka 试听。可以按名称、别名或地区搜索，也可以叠加条目类型、节奏、音色与编制筛选。
 
 ## 分类口径
 
-- 主索引采用 `分区 → 家族 → 风格`。分区便于浏览，家族依据共同谱系或演奏实践组织，风格条目描述一种可听辨的范例。
-- 风格使用稳定的 `id`，用于网页地址、关系和音频清单。别名用于检索。起源、时期和听辨线索以条目所选范例为准。
+- 主索引采用 `分区 → 家族 → 条目`。分区便于浏览，家族依据共同谱系或演奏实践组织。每个条目使用稳定的 `id`，用于网页地址、关系和音频清单。
+- `entryType` 描述条目的对象。曲风有特定的音乐语言与场景，风格集合汇聚多项实践，演奏传统以传承和演出为纽带，曲式与表演形式指可反复运用的结构，时期范式取一个时代的代表性写作语言。
+- `rhythm` 和 `sound` 分别记录节奏、音色与编制，值来自 `facets`，可多选。只标可以用于听辨所选范例的特征。风格内部节奏差异大时可留空。循环节拍指有明确结构标记的周期，例如 salsa 的 clave、卡纳提克的 tāla 或甘美兰以锣声标记的周期。
 - `relations` 记录两种连接。`influence` 由提供影响的风格指向吸收影响的风格。`compare` 可从两端进入，用理由帮助对照编制、音色或节奏。比如早期芝加哥浩室影响深浩室，深浩室与新灵魂乐可对照电钢琴和声。
-- 每一分支选取声音特征可辨的范例。欧洲古典器乐选取写作时期，戏曲和地方器乐选取具有独立曲目与演奏实践的传统。条目简述注明选取范围。
 
-分类和关系模型参考 [Discogs](https://support.discogs.com/hc/en-us/articles/360005055213-Database-Guidelines-9-Genres-Styles) · [MusicBrainz](https://musicbrainz.org/genres) · [FMA](https://arxiv.org/abs/1612.01840) · [W3C SKOS](https://www.w3.org/TR/skos-reference/#semantic-relations)
+分类和关系模型参考 [Discogs](https://support.discogs.com/hc/en-us/articles/360005055213-Database-Guidelines-9-Genres-Styles) · [MusicBrainz](https://musicbrainz.org/genres) · [FMA](https://arxiv.org/abs/1612.01840) · [W3C SKOS](https://www.w3.org/TR/skos-reference/#semantic-relations) · [美国国会图书馆演奏编制](https://www.loc.gov/marc/authority/ad382.html)
 
 ## 本地运行
 
@@ -20,6 +20,8 @@ python3 -m http.server 8080 --directory docs
 ```
 
 打开 `http://localhost:8080`。项目为原生静态站，GitHub Pages 读取 `main` 分支的 `/docs`。
+
+修改分类数据后，运行 `node scripts/validate-taxonomy.mjs`，检查条目 ID、筛选词、关系和音频文件的对应关系。
 
 ## 内容与音频
 
