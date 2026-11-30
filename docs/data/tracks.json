@@ -593,5 +593,120 @@
     "model": "Mureka V7.6",
     "candidate": 1,
     "durationSeconds": 98
+  },
+  "pop-punk": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 100
+  },
+  "traditional-heavy-metal": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 206
+  },
+  "thrash-metal": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 183
+  },
+  "death-metal": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 242
+  },
+  "black-metal": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 226
+  },
+  "gothic-post-punk": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 187
+  },
+  "doom-metal": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 270
+  },
+  "hi-nrg": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 176
+  },
+  "samba-enredo": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 161
+  },
+  "american-folk-revival": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 178
+  },
+  "chicago-drill": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 103
+  },
+  "gregorian-chant": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 163
+  },
+  "cumbia-villera": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 190
+  },
+  "son-jarocho": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 195
+  },
+  "son-huasteco": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 216
+  },
+  "huayno": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 227
+  },
+  "rodrigues-sega-tambour": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 191
+  },
+  "reunion-maloya": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 113
+  },
+  "dancehall": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 121
+  },
+  "ndombolo": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 111
+  },
+  "zanzibar-kidumbak": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 232
+  },
+  "kwaito": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 120
+  },
+  "flamenco-solea": {
+    "model": "Mureka V9",
+    "candidate": 1,
+    "durationSeconds": 166
   }
 }

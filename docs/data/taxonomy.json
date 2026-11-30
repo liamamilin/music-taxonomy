@@ -1399,7 +1399,13 @@
               "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/YouMakeMeFeel.pdf"
             }
           ],
-          "parent": "disco"
+          "parent": "disco",
+          "song": {
+            "title": "Light Across the Floor",
+            "mode": "vocal",
+            "prompt": "制作原创的 高速迪斯科（Hi-NRG）听辨样曲。参考场景为美国旧金山、英国等地，图鉴所选时段为1970 年代末至 1980 年代在俱乐部发展。迪斯科衍生的高速俱乐部舞曲。以 Sylvester 和 Patrick Cowley 的录音为入口，连续的合成器低音与强拍给高音演唱留下很大的动态空间。重点呈现持续的快速四拍脉搏、八度跳动的合成器低音、高音主唱与密集伴奏之间的张力。节奏入口为四拍底鼓。编制入口为合成器音色、独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，高音钩子。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nThe midnight heat is climbing\nYour shadow hits the wall\nEach kick is like a window\nAnd I can hear you call\n\n[Chorus]\nShine it, shine it, light across the floor\nHigher, higher, give me something more\n\n[Verse 2]\nEach kick is like a window\nAnd I can hear you call\nThe midnight heat is climbing\nYour shadow hits the wall\n\n[Chorus]\nShine it, shine it, light across the floor\nHigher, higher, give me something more"
+          }
         }
       ],
       "section": "bands",
@@ -1553,7 +1559,13 @@
               "url": "https://rockhall.com/inductees/green-day/"
             }
           ],
-          "parent": "punk-rock"
+          "parent": "punk-rock",
+          "song": {
+            "title": "Wrong Side of the Last Bus",
+            "mode": "vocal",
+            "prompt": "制作原创的 流行朋克（Pop Punk）听辨样曲。参考场景为美国、英国及其他地区，图鉴所选时段为1970 年代有先声，1990–2000 年代广泛传播。把朋克常用的快速吉他和鼓与流行曲的旋律记忆点结合起来。短段落通常直接推到清楚、易跟唱的副歌。重点呈现有推动力的强力和弦、旋律明确的大副歌、稳定反拍与短小和声填句。节奏入口为第 2、4 拍重音。编制入口为电吉他、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，齐唱副歌。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nYou wrote the address on my shoe\nThe rain erased the avenue\nWe missed the last bus home again\nAnd laughed until the streetlights dimmed\n\n[Chorus]\nI'm on the wrong side of the last bus\nSing it sharp till the sky lets up\n\n[Verse 2]\nWe missed the last bus home again\nAnd laughed until the streetlights dimmed\nYou wrote the address on my shoe\nThe rain erased the avenue\n\n[Chorus]\nI'm on the wrong side of the last bus\nSing it sharp till the sky lets up"
+          }
         },
         {
           "id": "shoegaze",
@@ -1872,7 +1884,13 @@
               "url": "https://bauhausmerch.com/blog/bela-lugosis-dead-the-single-that-started-it"
             }
           ],
-          "parent": "post-punk"
+          "parent": "post-punk",
+          "song": {
+            "title": "The Room Without a Clock",
+            "mode": "vocal",
+            "prompt": "制作原创的 哥特摇滚（Gothic Rock）听辨样曲。参考场景为英国，图鉴所选时段为1970 年代末至 1980 年代成形。这里以 Bauhaus 等早期后朋克乐队的哥特摇滚录音为入口。延宕的鼓、回声尾音和戏剧化的低音区人声一起建构阴暗感。重点呈现反复的低音线与空旷的鼓、带回声的高频吉他线、人声忽远忽近的戏剧张力。编制入口为电吉他、独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，冷峻的低音区演唱。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nThe room without a clock repeats\nThe scrape of rain across the glass\nYou left a light on down the stairs\nI watched its shadow move and pass\n\n[Chorus]\nThe room remembers every sound\nI stay until the walls turn round\n\n[Verse 2]\nThe hall was full of folded light\nIt crept along the window frame\nA pipe began to count the rain\nI heard it say the room again\n\n[Chorus]\nThe room remembers every sound\nI stay until the walls turn round"
+          }
         }
       ],
       "section": "bands",
@@ -1923,7 +1941,13 @@
           ],
           "sound": [
             "electric-guitar"
-          ]
+          ],
+          "song": {
+            "title": "Iron in the Wind",
+            "mode": "vocal",
+            "prompt": "制作原创的 传统重金属（Traditional Heavy Metal）听辨样曲。参考场景为英国等地，图鉴所选时段为1970 年代至 1980 年代初定型。厚重的重复乐句与高辨识度的人声、吉他独奏形成早期重金属的骨架。各乐队对速度和音域的选择不同。重点呈现厚重失真的吉他反复乐句、清晰的高音主唱或旋律、突出的吉他独奏。节奏入口为第 2、4 拍重音。编制入口为电吉他。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为英语，清晰高音区，短句对答重吉他。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nI felt the long road shaking under load\nA sheet of iron singing in the cold\nThe ridge was black against the early sun\nThe wheel kept turning till the day was done\n\n[Chorus]\nIron in the wind, ring on\nCarry that sound till the night is gone\n\n[Verse 2]\nThe ridge was black against the early sun\nThe wheel kept turning till the day was done\nI felt the long road shaking under load\nA sheet of iron singing in the cold\n\n[Chorus]\nIron in the wind, ring on\nCarry that sound till the night is gone"
+          }
         },
         {
           "id": "thrash-metal",
@@ -1946,7 +1970,13 @@
           ],
           "sound": [
             "electric-guitar"
-          ]
+          ],
+          "song": {
+            "title": "Clock on the Wall",
+            "mode": "vocal",
+            "prompt": "制作原创的 激流金属（Thrash Metal）听辨样曲。参考场景为美国与德国等地，图鉴所选时段为1980 年代兴起。金属的沉重吉他借用硬核朋克的速度和紧迫感。手掌闷音与快速交替拨弦让重复乐句像打击乐。重点呈现闷音的快速拨弦、切换紧密的吉他和鼓、短促而有冲击力的唱法。节奏入口为第 2、4 拍重音。编制入口为电吉他。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为英语，短促高爆发演唱。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nClock on the wall, fast hand skips\nTin on the floor, lock then clicks\nPipes in the roof take up the sound\nThree quick steps and we're underground\n\n[Chorus]\nTick, turn, strike the bell\nCount that beat till the last one fell\n\n[Verse 2]\nPipes in the roof take up the sound\nThree quick steps and we're underground\nClock on the wall, fast hand skips\nTin on the floor, lock then clicks\n\n[Chorus]\nTick, turn, strike the bell\nCount that beat till the last one fell"
+          }
         },
         {
           "id": "doom-metal",
@@ -1965,7 +1995,13 @@
           "rhythm": [],
           "sound": [
             "electric-guitar"
-          ]
+          ],
+          "song": {
+            "title": "Beneath the Silt",
+            "mode": "vocal",
+            "prompt": "制作原创的 厄运金属（Doom Metal）听辨样曲。参考场景为英国、美国等地，图鉴所选时段为1970 年代有先声，1980 年代以后形成场景。慢速与长延音让失真吉他的重量占据空间，重复乐句通过极小的音高或节奏偏移制造张力。重点呈现缓慢的重吉他乐句、低音与失真延音、给鼓和人声留出的大片空隙。编制入口为电吉他。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为英语，缓慢而空旷的长音。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nUnder the bridge the stones go still\nLight from the cars goes up the hill\nThe river remembers the iron frame\nI wait at the bank, the sound stays the same\n\n[Chorus]\nBeneath the silt\nThe night leans slow\n\n[Verse 2]\nThe river remembers the iron frame\nI wait at the bank, the sound stays the same\nUnder the bridge the stones go still\nLight from the cars goes up the hill\n\n[Chorus]\nBeneath the silt\nThe night leans slow"
+          }
         },
         {
           "id": "extreme-metal",
@@ -2020,7 +2056,13 @@
               "url": "https://www.relapse.com/products/death-scream-bloody-gore-reissue-2xcd"
             }
           ],
-          "parent": "extreme-metal"
+          "parent": "extreme-metal",
+          "song": {
+            "title": "Rust Under the Foundry",
+            "mode": "vocal",
+            "prompt": "制作原创的 死亡金属（Death Metal）听辨样曲。参考场景为美国等地，佛罗里达与瑞典等录音场景各自形成传统，图鉴所选时段为1980 年代末至 1990 年代初发展。低沉喉音与高密度的失真吉他经常同时出现。快速鼓组、停顿和变速使同一首曲内的吉他乐句具有不同重力。重点呈现低沉或扭曲的喉音、厚重短促的失真吉他乐句、双底鼓、快速段和突然减速。编制入口为电吉他。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为英语，低沉吼唱与快慢突变，在句间留呼吸。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nDeep in the foundry the iron cools\nRain pours into forgotten pools\nBeams turn red where the seams grow thin\nThe work of seasons begins again\n\n[Chorus]\nRust under iron\nTime under skin\n\n[Verse 2]\nBeams turn red where the seams grow thin\nThe work of seasons begins again\nDeep in the foundry the iron cools\nRain pours into forgotten pools\n\n[Chorus]\nRust under iron\nTime under skin"
+          }
         },
         {
           "id": "black-metal",
@@ -2048,7 +2090,13 @@
               "url": "https://www.nb.no/pressemeldinger/norsk-black-metal-i-utstilling-bok-og-arrangementer-pa-nasjonalbiblioteket/"
             }
           ],
-          "parent": "extreme-metal"
+          "parent": "extreme-metal",
+          "song": {
+            "title": "Snow Above the Treeline",
+            "mode": "vocal",
+            "prompt": "制作原创的 黑金属（Black Metal）听辨样曲。参考场景为英国、欧洲大陆和北欧等地，挪威场景是重要一支，图鉴所选时段为1980 年代有早期录音，1990 年代发展多支场景。以 1990 年代北欧实践为听例，尖锐人声和快速颤音拨弦常叠成连贯音墙，鼓可以迅速推进，也可退到远处。重点呈现连续颤音拨弦产生的音墙、高而粗粝的尖啸式嗓音、快速打击与稀疏或遥远的层次。编制入口为电吉他。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为英语，高而粗粝的尖啸，声线放在音墙后。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nSnow at the edge of the empty pines\nMoon on the straps of the frozen lines\nThe slope turns away from the last warm beam\nI hear the branches beneath the stream\n\n[Chorus]\nNo fire above the treeline\nNo time under the white sky\n\n[Verse 2]\nThe last small stream has hardened clear\nThe woods lean in and disappear\nA branch keeps time above the snow\nAnd leaves a gap for wind to blow\n\n[Chorus]\nNo fire above the treeline\nNo time under the white sky"
+          }
         }
       ]
     },
@@ -2185,7 +2233,13 @@
           "rhythm": [],
           "sound": [
             "acoustic-strings"
-          ]
+          ],
+          "song": {
+            "title": "The Gate Across the River",
+            "mode": "vocal",
+            "prompt": "American folk-revival singer and acoustic guitar in a dry small club. Tell the supplied English ferry story plainly in repeated ballad stanzas, with short picked replies and a final group-friendly refrain. Keep the lyric forward and the pulse unhurried.",
+            "lyrics": "[Verse 1]\nMy father kept the ferry key beside his cup of tea\nIt crossed the river every day before it came to me\nThe county put a new bridge up in nineteen fifty-nine\nAnd left a bench where he had kept the morning ferry line\n\n[Chorus]\nKeep the gate across the river open wide\nLet the water tell its stories from the other side\n\n[Verse 2]\nThe county put a new bridge up in nineteen fifty-nine\nAnd left a bench where he had kept the morning ferry line\nMy father kept the ferry key beside his cup of tea\nIt crossed the river every day before it came to me\n\n[Chorus]\nKeep the gate across the river open wide\nLet the water tell its stories from the other side"
+          }
         },
         {
           "id": "british-folk-rock",
@@ -3150,7 +3204,13 @@
               "url": "https://www.pbs.org/video/why-have-so-many-countries-adopted-drill-rap-c05zdf/"
             }
           ],
-          "parent": "drill"
+          "parent": "drill",
+          "song": {
+            "title": "Bright Vest in the Snow",
+            "mode": "vocal",
+            "prompt": "制作原创的 芝加哥 Drill（Chicago Drill）听辨样曲。参考场景为美国芝加哥，图鉴所选时段为2010 年代初形成代表性录音。以 Chief Keef 等人的早期芝加哥录音为入口。简洁的和声背景、沉重的 808 鼓与反复的说唱钩子一起构成紧张感。重点呈现短循环合成器旋律、低沉底鼓和急促踩镲、反复出现的人声短句。节奏入口为半速反拍。编制入口为说唱或 Toasting、程序鼓或采样、合成器音色。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，短促重复钩子。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nShift start, breath fog, keys in the glove\nBoots tap quick when the cold comes up\nPhone on spare, missed call twice\nBass line sinks while I step on ice\n\n[Chorus]\nClock in, step out, bright vest in the snow\nTurn one corner, keep that pace low\n\n[Verse 2]\nPhone on spare, missed call twice\nBass line sinks while I step on ice\nShift start, breath fog, keys in the glove\nBoots tap quick when the cold comes up\n\n[Chorus]\nClock in, step out, bright vest in the snow\nTurn one corner, keep that pace low"
+          }
         },
         {
           "id": "uk-drill",
@@ -3432,7 +3492,13 @@
           "sound": [
             "electronic-beats",
             "rap"
-          ]
+          ],
+          "song": {
+            "title": "Open the Courtyard",
+            "mode": "vocal",
+            "prompt": "制作原创的 舞厅雷鬼（Dancehall）听辨样曲。参考场景为牙买加，图鉴所选时段为1970 年代末至 1980 年代发展。音响系统里的歌手和说唱式 deejay 可以共享同一个 riddim。1980 年代中期以后，数码制作成为重要一支。重点呈现同一个 riddim 上的人声变体、说唱式 deejay 措辞、低音和有弹性的鼓组。节奏入口为拍间切分。编制入口为程序鼓或采样、说唱或 Toasting。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，清楚的节奏口白和原创合唱。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nCourtyard open, whole crew step in\nBass comes round, let the round begin\nPass one cup right down the line\nTwo little steps on borrowed time\n\n[Chorus]\nMake a space, make a space\nBass rolling round the place\n\n[Verse 2]\nPass one cup right down the line\nTwo little steps on borrowed time\nCourtyard open, whole crew step in\nBass comes round, let the round begin\n\n[Chorus]\nMake a space, make a space\nBass rolling round the place"
+          }
         }
       ],
       "section": "americas",
@@ -3576,7 +3642,13 @@
             "hand-percussion",
             "group-vocals"
           ],
-          "parent": "samba-tradition"
+          "parent": "samba-tradition",
+          "song": {
+            "title": "Quem guarda o cais",
+            "mode": "vocal",
+            "prompt": "制作原创的 主题桑巴（Samba-enredo）听辨样曲。参考场景为巴西里约热内卢等地的桑巴学校，图鉴所选时段为20 世纪在狂欢节游行中发展。一首歌叙述当年游行的主题。持续推进的步伐、醒目的副歌和大型打击乐队让整支队伍能共同唱奏。重点呈现大型 bateria 打击乐队、连续行进的低鼓、便于集体齐唱的主题副歌。节奏入口为拍间切分。编制入口为手鼓或拍掌、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为巴西葡萄牙语，游行齐唱。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nO cais acorda com tambor\nA mão que rema traz calor\nDa rua vem um mar de cor\nNossa memória tem valor\n\n[Chorus]\nVem ver o cais cantar\nA nossa rua vai lembrar\nBate o surdo, bate o chão\nTodo o bairro em mutirão\n\n[Verse 2]\nA maré traz histórias do chão\nO tambor já conhece a canção\nCada casa abre a sua janela\nNossa rua também faz escola\n\n[Chorus]\nVem ver o cais cantar\nA nossa rua vai lembrar\nBate o surdo, bate o chão\nTodo o bairro em mutirão"
+          }
         }
       ],
       "section": "americas",
@@ -3810,7 +3882,13 @@
               "label": "阿根廷 CONICET：街区坎比亚与媒体研究",
               "url": "https://bicyt.conicet.gov.ar/fichas/produccion/en/2913896"
             }
-          ]
+          ],
+          "song": {
+            "title": "La rueda de la esquina",
+            "mode": "vocal",
+            "prompt": "制作原创的 阿根廷街区坎比亚（Cumbia Villera）听辨样曲。参考场景为阿根廷大布宜诺斯艾利斯都会区，图鉴所选时段为1990 年代末兴起。以城市边缘社区为题材的坎比亚录音，常见直白的语言、反复的合唱钩子，以及易辨的电键盘乐句。重点呈现短促重复的电子键盘旋律、稳定的坎比亚节奏与贝斯、直接、有口号感的副歌。节奏入口为拍间切分。编制入口为键盘和声、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为西班牙语，阿根廷口语。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nLa bici quedó en la vereda\nY el parlante pide luz\nSe armó la ronda en la esquina\nCon la lluvia vino el sur\n\n[Chorus]\nDale vuelta, dale al son\nToda la cuadra en el mismo renglón\n\n[Verse 2]\nSe armó la ronda en la esquina\nCon la lluvia vino el sur\nLa bici quedó en la vereda\nY el parlante pide luz\n\n[Chorus]\nDale vuelta, dale al son\nToda la cuadra en el mismo renglón"
+          }
         }
       ]
     },
@@ -3852,7 +3930,13 @@
               "label": "史密森尼 Folkways：韦拉克鲁斯 Son 录音与编制",
               "url": "https://folkways.si.edu/jose-gutierrez-los-hermanos-ochoa-sones-jarochos-veracruz/latin-world/music/article/smithsonian"
             }
-          ]
+          ],
+          "song": {
+            "title": "Madera de aguacero",
+            "mode": "vocal",
+            "prompt": "制作原创的 韦拉克鲁斯松乐（Son Jarocho）听辨样曲。参考场景为墨西哥韦拉克鲁斯与周边索塔文托地区，图鉴所选时段为在长期地方歌舞、诗作和聚会中发展。以 fandango 聚会为常见场景，jarana 与拨弦主奏承担不同职责，跳舞者用木台脚步加入合奏。重点呈现Jarana 的持续扫弦、拨弦主奏回答歌句、木台踏步和轮流唱诗。节奏入口为拍间切分。编制入口为原声弦乐、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为西班牙语，轮唱新作 copla。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nHuele a madera el aguacero\nLa tarde pisa el corredor\nCon mi jarana yo te espero\nPara que vuelva el cantador\n\n[Chorus]\nAgua que canta en el patio\nMadera que marca el paso\n\n[Verse 2]\nCon mi jarana yo te espero\nPara que vuelva el cantador\nHuele a madera el aguacero\nLa tarde pisa el corredor\n\n[Chorus]\nAgua que canta en el patio\nMadera que marca el paso"
+          }
         },
         {
           "id": "son-huasteco",
@@ -3882,7 +3966,13 @@
               "label": "史密森尼 Folkways：瓦斯特克三重奏",
               "url": "https://folkways.si.edu/los-camperos-de-valles-trio-huasteco/latin-world/music/article/smithsonian"
             }
-          ]
+          ],
+          "song": {
+            "title": "La sombra del portal",
+            "mode": "vocal",
+            "prompt": "制作原创的 瓦斯特克松乐（Son Huasteco）听辨样曲。参考场景为墨西哥瓦斯特卡地区，图鉴所选时段为在地方舞会与三重奏演出中延续。典型三重奏以小提琴、jarana huasteca 和 quinta huapanguera 配合。歌手常以高音假声转折，唱词可以即兴。重点呈现高音小提琴句、两件不同音域的扫弦乐器、有辨识度的假声跃进。节奏入口为拍间切分。编制入口为原声弦乐。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为西班牙语，句尾切入假声并给小提琴应答。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nCruzó la tarde el portal\nDejó su sombra en el suelo\nEl violín quiso volar\nComo golondrina al cielo\n\n[Chorus]\nAy, sombra del portal\nVuelve con mi cantar\n\n[Verse 2]\nCantó la cuerda en la plaza\nLa noche bajó al tejado\nMi voz cruzó por la casa\nY halló su lucero al lado\n\n[Chorus]\nAy, sombra del portal\nVuelve con mi cantar"
+          }
         }
       ]
     },
@@ -4010,7 +4100,13 @@
               "label": "史密森尼 Folkways：秘鲁 Huayno 田野录音",
               "url": "https://folkways.si.edu/huayno-music-of-peru-vol-1/latin-world/music/album/smithsonian"
             }
-          ]
+          ],
+          "song": {
+            "title": "Camino de arriba",
+            "mode": "vocal",
+            "prompt": "制作原创的 瓦伊诺（Huayno）听辨样曲。参考场景为秘鲁、玻利维亚等安第斯高地，地域变体众多，图鉴所选时段为长期口传，20 世纪以来有多种地方录音。Huayno 是安第斯舞蹈歌曲的大类。这里取秘鲁高地部分录音，歌句常与短器乐主题交替，反复的节奏适合成对或群体舞动。重点呈现短而易回返的歌唱旋律、二分脉冲下的长短节奏、各地弦乐、吹管等不同的伴奏。节奏入口为拍间切分。编制入口为独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为西班牙语，安第斯山路原创词，注重短句。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nSube la senda junto al maíz\nBaja la nube cerca de mí\nLlevo una cinta para volver\nY una tonada al amanecer\n\n[Chorus]\nVuelve, vuelvecito, por el terraplén\nLleva mi canto cuando salga el tren\n\n[Verse 2]\nLlevo una cinta para volver\nY una tonada al amanecer\nSube la senda junto al maíz\nBaja la nube cerca de mí\n\n[Chorus]\nVuelve, vuelvecito, por el terraplén\nLleva mi canto cuando salga el tren"
+          }
         },
         {
           "id": "aymara-sikuri",
@@ -4531,7 +4627,13 @@
           "sound": [
             "electronic-beats",
             "rap"
-          ]
+          ],
+          "song": {
+            "title": "Sivule indlela",
+            "mode": "vocal",
+            "prompt": "制作原创的 夸伊托（Kwaito）听辨样曲。参考场景为南非约翰内斯堡与索韦托等都会区，图鉴所选时段为1990 年代初兴起。DJ 和制作人重组速度偏慢的浩室节拍，配合街区语言的口号式人声和简洁的低音。重点呈现速度放缓的浩室脉冲、口语式重复唱句、反拍拍手与圆润低音。节奏入口为四拍底鼓。编制入口为程序鼓或采样、说唱或 Toasting。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为祖鲁语，简短街区口号和问答。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nEkuseni sivuka sonke\nIzinyawo zihamba kancane\nUmoya ubuya emgwaqweni\nIzwi lethu likhona lapha\n\n[Chorus]\nSivule indlela\nHamba nami, khuluma nami\n\n[Verse 2]\nUmoya ubuya emgwaqweni\nIzwi lethu likhona lapha\nEkuseni sivuka sonke\nIzinyawo zihamba kancane\n\n[Chorus]\nSivule indlela\nHamba nami, khuluma nami"
+          }
         },
         {
           "id": "gqom",
@@ -4715,7 +4817,13 @@
           "sound": [
             "electric-guitar",
             "group-vocals"
-          ]
+          ],
+          "song": {
+            "title": "Bina pembeni",
+            "mode": "vocal",
+            "prompt": "制作原创的 恩敦博洛舞曲（Ndombolo）听辨样曲。参考场景为刚果（金）金沙萨及区域舞池，图鉴所选时段为1990 年代后期广泛传播。把快速吉他舞段、唱词与具体舞步联在一起。主持舞段的 atalaku 用口令和呼声提示乐队和舞者转换动作。重点呈现速度快、持续互锁的吉他和鼓、Atalaku 的呼喊与应答、舞步变换时反复乐句发生调整。节奏入口为拍间切分。编制入口为电吉他、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为林加拉语，呼喊与吉他段。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nNgonga ebeti, bato bayei\nTozali awa, tika moninga aleka\nGitare ezali kolela na mpokwa\nBiso nyonso tokobina lelo\n\n[Chorus]\nBina, bina pembeni\nYoka nzembo na motema\n\n[Verse 2]\nGitare ezali kolela na mpokwa\nBiso nyonso tokobina lelo\nNgonga ebeti, bato bayei\nTozali awa, tika moninga aleka\n\n[Chorus]\nBina, bina pembeni\nYoka nzembo na motema"
+          }
         }
       ]
     },
@@ -4795,7 +4903,13 @@
               "label": "印度洋历史声音档案：桑给巴尔 Kidumbak 田野录音与乐队口述",
               "url": "https://www.phoi.io/index.php/Articles/Display/Details/id/550"
             }
-          ]
+          ],
+          "song": {
+            "title": "Mlango wa ua",
+            "mode": "vocal",
+            "prompt": "制作原创的 桑给巴尔基敦巴克（Zanzibari Kidumbak）听辨样曲。参考场景为坦桑尼亚桑给巴尔，图鉴所选时段为20 世纪小型聚会与婚庆演出中延续。两只调音不同的小陶鼓为婚庆小乐队定下脉冲。小提琴提示换歌，低音乐器与摇响器支撑从熟悉的歌曲片段串接到舞蹈的一段表演。重点呈现两只陶鼓的不同音高、小提琴短句为歌唱转接、熟悉的歌句逐次加快并接成串曲。节奏入口为拍间切分。编制入口为手鼓或拍掌、原声弦乐、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为斯瓦希里语，短句问答。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nFungua mlango wa ua\nNilisikia ngoma njiani\nTumekuja kuimba pamoja\nRudi nami, usiku ni wetu\n\n[Chorus]\nTwende, twende, kwa sauti\nNgoma iite, sisi tujibu\n\n[Verse 2]\nTumekuja kuimba pamoja\nRudi nami, usiku ni wetu\nFungua mlango wa ua\nNilisikia ngoma njiani\n\n[Chorus]\nTwende, twende, kwa sauti\nNgoma iite, sisi tujibu"
+          }
         }
       ]
     },
@@ -5026,7 +5140,13 @@
               "label": "联合国教科文组织：罗德里格斯鼓乐塞加",
               "url": "https://ich.unesco.org/en/lists?RL=01257"
             }
-          ]
+          ],
+          "song": {
+            "title": "Lalimier lor zil",
+            "mode": "vocal",
+            "prompt": "制作原创的 罗德里格斯鼓乐塞加（Rodrigues Sega Tambour）听辨样曲。参考场景为毛里求斯罗德里格斯岛，图鉴所选时段为岛上社群长期传承，至今用于聚会和节庆。由鼓和其他敲击、摇响乐器支持的歌舞。领唱为人群组织唱段，歌曲可以随参与者和当下事件而变。重点呈现大鼓持续的舞蹈脉冲、重复而有变体的唱段、歌者、舞者与打击乐相互提示。节奏入口为拍间切分。编制入口为手鼓或拍掌、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为罗德里格斯岛克里奥尔语短句和应答。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nLalimier pe leve lor zil\nTanbour reponn dan lakour\nNou tou ansam dan sime\nSoley retourn sak zour\n\n[Chorus]\nVini danse, vini sante\nTanbour apele, nou reponn\n\n[Verse 2]\nNou tou ansam dan sime\nSoley retourn sak zour\nLalimier pe leve lor zil\nTanbour reponn dan lakour\n\n[Chorus]\nVini danse, vini sante\nTanbour apele, nou reponn"
+          }
         },
         {
           "id": "reunion-maloya",
@@ -5057,7 +5177,13 @@
               "label": "联合国教科文组织：留尼汪 Maloya",
               "url": "https://ich.unesco.org/en/RL/maloya-00249"
             }
-          ]
+          ],
+          "song": {
+            "title": "Dilo dan ravine",
+            "mode": "vocal",
+            "prompt": "制作原创的 留尼汪马洛亚（Réunion Maloya）听辨样曲。参考场景为留尼汪岛，图鉴所选时段为在岛上受奴役者及其后代的社群中发展，后进入公开演出。Maloya 把克里奥尔语的领唱与应答、舞动和有层次的打击声连在一起。本条聚焦以传统打击乐伴奏的演出。重点呈现Roulèr 大鼓打出低音重心、Kayamb 摇器形成密集纹理、领唱随群声回应伸展或缩短唱句。节奏入口为拍间切分。编制入口为手鼓或拍掌、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为留尼汪克里奥尔语，齐声应答。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nDilo i desann dan ravine\nRouler i apel dann fon\nLa nuit i poz si la kaz\nNou lé là ansanm\n\n[Chorus]\nNou lé là, anba la line\nRouler i koz, nou i répond\n\n[Verse 2]\nLa nuit i poz si la kaz\nNou lé là ansanm\nDilo i desann dan ravine\nRouler i apel dann fon\n\n[Chorus]\nNou lé là, anba la line\nRouler i koz, nou i répond"
+          }
         }
       ]
     },
@@ -5662,7 +5788,13 @@
           "sound": [
             "acoustic-strings",
             "hand-percussion"
-          ]
+          ],
+          "song": {
+            "title": "El Aire del Patio",
+            "mode": "vocal",
+            "prompt": "Original flamenco solea with expressive solo Spanish singing and nylon guitar. Shape deliberate melismatic phrases within an audible twelve-beat compas, giving the guitar space to answer. Sparse palmas mark a few cycle accents. Begin with guitar, sing three short coplas and finish with a clear shared cadence.",
+            "lyrics": "[Verse 1]\nCae la sombra en el patio\nSe queda quieta la piedra\nYo oigo un paso en la calle\nY el aire vuelve a mi puerta\n\n[Verse 2]\nDejé la luz en el suelo\nLa noche pasó despacio\nEl agua de la vasija\nGuardó la voz de mi patio\n\n[Verse 3]\nAy, cuando vuelve la tarde\nLa guitarra me contesta\nDejo que suene la última\nY queda abierta la puerta"
+          }
         },
         {
           "id": "flamenco-bulerias",
@@ -5736,7 +5868,13 @@
               "label": "美国国会图书馆：10 至 16 世纪礼仪圣咏手稿",
               "url": "https://www.loc.gov/collections/tenth-to-sixteenth-century-liturgical-chants/about-this-collection/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Lux Quietis",
+            "mode": "vocal",
+            "prompt": "Unaccompanied monophonic Gregorian chant example. A small schola in strict unison sings the supplied Latin syllables in a lightly reverberant stone space. Flexible speech-led durations and narrow modal contours, brief silence at each phrase end. No harmony, no drones, no instruments.",
+            "lyrics": "[Verse 1]\nLux quietis in nocte manet\nVox una per atrium transit\nIn silentio audimus diem\nEt tenebrae paulatim cedunt\n\n[Verse 2]\nLux quietis mane nobiscum\nIn pace vox una sonat\nIn silentio audimus diem\nEt tenebrae paulatim cedunt\nLux quietis in nocte manet\nVox una per atrium transit\n\n[Verse 3]\nLux quietis in nocte manet\nVox una per atrium transit\nIn silentio audimus diem\nEt tenebrae paulatim cedunt\nLux quietis mane nobiscum\nIn pace vox una sonat"
+          }
         },
         {
           "id": "renaissance-sacred-motet",
