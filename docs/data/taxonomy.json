@@ -911,7 +911,13 @@
               "label": "美国国会图书馆：非裔美国灵歌",
               "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/ritual-and-worship/spirituals/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Carry the Lamp",
+            "mode": "vocal",
+            "prompt": "制作原创的 非裔美国灵歌（African American Spirituals）听辨样曲。参考场景为美国受奴役的非裔社群及其后代，图鉴所选时段为19 世纪已有收录，随后通过学校、合唱团及社群持续传承。来自非裔美国社群的宗教歌唱，英语歌词常用圣经故事、祈求或盼望表达群体经验。这里聚焦无器乐伴奏的人声范例。重点呈现短领唱与群体反复应答、指向祈祷或圣经故事的歌词、合唱声音随着歌句逐步展开。编制入口为合唱或人声应答、无器乐伴奏的人声。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，未经伴奏或极少伴奏的应答。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nWho will carry the lamp through the valley\nI will carry the lamp through the valley\nWho will fold the night into morning\nWe will walk until the morning\n\n[Chorus]\nCarry the lamp, carry it high\nWalk with me till the sky comes light\n\n[Verse 2]\nWho will fold the night into morning\nWe will walk until the morning\nWho will carry the lamp through the valley\nI will carry the lamp through the valley\n\n[Chorus]\nCarry the lamp, carry it high\nWalk with me till the sky comes light"
+          }
         },
         {
           "id": "jubilee-quartet",
@@ -940,7 +946,13 @@
               "label": "美国国会图书馆：非裔美国灵歌",
               "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/ritual-and-worship/spirituals/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Steps at Daybreak",
+            "mode": "vocal",
+            "prompt": "制作原创的 禧年四重唱（Jubilee Quartet）听辨样曲。参考场景为美国非裔院校、巡演和录音网络，图鉴所选时段为19 世纪末至 20 世纪上半叶发展。四重唱歌手以紧密的人声编配演唱灵歌等曲目。本条聚焦早期无器乐的范例，重心在节奏咬字、声部应答与合和弦。重点呈现低音声部维持轮廓、紧密排列的多声部和声、领唱句和小组应答逐次交替。编制入口为合唱或人声应答、无器乐伴奏的人声。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，低音领节奏的四部男声。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nBass went down the front steps early\nTenor watched the clouds roll in\nBaritone called from the landing\nAnd we all went home again\n\n[Chorus]\nStep by step, the day comes through\nStep by step, I walk with you\n\n[Verse 2]\nBaritone called from the landing\nAnd we all went home again\nBass went down the front steps early\nTenor watched the clouds roll in\n\n[Chorus]\nStep by step, the day comes through\nStep by step, I walk with you"
+          }
         },
         {
           "id": "black-gospel",
@@ -967,7 +979,13 @@
             "group-vocals",
             "solo-voice",
             "keys"
-          ]
+          ],
+          "song": {
+            "title": "There Is Room at the Table",
+            "mode": "vocal",
+            "prompt": "制作原创的 非裔美国福音乐（Black Gospel）听辨样曲。参考场景为美国非裔教会、城市礼拜与录音场景，图鉴所选时段为20 世纪上半叶成形，之后形成多地和多代实践。教会与舞台可以由主唱、唱诗班和钢琴等乐器推进。伸展的唱句、个人表达与群体应答交织在一起。重点呈现领唱即兴与唱诗班回应、钢琴或风琴和弦推进、反复唱句逐层增加音量与密度。节奏入口为第 2、4 拍重音。编制入口为合唱或人声应答、独唱主导、键盘和声。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，领唱与教会合唱。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse]\nI had dust upon my shoulders\nI had nowhere left to sit\nThen I heard the choir rising\nAnd the doorway opened wide\n\n[Refrain]\nThere is room at the table\nThere is room, come on in\nThere is room at the table\nWe can lift these hands again"
+          }
         }
       ]
     },
@@ -2996,7 +3014,13 @@
           "sound": [
             "electronic-beats",
             "rap"
-          ]
+          ],
+          "song": {
+            "title": "Pencil in the Pocket",
+            "mode": "vocal",
+            "prompt": "制作原创的 爵士说唱（Jazz Rap）听辨样曲。参考场景为美国，纽约等地，图鉴所选时段为1980 年代末至 1990 年代兴起。说唱节拍用爵士录音采样或现场乐手形成和声、短句与律动。爵士元素可以是循环的背景，也可以参与现场即兴。重点呈现爵士钢琴或管乐短句、吸收爵士语汇的贝斯、保持在前景的押韵。编制入口为程序鼓或采样、说唱或 Toasting。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，松弛爵士说唱。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nI keep a pencil in the pocket of my winter coat\nMissed the tram, heard a trumpet, wrote a little note\nTwo steps to the curb while the bass found the seam\nTook the long way home where the streetlamps lean\n\n[Chorus]\nPocket full of words, let the ride cymbal ring\nFour at the corner while the bass strings sing\n\n[Verse 2]\nI kept the ticket in a book with a paper spine\nMarked the bars by the glow of the station sign\nOne shell from the drummer and a note from the keys\nI wrote half a line and let the other half breathe\n\n[Chorus]\nPocket full of words, let the ride cymbal ring\nFour at the corner while the bass strings sing"
+          }
         },
         {
           "id": "g-funk",
@@ -3021,7 +3045,13 @@
             "electronic-beats",
             "synths",
             "rap"
-          ]
+          ],
+          "song": {
+            "title": "Sun on the Windshield",
+            "mode": "vocal",
+            "prompt": "制作原创的 G-Funk（G-Funk）听辨样曲。参考场景为美国加利福尼亚，图鉴所选时段为1990 年代初兴起。西岸嘻哈将放克乐的低音和合成器音色重新组织成相对舒缓的说唱节拍。常见的高音滑奏和慢摆是这一时期的辨识点。重点呈现高音单音合成器滑奏、圆润而反复的放克贝斯、从容的中慢速反拍。节奏入口为第 2、4 拍重音。编制入口为程序鼓或采样、合成器音色、说唱或 Toasting。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，说唱与和声，缓速。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nOne hand on the window, let the warm air ride\nBass bends low on the slow west side\nGas station coffee in a cardboard sleeve\nTake the long loop out, there's no need to leave\n\n[Chorus]\nLet it roll, got the day outside\nSun on the glass, take a little ride\n\n[Verse 2]\nSun drops low and the radio rolls\nLaughter from the corner, warm air through the holes\nThe light goes green but we stay in the groove\nLong bass tone under every little move\n\n[Chorus]\nLet it roll, got the day outside\nSun on the glass, take a little ride"
+          }
         },
         {
           "id": "drill",
@@ -3546,7 +3576,13 @@
             "acoustic-strings",
             "hand-percussion",
             "group-vocals"
-          ]
+          ],
+          "song": {
+            "title": "Luz al balcón",
+            "mode": "vocal",
+            "prompt": "Small Cuban son conjunto. A distinct tres guajeo, anticipated bass, bongó, maracas and a clear clave framework underpin the original Spanish lead. Repeat the short refrain as a call-and-response montuno, with a brief trumpet answer and an ensemble close.",
+            "lyrics": "[Verse 1]\nDejé la luz en el balcón\nY un vaso de agua junto al pan\nLa tarde suena en el salón\nEl tres despierta a la ciudad\n\n[Chorus]\nLuz al balcón, llama al son\nCanta conmigo en el callejón\n\n[Verse 2]\nLa sombra cruza por el patio\nY el cielo cambia de color\nLa calle cuenta en voz bajita\nLo que responde el cantador\n\n[Chorus]\nLuz al balcón, llama al son\nCanta conmigo en el callejón"
+          }
         },
         {
           "id": "mambo",
@@ -3602,7 +3638,13 @@
             "winds",
             "hand-percussion",
             "group-vocals"
-          ]
+          ],
+          "song": {
+            "title": "La puerta sigue abierta",
+            "mode": "vocal",
+            "prompt": "Classic Spanish-language small-ensemble salsa. Maintain son clave with piano montuno, bass tumbao, congas, timbales and closely voiced trombones. A bright lead sings the original verse and trades the refrain with a coro. Shape a short brass break before returning to the vocal hook.",
+            "lyrics": "[Verse 1]\nGuardé la llave en la ventana\nPor si querías volver\nLa calle suena en la mañana\nY ya no sé qué voy a hacer\n\n[Chorus]\nLa puerta sigue abierta\nVen, que la clave despierta\n\n[Verse 2]\nLa gente sale a la vereda\nEl día empieza en el solar\nLa voz responde dondequiera\nY el piano vuelve a caminar\n\n[Chorus]\nLa puerta sigue abierta\nVen, que la clave despierta"
+          }
         }
       ]
     },
@@ -4020,7 +4062,13 @@
               "label": "史密森尼 Folkways：Lord Invader 卡利普索录音",
               "url": "https://folkways.si.edu/lord-invader/calypso/caribbean-world/music/album/smithsonian"
             }
-          ]
+          ],
+          "song": {
+            "title": "The Bus Stop Committee",
+            "mode": "vocal",
+            "prompt": "制作原创的 卡利普索（Trinidad Calypso）听辨样曲。参考场景为特立尼达和多巴哥，尤以特立尼达的狂欢节表演为代表，图鉴所选时段为19 世纪末至 20 世纪上半叶经演出与录音广传。歌手以时事观察、讽刺和讲故事与听众交锋。反复副歌、合唱应答和律动清楚的乐队伴奏帮助歌词进入公共场合。重点呈现节奏分明的故事唱词、容易回唱的副歌、小乐队短句回应领唱。节奏入口为拍间切分。编制入口为独唱主导、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语，叙事讽刺与清楚咬字。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nThe bus stop got a mighty new sign\nIt said, dear friends, we've saved your time\nWe stood there half the afternoon\nThe driver said, just wait till June\n\n[Chorus]\nOh, print it bright, put it on the wall\nA sign can talk but it can't take us all\n\n[Verse 2]\nWe stood there half the afternoon\nThe driver said, just wait till June\nThe bus stop got a mighty new sign\nIt said, dear friends, we've saved your time\n\n[Chorus]\nOh, print it bright, put it on the wall\nA sign can talk but it can't take us all"
+          }
         },
         {
           "id": "soca",
@@ -4174,7 +4222,13 @@
               "label": "联合国教科文组织：多米尼加巴恰塔",
               "url": "https://ich.unesco.org/es/RL/la-bachata-dominicana-01514"
             }
-          ]
+          ],
+          "song": {
+            "title": "En la mesa de al lado",
+            "mode": "vocal",
+            "prompt": "制作原创的 多米尼加巴恰塔（Dominican Bachata）听辨样曲。参考场景为多米尼加共和国及其侨民网络，图鉴所选时段为20 世纪发展成鲜明的吉他歌曲与舞蹈实践。这里聚焦用原声吉他两声部演奏的范例，歌唱常叙述感情与日常。吉他、贝斯、邦戈和 güira 分层配合，方便听舞步的起落。重点呈现高音乐句与分解和弦之间的吉他应答、邦戈和金属刮奏的细节、情歌主唱与重复的舞步脉冲。节奏入口为拍间切分。编制入口为原声弦乐、手鼓或拍掌、独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为西班牙语，多米尼加巴恰塔。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nLa taza que dejaste sigue aquí\nY el vidrio de la esquina da tu luz\nMe siento donde puedo ver salir\nLa gente que esperaba aquel autobús\n\n[Chorus]\nQuédate en la mesa de al lado\nBaila lento, deja el reloj guardado\n\n[Verse 2]\nEl reloj de la pared marcó las diez\nPedí otro café por esperar\nDesde la puerta alguien me vio volver\nTu silla se quedó en el mismo lugar\n\n[Chorus]\nQuédate en la mesa de al lado\nBaila lento, deja el reloj guardado"
+          }
         }
       ]
     },
@@ -4358,7 +4412,13 @@
           "sound": [
             "electronic-beats",
             "synths"
-          ]
+          ],
+          "song": {
+            "title": "Window Seat in Lagos",
+            "mode": "vocal",
+            "prompt": "制作原创的 西非当代流行（Afrobeats）听辨样曲。参考场景为尼日利亚、加纳及其侨民网络，图鉴所选时段为2000 年代以来兴起。Afrobeats 是多种当代西非流行声音的通称。本条聚焦节拍程序化、突出旋律主唱的单曲制作。重点呈现有切分的程序化打击乐、带旋律的短句副歌、贝斯与键盘让出人声空间。节奏入口为拍间切分。编制入口为程序鼓或采样、合成器音色。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为英语，轻巧短句，流行旋律主唱。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nTraffic slow but my feet still dance\nOne sharp tap from the keys in my hand\nWarm wind comes through the window seat\nBass and my breath leave room for the beat\n\n[Chorus]\nCome a little closer, feel that sound\nMove one step, let the day turn round\n\n[Verse 2]\nThe rain drew rings on the crossing light\nYour voice stayed warm when the glass turned white\nWe found a tune in the slowest lane\nPlayed it twice when the bus came again\n\n[Chorus]\nCome a little closer, feel that sound\nMove one step, let the day turn round"
+          }
         }
       ]
     },
@@ -4517,7 +4577,13 @@
               "label": "联合国教科文组织：刚果伦巴",
               "url": "https://ich.unesco.org/en/RL/congolese-rumba-01711"
             }
-          ]
+          ],
+          "song": {
+            "title": "Pole na lopango",
+            "mode": "vocal",
+            "prompt": "制作原创的 刚果伦巴（Congolese Rumba）听辨样曲。参考场景为刚果（金）金沙萨、刚果（布）布拉柴维尔等地，图鉴所选时段为20 世纪中叶的城市乐队和唱片场景中兴盛。两岸音乐家把加勒比唱片语汇和本地旋律、歌词与舞步结合起来。中速的合唱和吉他之间的回答是许多录音的入口。重点呈现交错的电吉他短句、独唱与合唱反复应答、舒展的歌唱段及后续舞蹈段。节奏入口为拍间切分。编制入口为电吉他、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为林加拉语，二重唱短句。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nNa lopango namoni pole\nNayoki mongongo na yo\nNa mpokwa obeti gitare\nTokobina elongo lelo\n\n[Chorus]\nYaka pene, yaka awa\nRumba ememi biso elongo\n\n[Verse 2]\nNa mpokwa obeti gitare\nTokobina elongo lelo\nNa lopango namoni pole\nNayoki mongongo na yo\n\n[Chorus]\nYaka pene, yaka awa\nRumba ememi biso elongo"
+          }
         },
         {
           "id": "soukous",

@@ -458,5 +458,60 @@
     "model": "Mureka V9.5",
     "candidate": 1,
     "durationSeconds": 207
+  },
+  "son-cubano": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 183
+  },
+  "salsa": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 195
+  },
+  "black-gospel": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 214
+  },
+  "afrobeats": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 118
+  },
+  "jazz-rap": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 261
+  },
+  "g-funk": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 111
+  },
+  "dominican-bachata": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 190
+  },
+  "african-american-spirituals": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 185
+  },
+  "jubilee-quartet": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 207
+  },
+  "trinidad-calypso": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 196
+  },
+  "congolese-rumba": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 222
   }
 }
