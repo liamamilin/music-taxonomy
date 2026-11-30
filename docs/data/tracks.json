@@ -418,5 +418,45 @@
     "model": "Mureka V9.5",
     "candidate": 1,
     "durationSeconds": 225
+  },
+  "delta-blues": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 253
+  },
+  "chicago-blues": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 221
+  },
+  "piedmont-blues": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 218
+  },
+  "jump-blues": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 171
+  },
+  "early-rnb": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 198
+  },
+  "southern-soul": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 185
+  },
+  "motown-soul": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 186
+  },
+  "philly-soul": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 207
   }
 }

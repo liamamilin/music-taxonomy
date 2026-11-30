@@ -410,7 +410,13 @@
           ],
           "sound": [
             "acoustic-strings"
-          ]
+          ],
+          "song": {
+            "title": "Morning on My Side",
+            "mode": "vocal",
+            "prompt": "Create a new original vocal song called “Footprints by the Levee” and generate the audio candidates in Mureka. Intimate early Delta blues in English. One acoustic slide guitar with a repeated bass pulse and a descending bottleneck answer to each sung line. Keep phrasing elastic as the raspy solo singer moves through three AAB stanzas. Dry room, quiet pauses, firm final slide.",
+            "lyrics": "[Verse 1]\nI saw two sets of footprints by the levee in the rain\nI saw two sets of footprints by the levee in the rain\nOne turned up toward the houses, one disappeared again\n\n[Verse 2]\nA lantern in the distance put a shimmer on the stream\nA lantern in the distance put a shimmer on the stream\nI held my breath to hear it, like a word inside a dream\n\n[Verse 3]\nRattle, little string, let that muddy water go\nRattle, little string, let that muddy water go\nI'll take the road that's rising when the morning starts to show"
+          }
         },
         {
           "id": "chicago-blues",
@@ -441,7 +447,13 @@
           "sound": [
             "electric-guitar",
             "winds"
-          ]
+          ],
+          "song": {
+            "title": "Double Shift at the Corner",
+            "mode": "vocal",
+            "prompt": "Early electric Chicago blues small band, English lead, 12-bar AAB over a medium walking shuffle with full bass and snare. Amplified harmonica answers terse overdriven electric-guitar fills. Let the harp lead a short turnaround and close with a band hit.",
+            "lyrics": "[Verse 1]\nI worked a double shift this evening, heard my name out in the street\nI worked a double shift this evening, heard my name out in the street\nAn old harp from the window put some motion in my feet\n\n[Verse 2]\nThe cook put down her apron when that backbeat crossed the room\nThe cook put down her apron when that backbeat crossed the room\nShe put a quarter in the box and made us play that tune\n\n[Verse 3]\nPlay it back, little harp, let the whole room hear\nPlay it back, little harp, let the whole room hear\nI'll save that corner table for the same time next year"
+          }
         },
         {
           "id": "classic-blues",
@@ -503,7 +515,13 @@
               "label": "美国国会图书馆 · Elizabeth Cotten《Freight Train》",
               "url": "https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/FreightTrain.pdf"
             }
-          ]
+          ],
+          "song": {
+            "title": "Wood Steps in the Morning",
+            "mode": "vocal",
+            "prompt": "Acoustic Piedmont fingerstyle blues and English solo voice. Give the guitar a clean alternating-thumb bass and a syncopated picked treble line with a light ragtime bounce. Use space between AAB lines for little guitar answers and a short thumb-led break.",
+            "lyrics": "[Verse 1]\nI swept the porch before the morning showed her face\nI swept the porch before the morning showed her face\nThat thumb kept walking while the sunlight took its place\n\n[Verse 2]\nMy neighbor took the long way as she counted every stair\nMy neighbor took the long way as she counted every stair\nThe treble skipped a step and found a bit of room up there\n\n[Verse 3]\nWalk on, little bass line, through the wooden floor\nWalk on, little bass line, through the wooden floor\nPick those bits of morning up and set them by the door"
+          }
         },
         {
           "id": "jump-blues",
@@ -537,7 +555,13 @@
               "label": "摇滚名人堂 · 摇滚的根源",
               "url": "https://rockhall.com/exhibitions/roots-of-rock/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Four Shoes at the Door",
+            "mode": "vocal",
+            "prompt": "Up-tempo 1940s jump blues vocal, English lyrics with humorous spoken timing. A dancing shuffle, walking bass, boogie left-hand piano and short honking sax riffs. Let the band answer the vocalist twice, feature a compact tenor sax break, then land on a bright final hit.",
+            "lyrics": "[Verse 1]\nTwo shoes tapping while the landlord sleeps\nTwo more shoes came up from the street\nA saxophone said, friend, come on through\nMy hat got there before my shoes\n\n[Chorus]\nJump now, let the doorway swing\nJump now, hear the neighbors sing\n\n[Verse 2]\nThe floorboard squeaked and we called it a drum\nThe piano laughed, said here they come\nI reached for my coat but the band called two\nMy collar kept dancing when my feet were through\n\n[Chorus]\nJump now, let the doorway swing\nJump now, hear the neighbors sing"
+          }
         }
       ]
     },
@@ -584,7 +608,13 @@
               "label": "摇滚名人堂 · Louis Jordan",
               "url": "https://rockhall.com/inductees/louis-jordan/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Keep a Chair for Me",
+            "mode": "vocal",
+            "prompt": "Late-1940s small-band rhythm and blues, original English lead and a compact vocal group. Rolling triplet piano, firm snare backbeat, honking tenor sax answers and a warm bass groove. Let the singers answer each short lead line and add a brief instrumental turnaround.",
+            "lyrics": "[Verse 1]\nI left my coat by the piano\nThe band was halfway through\nI heard that snare across the window\nAnd turned my steps back to you\n\n[Chorus]\nKeep a chair, keep a chair for me\nWhen those keys roll down in three\n\n[Verse 2]\nThe numbers on the clock kept moving\nThe rain ran down the glass\nThat saxophone kept asking questions\nSo I sat and let them pass\n\n[Chorus]\nKeep a chair, keep a chair for me\nWhen those keys roll down in three"
+          }
         },
         {
           "id": "soul",
@@ -709,7 +739,13 @@
             "winds",
             "group-vocals"
           ],
-          "parent": "soul"
+          "parent": "soul",
+          "song": {
+            "title": "Something Still Warm",
+            "mode": "vocal",
+            "prompt": "Mid-1960s Southern soul vocal in English, a warm gospel-inflected lead, spare studio horns, round electric bass, electric guitar and a weighty backbeat. Give the backing voices and horns room to answer the lines. Grow from an exposed first verse into a short full-band chorus.",
+            "lyrics": "[Verse 1]\nI came in late with the rain in my hands\nLeft my good shoes at the door\nYou took the kettle off the stove, said sit\nAnd I could carry the day no more\n\n[Chorus]\nLet the house be warm tonight\nSomebody left on a light\n\n[Verse 2]\nThere's a mark in the wood where the table was moved\nAnd a spot by the fire for my chair\nWe could talk about the long day tomorrow\nFor now I was glad you were there\n\n[Chorus]\nLet the house be warm tonight\nSomebody left on a light"
+          }
         },
         {
           "id": "funk",
@@ -770,7 +806,13 @@
               "url": "https://www.motownmuseum.org/legacy/"
             }
           ],
-          "parent": "soul"
+          "parent": "soul",
+          "song": {
+            "title": "Bus Ticket Heart",
+            "mode": "vocal",
+            "prompt": "1960s Detroit Motown-style soul, bright English lead with tight playful backing responses. Strong tambourine backbeat, distinctly melodic electric bass, rhythmic piano and brief brass answers. Give the short chorus a clean unison pickup and a memorable vocal shape.",
+            "lyrics": "[Verse 1]\nI saved a ticket in my pocket\nRight where your letter used to be\nThe driver called the final station\nBut that backbeat carried me\n\n[Chorus]\nRide on, ride on, bus ticket heart\nOne more street is a place to start\n\n[Verse 2]\nThe market shutters lifted early\nA bicycle was locked outside\nI thought I knew the road by numbers\nTill the bass line changed my stride\n\n[Chorus]\nRide on, ride on, bus ticket heart\nOne more street is a place to start"
+          }
         },
         {
           "id": "philly-soul",
@@ -807,7 +849,13 @@
               "url": "https://library.rockhall.com/thom_bell"
             }
           ],
-          "parent": "soul"
+          "parent": "soul",
+          "song": {
+            "title": "Windows Over Market Street",
+            "mode": "vocal",
+            "prompt": "Early-1970s Philadelphia soul vocal ballad with a gently propulsive pulse. Sing original English lyrics in smooth close lead and layered backing harmonies. Broad bowed strings rise across phrase endings. Keep the bass moving against a steady live drum groove and bring the chorus back softly.",
+            "lyrics": "[Verse 1]\nThe windows over Market Street\nHave turned from gold to blue\nThe crowded train pulls out of sight\nAnd still I look for you\n\n[Chorus]\nStay till the light goes down\nStay while the strings go round\n\n[Verse 2]\nThe names on all the corner stores\nWere glowing in the rain\nI saved a little time to walk\nAnd let them pass again\n\n[Chorus]\nStay till the light goes down\nStay while the strings go round"
+          }
         }
       ],
       "section": "roots",
