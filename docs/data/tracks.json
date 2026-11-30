@@ -298,5 +298,70 @@
     "model": "Mureka V9.5",
     "candidate": 1,
     "durationSeconds": 111
+  },
+  "nha-nhac": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 200
+  },
+  "japanese-gagaku": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 198
+  },
+  "central-javanese-court-gamelan": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 198
+  },
+  "gong-kebyar": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 187
+  },
+  "samulnori": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 220
+  },
+  "korean-sanjo": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 164
+  },
+  "bluegrass": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 196
+  },
+  "aymara-sikuri": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 187
+  },
+  "jungle": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 191
+  },
+  "two-step-garage": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 177
+  },
+  "ambient": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 214
+  },
+  "tsugaru-jamisen": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 162
+  },
+  "morin-khuur-music": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 185
   }
 }

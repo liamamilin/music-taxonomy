@@ -1980,7 +1980,12 @@
           ],
           "sound": [
             "acoustic-strings"
-          ]
+          ],
+          "song": {
+            "title": "First Porch after the Ridge",
+            "mode": "instrumental",
+            "prompt": "Acoustic bluegrass instrumental in a fast two-beat feel. Five-string banjo forward rolls, mandolin offbeat chops, upright bass, fiddle and flatpicked guitar. State an original fiddle tune, trade compact fiddle and banjo breaks, then pass to mandolin before a lively ensemble tag and clean final chord."
+          }
         },
         {
           "id": "honky-tonk-country",
@@ -2459,7 +2464,12 @@
               "url": "https://www.vam.ac.uk/articles/the-music-is-black-large-print-guide"
             }
           ],
-          "parent": "uk-garage"
+          "parent": "uk-garage",
+          "song": {
+            "title": "Window on the Night Bus",
+            "mode": "instrumental",
+            "prompt": "UK two-step garage instrumental at 132 BPM. Place skipped kicks around a clear snare backbeat, swung shuffling hats, soft electric-key chords and a rounded syncopated bass. Let a tiny pitched vowel-like sampler hit act as a rhythmic instrument. Bring back the opening motif after a sparse breakdown."
+          }
         },
         {
           "id": "deep-house",
@@ -2588,7 +2598,12 @@
           ],
           "sound": [
             "electronic-beats"
-          ]
+          ],
+          "song": {
+            "title": "Signal under the Arch",
+            "mode": "instrumental",
+            "prompt": "Early-1990s UK jungle instrumental at 165 BPM. Cut a syncopated sampled-sounding acoustic drum break into quick reversals and fills over a deep independent sub-bass line. Leave spacious dub-delay accents and a brief drop to bass alone before bringing the busy break back in a changed pattern."
+          }
         },
         {
           "id": "ambient",
@@ -2609,7 +2624,12 @@
           "rhythm": [],
           "sound": [
             "synths"
-          ]
+          ],
+          "song": {
+            "title": "Light Crossing an Empty Room",
+            "mode": "instrumental",
+            "prompt": "Ambient instrumental built from long, slowly crossing pitches, a soft bowed-sounding tone and distant synthesizer overtones. Airy reverberant space with harmonic change every few breaths and only occasional quiet attacks. Let one small motif emerge and dissolve into a smooth natural tail."
+          }
         },
         {
           "id": "trance",
@@ -3838,7 +3858,12 @@
               "label": "秘鲁国会：锡库与锡库里合奏的安第斯遗产资料",
               "url": "https://comunicaciones.congreso.gob.pe/noticias/sustentan-en-la-comision-de-educacion-del-parlamento-andino-que-siku-y-sikuri-sean-declarados-referentes-del-patrimonio-cultural-andino/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Two Panpipes on the High Road",
+            "mode": "instrumental",
+            "prompt": "Aymara sikuri panpipe ensemble instrumental illustration. Two complementary sets of panpipes alternate individual notes to complete one original melody; several registers stack the same line. A round low drum marks a strong walking pulse. Let the two halves answer clearly in an outdoor performance space."
+          }
         },
         {
           "id": "huaylarsh",
@@ -6041,7 +6066,12 @@
           ],
           "sound": [
             "metal-percussion"
-          ]
+          ],
+          "song": {
+            "title": "Gong over the Quiet Courtyard",
+            "mode": "instrumental",
+            "prompt": "Central Javanese court gamelan instrumental. A clear balungan melody on saron, elaborating bonang and gendèr at distinct rates, long resonances, kendhang cues, and a large low gong at the closure of each cycle. Begin with a brief opening phrase, vary density across two cycles, and land together on the gong."
+          }
         },
         {
           "id": "gong-kebyar",
@@ -6065,7 +6095,12 @@
           ],
           "sound": [
             "metal-percussion"
-          ]
+          ],
+          "song": {
+            "title": "A Flash Across the Bronze",
+            "mode": "instrumental",
+            "prompt": "Balinese gong kebyar ensemble instrumental. Pairs of gangsa metallophones interlock as kotekan with crisp damped attacks and audible paired bronze shimmer. Open with a coordinated flash, shift suddenly from forceful unison into flowing interlock, then use kendang drum signals for sharp stops and accelerations."
+          }
         }
       ]
     },
@@ -6105,7 +6140,12 @@
               "label": "联合国教科文组织：日本雅乐",
               "url": "https://ich.unesco.org/en/RL/gagaku-00265"
             }
-          ]
+          ],
+          "song": {
+            "title": "Mist at the Eastern Gate",
+            "mode": "instrumental",
+            "prompt": "Japanese gagaku court instrumental in a restrained, spacious pulse. Shō mouth organ sustains slowly changing chord clusters while a piercing hichiriki bends and ornaments the leading melody; ryūteki flute shadows it in a higher register. Space the drum cues widely and end with one long breath."
+          }
         },
         {
           "id": "noh-hayashi",
@@ -6176,7 +6216,12 @@
               "label": "洗足学园传统音乐数字图书馆：津轻曲目与演奏",
               "url": "https://senzoku-online.jp/traditional/English/contents/07-tsugaru.html"
             }
-          ]
+          ],
+          "song": {
+            "title": "Snow at the Edge of the Plectrum",
+            "mode": "instrumental",
+            "prompt": "Solo Tsugaru-jamisen instrumental. Bring out the bright bachi strike on string and skin, recasting a terse original melodic turn with fast tremolo, forceful accents, ringing open strings and elastic pauses. Build from a short free introduction into one brisk theme and a compact sequence of variations."
+          }
         }
       ]
     },
@@ -6252,7 +6297,12 @@
               "label": "韩国国立国乐院：散调鉴赏与演奏示范",
               "url": "https://www.youtube.com/watch?v=wNwcRETpGOI"
             }
-          ]
+          ],
+          "song": {
+            "title": "The String Turns at Dawn",
+            "mode": "instrumental",
+            "prompt": "Korean sanjo instrumental duet. An expressive gayageum solo bends and releases notes over a janggu drummer who answers the phrase ends. Progress from spacious slow cycles into brisk, tightly articulated patterns. Keep the two players acoustically distinct; finish on a brief shared cadence."
+          }
         },
         {
           "id": "nongak",
@@ -6315,7 +6365,12 @@
               "label": "韩国国立民俗博物馆：四物乐条目",
               "url": "https://folkency.nfm.go.kr/en/topic/detail/12018"
             }
-          ]
+          ],
+          "song": {
+            "title": "Four Voices of Brass and Hide",
+            "mode": "instrumental",
+            "prompt": "Korean samulnori percussion quartet. Let kkwaenggwari cue a repeated cycle, jing answer with a broad tail, and janggu and buk split the subdivisions and low pulse. Start with a dialogue between two players, add the other two, build speed and force across successive patterns, then finish on a unified accent."
+          }
         }
       ]
     },
@@ -6415,7 +6470,12 @@
               "label": "联合国教科文组织：马头琴传统音乐",
               "url": "https://ich.unesco.org/en/RL/traditional-music-of-the-morin-khuur-00068"
             }
-          ]
+          ],
+          "song": {
+            "title": "Wind over the Low Pass",
+            "mode": "instrumental",
+            "prompt": "Mongolian morin khuur solo instrumental illustration. Keep the two bowed strings clearly audible: a grainy low sustaining tone against a sliding upper melody. Make bow changes audible, vary one short motif across registers, and pause before a quiet return to the lower string."
+          }
         }
       ]
     },
@@ -6456,7 +6516,12 @@
               "label": "联合国教科文组织：越南宫廷雅乐",
               "url": "https://ich.unesco.org/en/RL/nha-nhac-vietnamese-court-music-00074"
             }
-          ]
+          ],
+          "song": {
+            "title": "Lanterns in the Palace Court",
+            "mode": "instrumental",
+            "prompt": "Vietnamese Nhã nhạc court ensemble instrumental illustration. Start with a spaced drum and gong cue. Unfold an original ceremonial melody in reedy winds and bowed and plucked strings, adding each section on separate entries. Keep the pace measured, the lines distinct, and the drum and gong cues audible at every sectional turn."
+          }
         },
         {
           "id": "ca-tru",
