@@ -76,7 +76,12 @@
               "label": "美国国家公园管理局 · 新奥尔良早期爵士",
               "url": "https://www.nps.gov/jazz/learn/historyculture/history_early.htm"
             }
-          ]
+          ],
+          "song": {
+            "title": "Corner Before the Parade",
+            "mode": "instrumental",
+            "prompt": "Early New Orleans small-ensemble jazz instrumental. Set a lively two-beat march-dance pulse, with tuba and snare partly exposed in the opening. State an original compact tune on cornet. On the next strain, let the clarinet weave high answering figures and the trombone answer low with short tailgate slides, all three simultaneously. Add a four-bar break and bring back the collective ensemble. Acoustic live room, brush aside the reeds on the last cornet note. No vocals."
+          }
         },
         {
           "id": "swing",
@@ -177,7 +182,12 @@
           ],
           "sound": [
             "winds"
-          ]
+          ],
+          "song": {
+            "title": "Last Seat on the Train",
+            "mode": "instrumental",
+            "prompt": "Mid-1950s hard bop quintet with trumpet, tenor sax, piano, bass and drums. Use a medium-fast blues-inflected swing with strong ride-cymbal drive. Introduce a terse eight-bar theme with gospel-flavored piano answers and a doubled horn line. Let trumpet and sax trade, with the snare picking up short cues. Return to exactly the opening riff and finish on three coordinated hits. Small-room live acoustic sound. No vocals."
+          }
         },
         {
           "id": "modal-jazz",
@@ -260,7 +270,12 @@
               "label": "史密森尼美国历史博物馆 · 非裔古巴爵士音乐会",
               "url": "https://americanhistory.si.edu/explore/stories/conga-drums-and-collaboration-peek-inside-our-afro-cuban-jazz-concerts"
             }
-          ]
+          ],
+          "song": {
+            "title": "Neon on the Malecón",
+            "mode": "instrumental",
+            "prompt": "Original Afro-Cuban jazz instrumental. Keep an audible 2-3 son clave consistent through the arrangement. Open with interlocking conga tumbao and cowbell, add a syncopated bass tumbao and piano montuno, then two sharply accented brass phrases. Let a tenor sax improvise while congas answer in the spaces. Bring back the brass chorus over the unchanged clave and end with a short coordinated hit. Acoustic ensemble, no vocals."
+          }
         },
         {
           "id": "free-jazz",
@@ -426,7 +441,13 @@
             "keys",
             "winds",
             "solo-voice"
-          ]
+          ],
+          "song": {
+            "title": "Streetlamp at the Corner",
+            "mode": "vocal",
+            "prompt": "Original 1920s classic female blues in a small theater, intimate clear English contralto, unhurried 84 BPM. Three 12-bar AAB vocal choruses over acoustic piano and a muted cornet. Leave space after each line for a brief cornet answer, with piano rocking bass and sparse brushed pulse. Add a short instrumental chorus, then a quiet piano and cornet cadence. Warm mono room tone. No modern pop layers or big-band brass.",
+            "lyrics": "[Verse 1]\nThat corner lamp was shining when I stepped out in the rain\nThat corner lamp was shining when I stepped out in the rain\nMy shoes knew every paving stone, my heart had lost its lane\n\n[Verse 2]\nI heard a cornet calling from the room above the store\nI heard a cornet calling from the room above the store\nThe last note bent so gently I went knocking at the door\n\n[Verse 3]\nKeep that little lamp on, let it shine until the day\nKeep that little lamp on, let it shine until the day\nI found my feet beneath me when the band began to play"
+          }
         },
         {
           "id": "piedmont-blues",
@@ -1222,7 +1243,12 @@
               "url": "https://www.alexander-robotnick.it/old-interview/"
             }
           ],
-          "parent": "euro-disco"
+          "parent": "euro-disco",
+          "song": {
+            "title": "Last Train to Rimini",
+            "mode": "instrumental",
+            "prompt": "First-half 1980s Italo disco instrumental at 116 BPM. Drum-machine four-on-the-floor, bright handclap backbeat and a bouncy octave sequencer bass. Introduce a short minor-key lead synth hook against wide analog strings, answer it with a second higher synth, then strip to bass and drums for eight bars. Reintroduce the hook with a bright octave double and end in a short drum-machine outro. No vocals or modern EDM drop."
+          }
         },
         {
           "id": "hi-nrg",
@@ -4191,7 +4217,12 @@
             "electronic-beats",
             "keys",
             "synths"
-          ]
+          ],
+          "song": {
+            "title": "Warm Lights in the Courtyard",
+            "mode": "instrumental",
+            "prompt": "Original South African amapiano instrumental around 111 BPM. Begin with soft jazzy electric-keyboard chords, loose shakers and syncopated percussion. Let each layer settle before introducing a deep tuned log drum whose pitches slide and form a melody in the gaps. Add a second percussion answer without crowding the log drum, then pull back to keys and shaker for a quiet ending. No vocals, steady unhurried dance floor pulse."
+          }
         }
       ]
     },
