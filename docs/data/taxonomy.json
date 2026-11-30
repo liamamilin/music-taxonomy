@@ -4483,6 +4483,131 @@
       ]
     },
     {
+      "id": "puerto-rican-traditions",
+      "section": "americas",
+      "name": "波多黎各鼓乐与乡村歌唱",
+      "english": "Puerto Rican Drum and Jíbaro Traditions",
+      "color": "#a76e46",
+      "description": "从舞者与桶鼓的对话、街坊用手鼓唱新闻，到乡村 cuatro 弹拨和诗节歌唱，听三种波多黎各表演传统如何组织应答。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "puerto-rican-bomba",
+          "name": "波多黎各邦巴",
+          "english": "Puerto Rican Bomba",
+          "aliases": [
+            "邦巴",
+            "Bomba",
+            "Bomba puertorriqueña",
+            "Bomba sicá"
+          ],
+          "entryType": "tradition",
+          "origin": "波多黎各非裔社群，传承也延伸至岛外侨民社区",
+          "era": "殖民时期形成，随社区聚会与舞蹈实践传承",
+          "description": "邦巴结合唱、鼓、舞。低音桶鼓 buleador 维持节奏，高音桶鼓 primo 回应舞者即兴动作的重音。邦巴包含多种节奏，本条目以 sicá 为听辨入口。",
+          "listen": [
+            "低音桶鼓反复维持的节奏",
+            "高音桶鼓的短击和停顿，对应舞者动作的节奏",
+            "领唱与群体应答交替"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "hand-percussion",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼 Folkways：邦巴与普莱纳的节奏和乐器",
+              "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
+            }
+          ],
+          "song": {
+            "title": "La sombra marca el paso",
+            "mode": "vocal",
+            "prompt": "Afro-Puerto Rican bomba sicá-inspired, lively acoustic courtyard ensemble. Low barril buleador repeats a steady pattern, higher primo barrel drum answers short dancer-like rhythmic gestures with breaks and accents. Cuá sticks and a single maraca keep time. Spanish lead singer and short forceful group responses. Put drum exchanges between sung lines. No electronic beat, bass synth or horns.",
+            "lyrics": "[Verse 1]\nCae la sombra sobre el patio,\ncon mi talón la desperté.\nLa madera aguanta el pulso,\nmarco el paso y vuelvo al pie.\n\n[Chorus]\nMarca el paso, que suene el cuero.\nDoy la vuelta, responde el cuero.\nMarca el paso, que suene el cuero.\nPiso la tierra, responde el cuero.\n\n[Verse 2]\nCuando me quedo en la esquina,\nel tambor espera un son.\nSuelto el hombro, giro y paro,\ny el primo me contestó.\n\n[Chorus]\nMarca el paso, que suene el cuero.\nDoy la vuelta, responde el cuero.\nMarca el paso, que suene el cuero.\nPiso la tierra, responde el cuero."
+          }
+        },
+        {
+          "id": "puerto-rican-plena",
+          "name": "波多黎各普莱纳",
+          "english": "Puerto Rican Plena",
+          "aliases": [
+            "普莱纳",
+            "Plena",
+            "Plena puertorriqueña"
+          ],
+          "entryType": "tradition",
+          "origin": "波多黎各工人社区，早期发展常与庞塞一带相联系",
+          "era": "19 世纪末至 20 世纪初兴起",
+          "description": "歌词常记录社区事件和人物，所以普莱纳有「人民的报纸」之称。几面不同音高的 pandereta 框鼓分工，较高的 requinto 在其他鼓的固定节奏上即兴，刮葫芦 güiro 也常参与伴奏。",
+          "listen": [
+            "不同音高的框鼓叠在一起，高鼓穿插即兴短句",
+            "güiro 连续的刮奏",
+            "交代事件的西语独唱和反复应答的合唱"
+          ],
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "hand-percussion",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼 Folkways：普莱纳，人民的报纸",
+              "url": "https://folkways.si.edu/plena-peoples-newspaper-puerto-rican-classroom/music/tools-for-teaching/smithsonian"
+            }
+          ],
+          "song": {
+            "title": "La noticia del puente",
+            "mode": "vocal",
+            "prompt": "Acoustic Puerto Rican street plena, bright moving duple rhythm. Three handheld pandereta frame drums: grounded seguidor, syncopated punteador, higher requinto fills, plus scraped güiro. A warm Spanish solo voice reports neighborhood news, a small group repeats the catchy short chorus. Keep the frame drums forward and allow short breaks. No kick-drum kit, brass section or electronic accompaniment.",
+            "lyrics": "[Verse 1]\nEl lunes faltaba un tablón,\nel martes llegó la madera.\nAl alba se oyó un martillo,\ncruzó la primera vecina.\n\n[Chorus]\nYa se cruza por el puente,\ndígaselo a quien no vino.\nYa se cruza por el puente,\nya se abrió nuestro camino.\n\n[Verse 2]\nDon Luis llegó con el pan,\nla guagua volvió a la escuela.\nAl que pregunte qué pasa,\nse lo contamos con plena.\n\n[Chorus]\nYa se cruza por el puente,\ndígaselo a quien no vino.\nYa se cruza por el puente,\nya se abrió nuestro camino."
+          }
+        },
+        {
+          "id": "puerto-rican-seis",
+          "name": "波多黎各乡村塞斯",
+          "english": "Puerto Rican Seis Jíbaro",
+          "aliases": [
+            "塞斯",
+            "Seis",
+            "Seis jíbaro",
+            "Seis jibaro",
+            "Seis puertorriqueño"
+          ],
+          "entryType": "form",
+          "origin": "波多黎各乡村 jíbaro 音乐传统",
+          "era": "乡村社群世代传承，20 世纪以来有录音可供对照",
+          "description": "Seis 是乡村音乐中的一组曲调和伴奏形式。波多黎各 cuatro 常奏开场和填句，在演唱场合可用来承托十行诗节 décima。本站样曲选用器乐编制，方便跟听主奏。",
+          "listen": [
+            "cuatro 成对弦的明亮音色和旋律装饰",
+            "吉他扫弦与 güiro 刮奏共同维持的拍点",
+            "开场主题再次出现时，主奏如何变奏"
+          ],
+          "rhythm": [],
+          "sound": [
+            "acoustic-strings",
+            "hand-percussion"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼 Folkways：Jíbaro 音乐及 Seis Salinés 教学录音",
+              "url": "https://folkways.si.edu/jibaro/music/tools-for-teaching/smithsonian"
+            }
+          ],
+          "song": {
+            "title": "Por la loma con el cuatro",
+            "mode": "instrumental",
+            "prompt": "Instrumental Puerto Rican jíbaro seis, acoustic rural string ensemble. Bright Puerto Rican cuatro with paired string courses leads with a short ascending plucked melody and ornaments. Soft strummed acoustic guitar, warm acoustic bass and lightly scraped güiro keep a nimble duple pulse. Short picked introduction, two distinct phrases and returning theme with melodic variations. Keep the cuatro clear and forward. No voices, synths, pop drums or orchestral layers."
+          }
+        }
+      ]
+    },
+    {
       "id": "west-african-pop",
       "section": "africa",
       "name": "西非高生活与城市流行",
@@ -8444,6 +8569,30 @@
       "to": "grime",
       "kind": "compare",
       "note": "在伦敦的两类录音里追踪 MC 怎么落字，比较错位鼓点和滑音 808，与稀疏的合成器动机及轮流开麦的节奏。"
+    },
+    {
+      "from": "puerto-rican-bomba",
+      "to": "puerto-rican-plena",
+      "kind": "compare",
+      "note": "两者都可以听领唱与合唱的应答。邦巴高音桶鼓的重音跟随舞者，普莱纳高音框鼓则在其余框鼓的节奏上穿插短句。"
+    },
+    {
+      "from": "puerto-rican-bomba",
+      "to": "haitian-rara",
+      "kind": "compare",
+      "note": "比较邦巴里舞者和高音鼓的对答，以及拉拉队伍里多把号管怎样接续音型。"
+    },
+    {
+      "from": "puerto-rican-plena",
+      "to": "trinidad-calypso",
+      "kind": "compare",
+      "note": "两者都能把时事唱成歌。比较普莱纳重复的合唱怎样突出新闻重点，以及卡利普索歌手怎样用长段唱词铺陈故事或讽刺。"
+    },
+    {
+      "from": "puerto-rican-seis",
+      "to": "son-jarocho",
+      "kind": "compare",
+      "note": "比较塞斯的 cuatro 与哈罗乔松的 requinto 如何用短句组织乐段，两种传统都可搭配演唱诗节。"
     }
   ],
   "facets": {
