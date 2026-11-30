@@ -1038,7 +1038,13 @@
               "label": "香港 M+：粤语流行的影像与唱片文化",
               "url": "https://www.mplus.org.hk/en/mediatheque/canto-cocktail/"
             }
-          ]
+          ],
+          "song": {
+            "title": "尾班電車之後",
+            "mode": "vocal",
+            "prompt": "1990s Cantonese pop ballad, clear Cantonese alto, about 72 BPM. Conversational verse over exposed piano, then sustained vowels and wider melody with warm strings in the refrain. Restrained bass and brushed kit enter only at the refrain. Conclude with a quiet piano answer. Use the supplied original Cantonese lyrics.",
+            "lyrics": "[Verse]\n尾班電車過咗海旁\n我仲企喺未熄嗰盞燈\n張飛摺到剩低半個站名\n你講等陣我就信一陣\n\n[Refrain]\n等風行過空街\n先知心事未放低\n明朝如果你返嚟\n我會喺舊站等你"
+          }
         },
         {
           "id": "korean-idol-pop",

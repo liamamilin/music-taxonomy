@@ -258,5 +258,10 @@
     "model": "Mureka V9.5",
     "candidate": 1,
     "durationSeconds": 186
+  },
+  "cantopop-ballad": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 183
   }
 }
