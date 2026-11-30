@@ -708,5 +708,165 @@
     "model": "Mureka V9",
     "candidate": 1,
     "durationSeconds": 166
+  },
+  "ohangla": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 208
+  },
+  "mande-jeli-kora": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 175
+  },
+  "uyghur-twelve-muqam": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 205
+  },
+  "afrobeat": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 243
+  },
+  "singeli": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 162
+  },
+  "haitian-rara": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 112
+  },
+  "flamenco-bulerias": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 207
+  },
+  "iraqi-maqam": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 178
+  },
+  "moroccan-al-ala": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 129
+  },
+  "algiers-sanaa": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 193
+  },
+  "persian-vocal-avaz": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 152
+  },
+  "renaissance-sacred-motet": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 158
+  },
+  "renaissance-polyphonic-mass": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 184
+  },
+  "dhrupad": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 233
+  },
+  "khayal": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 246
+  },
+  "thumri": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 231
+  },
+  "pansori": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 195
+  },
+  "kunqu": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 178
+  },
+  "peking-opera": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 189
+  },
+  "cantonese-opera": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 184
+  },
+  "urtiin-duu": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 197
+  },
+  "mongolian-khoomei": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 208
+  },
+  "ca-tru": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 182
+  },
+  "don-ca-tai-tu": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 174
+  },
+  "maori-haka": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 78
+  },
+  "maori-waiata-a-ringa": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 106
+  },
+  "maori-waiata-tangi": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 189
+  },
+  "hawaiian-oli": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 193
+  },
+  "hula-kahiko": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 192
+  },
+  "yolngu-manikay": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 194
+  },
+  "yolngu-bunggul": {
+    "model": "Mureka V9.5",
+    "candidate": 1,
+    "durationSeconds": 177
+  },
+  "benga": {
+    "model": "Mureka V9",
+    "candidate": 1,
+    "durationSeconds": 152
   }
 }

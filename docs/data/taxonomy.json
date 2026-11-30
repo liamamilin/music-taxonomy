@@ -4433,7 +4433,13 @@
               "label": "史密森尼 Folkways：海地 Rara 和多米尼加 Gaga 的节庆录音",
               "url": "https://folkways.si.edu/caribbean-revels-haitian-rara-and-dominican-gaga/latin-world/music/album/smithsonian"
             }
-          ]
+          ],
+          "song": {
+            "title": "Lari a leve",
+            "mode": "vocal",
+            "prompt": "An original Haitian rara processional vocal illustration built around short original Haitian Creole calls, answering voices and interlocking vaksen horn patterns. Hand drum and hand percussion keep a strongly marked walking pulse. Keep several of the horn answers out in the open.",
+            "lyrics": "[Verse 1]\nSolèy leve sou gwo chemen\nVaksen rele, nou pran men\nPye nou mache ansanm nan lari\nVan pote chante nou jodi a\n\n[Chorus]\nLari a leve, ann ale\nRele ansanm, pa rete\n\n[Verse 2]\nPye nou mache ansanm nan lari\nVan pote chante nou jodi a\nSolèy leve sou gwo chemen\nVaksen rele, nou pran men\n\n[Chorus]\nLari a leve, ann ale\nRele ansanm, pa rete"
+          }
         },
         {
           "id": "haitian-konpa",
@@ -4550,7 +4556,13 @@
             "electric-guitar",
             "winds",
             "group-vocals"
-          ]
+          ],
+          "song": {
+            "title": "Room in the Road",
+            "mode": "vocal",
+            "prompt": "制作原创的 非洲节拍（Afrobeat）听辨样曲。参考场景为尼日利亚及加纳音乐网络，图鉴所选时段为1960 年代末至 1970 年代形成。由拉各斯等地的乐队发展出的大编制律动，结合高生活、爵士和放克等语汇。常经过漫长的器乐铺陈再引入人声。重点呈现多层长时重复的乐队律动、长段铜管句与即兴、领唱与合唱或政治叙述。节奏入口为拍间切分。编制入口为电吉他、旋律管乐、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语与简短领唱合唱，突出切分循环。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nSomebody parked a cart across the lane\nSomebody came to move it in the rain\nOne brass call, every neighbor turned around\nMake a little room and hear the drummer's sound\n\n[Chorus]\nMake room, make room on the road\nWe all have hands to lift the load\n\n[Verse 2]\nOne brass call, every neighbor turned around\nMake a little room and hear the drummer's sound\nSomebody parked a cart across the lane\nSomebody came to move it in the rain\n\n[Chorus]\nMake room, make room on the road\nWe all have hands to lift the load"
+          }
         },
         {
           "id": "afrobeats",
@@ -4988,7 +5000,13 @@
               "label": "Bandcamp Daily：制作人 Sisso 与 Maiko 口述 Singeli",
               "url": "https://daily.bandcamp.com/features/sisso-maiko-nyege-nyege-interview"
             }
-          ]
+          ],
+          "song": {
+            "title": "Hatua kwa hatua",
+            "mode": "vocal",
+            "prompt": "Dar es Salaam singeli vocal, a very fast and dry electronic pulse with a tightly repeating synth figure and separately punched kick and snare. Use the supplied original Swahili phrases in short rhythmic bursts with a clipped call and answer underneath a steady dance groove.",
+            "lyrics": "[Verse 1]\nKona moja, hatua mbili\nSauti juu, twende kweli\nDuka wazi, watu nje\nNgoma inaita, twende mbele\n\n[Chorus]\nHatua, hatua, ongeza\nMbele, mbele, cheza\n\n[Verse 2]\nDuka wazi, watu nje\nNgoma inaita, twende mbele\nKona moja, hatua mbili\nSauti juu, twende kweli\n\n[Chorus]\nHatua, hatua, ongeza\nMbele, mbele, cheza"
+          }
         }
       ]
     },
@@ -5030,7 +5048,13 @@
               "label": "国际非洲音乐图书馆：肯尼亚 Benga 与卢奥音乐田野研究",
               "url": "https://journal.ru.ac.za/index.php/africanmusic/article/download/1888/965"
             }
-          ]
+          ],
+          "song": {
+            "title": "Morning Guitars by the Lake",
+            "mode": "vocal",
+            "prompt": "Kenyan Luo benga vocal and band illustration. Bright interlocking electric guitars play quick accented lines over a moving electric bass and driving dance drums. Alternate the supplied original Luo phrases with brief backing replies. Let one clear lead guitar break carry the same dance pulse through to the ending.",
+            "lyrics": "[Verse 1]\nChieng' owuok, wan ka\nWinj dwol mar thum\nAbiro dala kawuono\nWan duto ka achiel\n\n[Chorus]\nBi ka, bi ka, winj thum\nDala, dala, wan ka\n\n[Verse 2]\nAbiro dala kawuono\nWan duto ka achiel\nChieng' owuok, wan ka\nWinj dwol mar thum\n\n[Chorus]\nBi ka, bi ka, winj thum\nDala, dala, wan ka"
+          }
         },
         {
           "id": "ohangla",
@@ -5060,7 +5084,13 @@
               "label": "内罗毕大学：肯尼亚西亚亚县 Ohangla 的田野研究",
               "url": "https://erepository.uonbi.ac.ke/items/8e1c8205-b775-4bae-9570-8f5c3938db17"
             }
-          ]
+          ],
+          "song": {
+            "title": "Dala ber",
+            "mode": "vocal",
+            "prompt": "制作原创的 奥汉格拉（Ohangla）听辨样曲。参考场景为肯尼亚西部卢奥社群，现代演出遍及多地，图鉴所选时段为地方仪式与聚会传统延续，当代进入电声舞台。本条沿鼓乐和歌唱两个入口聆听。鼓手用重复节奏推动舞动，歌手与群体以应答、重复或口头叙述发展唱段。重点呈现鼓组反复节奏和突然加重的回合、领唱与群声回应、节奏随舞者动作和场景改变。节奏入口为拍间切分。编制入口为合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为多卢奥语短句和呼应，鼓组引导步伐。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nWan ka e dala\nWinj bul, winj dwol\nChieng' owuok kawuono\nWabiro ka achiel\n\n[Chorus]\nDala ber, wan ka\nWinj bul, bi ka\n\n[Verse 2]\nChieng' owuok kawuono\nWabiro ka achiel\nWan ka e dala\nWinj bul, winj dwol\n\n[Chorus]\nDala ber, wan ka\nWinj bul, bi ka"
+          }
         }
       ]
     },
@@ -5256,7 +5286,13 @@
               "url": "https://folkways.si.edu/foday-musa-suso/kora-music-from-the-gambia/islamica-world/album/smithsonian"
             }
           ],
-          "parent": "mande-jeli-performance"
+          "parent": "mande-jeli-performance",
+          "song": {
+            "title": "Lantern by the Kora",
+            "mode": "vocal",
+            "prompt": "制作原创的 杰利科拉琴唱奏（Kora Performance in Mandé Jaliya）听辨样曲。参考场景为西非塞内冈比亚及曼德乐人网络，图鉴所选时段为随曲目与家族长期传承，有现代独奏和合奏录音。这里聚焦杰利使用科拉琴的唱奏范例。两手可把重复的伴奏与即时的短变奏分开，使人声叙述在持续拨弦中保有空间。重点呈现连续交错拨奏的高低音、循环伴奏里插入更快的旋律装饰、人声唱句与琴音相间。编制入口为原声弦乐、独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为英语短句作为非传统新作，歌唱围绕科拉琴应答。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nI heard a story by the door\nThe evening put its lamp away\nTwo strings answered, then two more\nI held the words until the day\n\n[Chorus]\nPlay the path back to the house\nLet the water keep its sound\n\n[Verse 2]\nTwo strings answered, then two more\nI held the words until the day\nI heard a story by the door\nThe evening put its lamp away\n\n[Chorus]\nPlay the path back to the house\nLet the water keep its sound"
+          }
         },
         {
           "id": "sosso-bala-performance",
@@ -5329,7 +5365,13 @@
               "label": "联合国教科文组织：伊拉克马卡姆",
               "url": "https://ich.unesco.org/en/RL/guqin-art-00076"
             }
-          ]
+          ],
+          "song": {
+            "title": "Echo at the Courtyard Gate",
+            "mode": "vocal",
+            "prompt": "Iraqi maqam illustration. A solo voice shapes the supplied romanized Arabic through elastic phrases, fine melisma and definite points of rest. Use oud-like plucked strings and sparse percussion as gentle responses between phrases. Keep clear empty spaces so the modally shaped line is easy to hear.",
+            "lyrics": "[Verse 1]\nFi akhir al layl ada as sada\nWa masha al hawa bayna babayn\nTaraktu daw an inda an nafitha\nHatta yauda as sabahu ilayna\n\n[Verse 2]\nYa layl tamahhal ala khatwati\nDa lis sada makanan fi sawti\nFi sath al ma i wajhun qadim\nYamurru sawtun thumma yastarihu\n\n[Verse 3]\nFi akhir al layl ada as sada\nWa masha al hawa bayna babayn\nYa layl tamahhal ala khatwati\nDa lis sada makanan fi sawti"
+          }
         },
         {
           "id": "arab-taqsim",
@@ -5409,7 +5451,13 @@
               "label": "法国 CNRS 声音档案：摩洛哥安达卢西亚音乐录音",
               "url": "https://archives.crem-cnrs.fr/archives/collections/CNRSMH_E_1991_002_014/"
             }
-          ]
+          ],
+          "song": {
+            "title": "The Breeze in the Courtyard",
+            "mode": "vocal",
+            "prompt": "Moroccan al-Ala Andalusian ensemble illustration. Set the supplied romanized Arabic to a flowing modal group line with quiet oud and bowed string responses. Introduce a distinct percussion cycle. Let a solo line cue the return of the group voice and a measured closing.",
+            "lyrics": "[Verse 1]\nAda an nasimu ila al fina\nWal qamaru fawqa al ma i yanam\nAsghaytu ila watari al masa\nFa radda as sawtu alayna bisalam\n\n[Verse 2]\nYa nasima al fina murra bina\nWatruk lahnan baynana\nDar al lahn hawla al bab\nWa arada qalbi an yaghanni\n\n[Verse 3]\nAda an nasimu ila al fina\nWal qamaru fawqa al ma i yanam\nYa nasima al fina murra bina\nWatruk lahnan baynana"
+          }
         },
         {
           "id": "algiers-sanaa",
@@ -5442,7 +5490,13 @@
               "label": "法国国家图书馆：阿尔及尔萨纳阿录音馆藏",
               "url": "https://catalogue.bnf.fr/ark%3A/12148/cb44438782c"
             }
-          ]
+          ],
+          "song": {
+            "title": "The Sound at the Door",
+            "mode": "vocal",
+            "prompt": "Algiers san’a Andalusian vocal illustration with romanized original Arabic. A central ornamented voice and small string and percussion ensemble trade a carefully paced phrase. Let the instrumental group restate it, then bring the voices back together over a clearly marked pulse.",
+            "lyrics": "[Verse 1]\nFi zuqaq al masa i sawtun qadim\nBayna watarin wa nafithatin wa misbah\nDar al lahnu hawla khutwatina\nThumma ada ila sukun as sabah\n\n[Verse 2]\nUd ya sawtan ala al bab\nLahnuka yaftahu kulla al abwab\nFi al hawsh yahda u dhaw al qamar\nWa yumdi an nasimu bayna ash shajar\n\n[Verse 3]\nFi zuqaq al masa i sawtun qadim\nDar al lahnu hawla khutwatina\nUd ya sawtan ala al bab\nLahnuka yaftahu kulla al abwab"
+          }
         }
       ]
     },
@@ -5515,7 +5569,13 @@
               "url": "https://www.iranicaonline.org/articles/avaz/"
             }
           ],
-          "parent": "persian-radif-tradition"
+          "parent": "persian-radif-tradition",
+          "song": {
+            "title": "The Lantern in the Night Wind",
+            "mode": "vocal",
+            "prompt": "Persian avaz vocal illustration using the supplied romanized Persian text. A flexible solo line explores a small modal area, with brief tahrir-like throat ornaments and long relaxed vowels. Leave a pause at each thoughtful ending. Add only occasional quiet setar echoes between voice phrases.",
+            "lyrics": "[Verse 1]\nCheraghi mande dar bad e shab\nSedayi miresad az dur dast\nBe arami gozashtam az kenar e ab\nNafas dar sine am avaz bast\n\n[Verse 2]\nEy bad aheste kon gozar\nBegozar bemanad in seda\nBe rah e khis miseparam negah\nKe ab aram migzarad az inja\n\n[Verse 3]\nCheraghi mande dar bad e shab\nSedayi miresad az dur dast\nEy bad aheste kon gozar\nBegozar bemanad in seda"
+          }
         },
         {
           "id": "chaharmezrab",
@@ -5819,7 +5879,13 @@
           "sound": [
             "acoustic-strings",
             "hand-percussion"
-          ]
+          ],
+          "song": {
+            "title": "Cuando gira la silla",
+            "mode": "vocal",
+            "prompt": "制作原创的 布莱里亚斯（Bulerías）听辨样曲。参考场景为西班牙安达卢西亚，赫雷斯是重要场景之一，图鉴所选时段为19 世纪末至 20 世纪初流传。更快的 compás 允许歌手与舞者在循环中灵活进出，小节可按不同的六拍片段组织。拍掌和吉他同时帮助标示落点。重点呈现快速拍掌与明确的停顿、灵活组合的六拍与十二拍片段、吉他、唱腔与舞步互相提示。节奏入口为有明确标记的循环节拍、拍间切分。编制入口为原声弦乐、手鼓或拍掌。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为西班牙语，短唱和拍掌，句末灵活。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nGira la silla en el patio\nDa la madera un chasquido\nSe me despierta el zapato\nCuando lo llama el sonido\n\n[Chorus]\nVenga la palma, venga\nDale la vuelta al compás\n\n[Verse 2]\nSe me despierta el zapato\nCuando lo llama el sonido\nGira la silla en el patio\nDa la madera un chasquido\n\n[Chorus]\nVenga la palma, venga\nDale la vuelta al compás"
+          }
         }
       ]
     },
@@ -5898,7 +5964,13 @@
           "sound": [
             "group-vocals",
             "unaccompanied-voice"
-          ]
+          ],
+          "song": {
+            "title": "O Lumen Serenum",
+            "mode": "vocal",
+            "prompt": "制作原创的 文艺复兴复调经文歌（Renaissance Sacred Motet）听辨样曲。参考场景为欧洲各地礼仪与教会合唱场景，图鉴所选时段为约 15 至 16 世纪有广泛创作。本条聚焦以无伴奏合唱呈现的文艺复兴拉丁宗教经文歌。声部可以互相模仿，也可以同时发声，强调某个经文字句。重点呈现短旋律依次在多个声部进入、复调和较齐整的段落交替、经文句子的长度影响音乐段落。编制入口为合唱或人声应答、无器乐伴奏的人声。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为拉丁语，短句模仿进入。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nO lumen serenum, in corde lucens\nVox oritur ante diem\nAudi sonum inter voces\nEt da requiem in nocte\n\n[Verse 2]\nLumen serenum, mane nobiscum\nIn pace resonent voces\nAudi sonum inter voces\nEt da requiem in nocte\nO lumen serenum, in corde lucens\nVox oritur ante diem\n\n[Verse 3]\nO lumen serenum, in corde lucens\nVox oritur ante diem\nAudi sonum inter voces\nEt da requiem in nocte\nLumen serenum, mane nobiscum\nIn pace resonent voces"
+          }
         },
         {
           "id": "renaissance-polyphonic-mass",
@@ -5928,7 +6000,13 @@
               "label": "美国国会图书馆：帕莱斯特里纳《马尔切洛教皇弥撒曲》录音档案",
               "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Palestrina_Di-Grazia-and-Owens.pdf"
             }
-          ]
+          ],
+          "song": {
+            "title": "Kyrie in Aurora",
+            "mode": "vocal",
+            "prompt": "制作原创的 文艺复兴复调弥撒曲（Renaissance Polyphonic Mass）听辨样曲。参考场景为欧洲文艺复兴时期的天主教礼仪、宫廷与教会合唱，图鉴所选时段为约 15 至 16 世纪有广泛创作。为弥撒常规经文安排成套复调音乐。相同的旋律材料可以在不同经文段落回返。本条以无伴奏合唱为听例。重点呈现从 Kyrie 到 Agnus Dei 的多段结构、歌词长度不同造成织体变化、跨段回来的底层旋律或动机。编制入口为合唱或人声应答、无器乐伴奏的人声。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为古希腊语传统 Kyrie 句，乐谱为原创模仿复调。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nKyrie eleison\nKyrie eleison\nChriste eleison\nChriste eleison\n\n[Verse 2]\nKyrie eleison\nKyrie eleison\nChriste eleison\nChriste eleison\nKyrie eleison\nKyrie eleison\n\n[Verse 3]\nKyrie eleison\nKyrie eleison\nChriste eleison\nChriste eleison\nKyrie eleison\nKyrie eleison"
+          }
         }
       ]
     },
@@ -5975,7 +6053,13 @@
             "acoustic-strings",
             "hand-percussion",
             "solo-voice"
-          ]
+          ],
+          "song": {
+            "title": "Pratah Ki Jyoti",
+            "mode": "vocal",
+            "prompt": "制作原创的 德鲁帕德（Dhrupad）听辨样曲。参考场景为北印度，图鉴所选时段为至迟在 16 世纪形成重要传统。一个完整呈现往往从展开拉格的无固定拍引子进入有节奏的作曲段。厚实的鼓音和持续音让人声线条格外清楚。重点呈现慢慢展开的 alap、Tanpura 持续音、有拍段中的 pakhawaj 双面鼓。节奏入口为散拍或弹性节拍、有明确标记的循环节拍。编制入口为原声弦乐、手鼓或拍掌、独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为梵语化非词汇音节，德鲁帕德的停驻与滑音。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nAa re na na, nom tom\nTa na re na, aa nom\nE re na, tom na nom\nAa re na, ta na tom\n\n[Verse 2]\nPratah ki jyoti, man mein dheere\nNa re na, nom tom, aa\nE re na, tom na nom\nAa re na, ta na tom\nAa re na na, nom tom\nTa na re na, aa nom\n\n[Verse 3]\nAa re na na, nom tom\nTa na re na, aa nom\nE re na, tom na nom\nAa re na, ta na tom\nPratah ki jyoti, man mein dheere\nNa re na, nom tom, aa"
+          }
         },
         {
           "id": "khayal",
@@ -6003,7 +6087,13 @@
             "acoustic-strings",
             "hand-percussion",
             "solo-voice"
-          ]
+          ],
+          "song": {
+            "title": "Subah Ka Rang",
+            "mode": "vocal",
+            "prompt": "制作原创的 卡雅尔（Khayal）听辨样曲。参考场景为北印度，图鉴所选时段为18 世纪发展成重要声乐形式。围绕预作的短歌曲扩展旋律和节奏，即兴的速度、组合和弹性突出。一个演出可以先慢后快。重点呈现变形并回到短小固定唱句、塔布拉鼓提示循环落点、快速旋律跑句与滑音。节奏入口为散拍或弹性节拍、有明确标记的循环节拍。编制入口为原声弦乐、手鼓或拍掌、独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为印地语与萨尔加姆音节，突出慢到快的处理。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nSubah ka rang angan mein aaya\nSuraj ne dheere dar khol diya\nSa re ga, ma pa ma ga re\nSa ni dha pa, ma ga re sa\n\n[Verse 2]\nAao re, bhor ka sur suno\nSa re ga ma, sur se sur jodo\nSa re ga, ma pa ma ga re\nSa ni dha pa, ma ga re sa\nSubah ka rang angan mein aaya\nSuraj ne dheere dar khol diya\n\n[Verse 3]\nSubah ka rang angan mein aaya\nSuraj ne dheere dar khol diya\nSa re ga, ma pa ma ga re\nSa ni dha pa, ma ga re sa\nAao re, bhor ka sur suno\nSa re ga ma, sur se sur jodo"
+          }
         },
         {
           "id": "thumri",
@@ -6030,7 +6120,13 @@
             "acoustic-strings",
             "hand-percussion",
             "solo-voice"
-          ]
+          ],
+          "song": {
+            "title": "Badarwa Thahar Jao",
+            "mode": "vocal",
+            "prompt": "制作原创的 图姆里（Thumri）听辨样曲。参考场景为北印度，勒克瑙与瓦拉纳西等地，图鉴所选时段为19 世纪以来广泛发展。轻古典声乐强调歌词的情感和语义。演唱者会对同一句词反复换重音、速度和装饰，旋律可灵活处理相近的拉格语汇。重点呈现同一句词的多次演绎、以装饰音和滑音塑造语气、伴奏对唱句作出回应。节奏入口为散拍或弹性节拍、有明确标记的循环节拍。编制入口为原声弦乐、手鼓或拍掌、独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为印地语，反复处理同一句词。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nBadarwa thahar jao, piya ghar aaye\nAangan mein boond ki payal baje\nNadiya kinare main ruk si gayi\nPiya ki aahat hawa mein aaye\n\n[Verse 2]\nThahar jao, badarwa thahar jao\nPiya ghar aaye, dheere se aaye\nNadiya kinare main ruk si gayi\nPiya ki aahat hawa mein aaye\nBadarwa thahar jao, piya ghar aaye\nAangan mein boond ki payal baje\n\n[Verse 3]\nBadarwa thahar jao, piya ghar aaye\nAangan mein boond ki payal baje\nNadiya kinare main ruk si gayi\nPiya ki aahat hawa mein aaye\nThahar jao, badarwa thahar jao\nPiya ghar aaye, dheere se aaye"
+          }
         }
       ]
     },
@@ -6198,7 +6294,13 @@
               "label": "联合国教科文组织：新疆维吾尔木卡姆艺术",
               "url": "https://ich.unesco.org/en/RL/uyghur-muqam-of-xinjiang-00109"
             }
-          ]
+          ],
+          "song": {
+            "title": "Derizidiki Nur",
+            "mode": "vocal",
+            "prompt": "制作原创的 维吾尔十二木卡姆（Uyghur Twelve Muqam）听辨样曲。参考场景为中国新疆，喀什等地是重要传承场景，图鉴所选时段为长期传承，20 世纪形成系统的录音和整理。新疆维吾尔木卡姆中的一支，由十二套大型音乐组成。套曲把器乐、诗歌唱段和具有舞蹈节奏的段落安排在一起。重点呈现套曲中歌唱与器乐相互衔接、弹拨弦乐反复渲染旋律与节奏、后续舞蹈段的节奏推动。节奏入口为有明确标记的循环节拍。编制入口为原声弦乐、手鼓或拍掌、合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为维吾尔语，传统长段的现代唱奏示意。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nDerizide nur bar\nKéche şamal kelidu\nMen bu nahshini éytimen\nYiraq yolġa qaraymen\n\n[Chorus]\nNur kelidu, nur qalidu\nNahsha bilen tañ atidu\n\n[Verse 2]\nMen bu nahshini éytimen\nYiraq yolġa qaraymen\nDerizide nur bar\nKéche şamal kelidu\n\n[Chorus]\nNur kelidu, nur qalidu\nNahsha bilen tañ atidu"
+          }
         }
       ]
     },
@@ -6359,7 +6461,13 @@
           ],
           "sound": [
             "winds"
-          ]
+          ],
+          "song": {
+            "title": "小院听雨",
+            "mode": "vocal",
+            "prompt": "制作原创的 昆曲（Kunqu Opera）听辨样曲。参考场景为中国江南，昆山一带为早期发源地，图鉴所选时段为明代成熟，明清广泛传播。用曲牌组织唱段，唱腔细腻悠长，笛、箫等伴奏托住字音和拖腔。演唱与身段、剧本文辞相联。重点呈现长而有层次的拖腔、以笛声衬托唱句、一组曲牌组织的场景。节奏入口为散拍或弹性节拍。编制入口为旋律管乐。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为传统昆曲的唱法示意，原创中文曲词，贴笛拖腔。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\n疏帘一卷，微雨过庭前\n遥望那石桥边，柳烟轻浅\n半日荷香吹过小窗沿\n人在画屏间，静数流年\n\n[Chorus]\n慢把灯挑，听雨落石泉\n再凭阑，却见云开一线\n\n[Verse 2]\n半日荷香吹过小窗沿\n人在画屏间，静数流年\n疏帘一卷，微雨过庭前\n遥望那石桥边，柳烟轻浅\n\n[Chorus]\n慢把灯挑，听雨落石泉\n再凭阑，却见云开一线"
+          }
         },
         {
           "id": "peking-opera",
@@ -6391,7 +6499,13 @@
           "sound": [
             "acoustic-strings",
             "metal-percussion"
-          ]
+          ],
+          "song": {
+            "title": "渡口问灯",
+            "mode": "vocal",
+            "prompt": "制作原创的 京剧（Peking Opera）听辨样曲。参考场景为中国北京，并吸收来自多地的声腔，图鉴所选时段为19 世纪定型。西皮、二黄等声腔通过不同板式展开。京胡和锣鼓既衬托歌唱，也提示角色、动作和场景的变化。重点呈现京胡跟随或补充唱腔、锣鼓点提示舞台动作、同一声腔下不同速度板式。节奏入口为有明确标记的循环节拍。编制入口为原声弦乐、锣镲或金属琴。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为普通话京剧唱念示意，京胡随腔，穿插简短锣鼓点。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\n河边一盏明灯影\n照见行人踏水来\n欲问船家何处往\n隔岸钟声三两回\n\n[Chorus]\n慢行一步将灯举\n且看风吹渡口开\n\n[Verse 2]\n欲问船家何处往\n隔岸钟声三两回\n河边一盏明灯影\n照见行人踏水来\n\n[Chorus]\n慢行一步将灯举\n且看风吹渡口开"
+          }
         },
         {
           "id": "cantonese-opera",
@@ -6422,7 +6536,13 @@
           "sound": [
             "acoustic-strings",
             "metal-percussion"
-          ]
+          ],
+          "song": {
+            "title": "橋頭問路",
+            "mode": "vocal",
+            "prompt": "制作原创的 粤剧（Cantonese Opera）听辨样曲。参考场景为中国广东、香港、澳门及海外粤语社群，图鉴所选时段为清代发展，20 世纪广泛传播。唱、念、做、打共同构成演出。粤语唱念的字音与梆黄等声腔、牌子和锣鼓经配合。重点呈现粤语唱腔与念白、梆黄等板腔变化、高音拉弦和锣鼓引导动作。节奏入口为有明确标记的循环节拍。编制入口为原声弦乐、锣镲或金属琴。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为粤语，粤剧唱和念白交替。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\n橋頭月照半江明\n拿起紙燈問路程\n船家答話聲聲近\n一篙輕點水無聲\n\n[Chorus]\n哎呀，且慢行\n等我借月認歸程\n\n[Verse 2]\n船家答話聲聲近\n一篙輕點水無聲\n橋頭月照半江明\n拿起紙燈問路程\n\n[Chorus]\n哎呀，且慢行\n等我借月認歸程"
+          }
         }
       ]
     },
@@ -6665,7 +6785,13 @@
               "label": "联合国教科文组织：板索里叙事歌唱",
               "url": "https://ich.unesco.org/en/RL/pansori-epic-chant-00070"
             }
-          ]
+          ],
+          "song": {
+            "title": "잃어버린 짚신 한 짝",
+            "mode": "vocal",
+            "prompt": "Korean pansori voice and a single buk barrel drum. Alternate spoken narration and ornamented emphatic sung phrases, with the drummer giving brief encouraging calls in the spaces. Let the story steer the length of each phrase. Original supplied Korean words, no other accompaniment.",
+            "lyrics": "[Verse 1]\n옛날 어느 장날이었것다, 비가 보슬보슬 내렸겠다\n사내 하나 짚신 한 짝을 잃어 발밑만 보며 갔네\n저 건너 주막집 할머니, 손짓하며 불러 이르되\n짚신은 여기 있으니 젖은 신부터 벗고 가게\n\n[Verse 2]\n얼씨구 좋다, 북 한 장단 울려라\n젖은 길도 사람 만나 웃음길이 되었네\n저 건너 주막집 할머니, 손짓하며 불러 이르되\n짚신은 여기 있으니 젖은 신부터 벗고 가게\n옛날 어느 장날이었것다, 비가 보슬보슬 내렸겠다\n사내 하나 짚신 한 짝을 잃어 발밑만 보며 갔네\n\n[Verse 3]\n옛날 어느 장날이었것다, 비가 보슬보슬 내렸겠다\n사내 하나 짚신 한 짝을 잃어 발밑만 보며 갔네\n저 건너 주막집 할머니, 손짓하며 불러 이르되\n짚신은 여기 있으니 젖은 신부터 벗고 가게\n얼씨구 좋다, 북 한 장단 울려라\n젖은 길도 사람 만나 웃음길이 되었네"
+          }
         },
         {
           "id": "korean-sanjo",
@@ -6817,7 +6943,13 @@
               "label": "联合国教科文组织：蒙古族长调民歌",
               "url": "https://ich.unesco.org/en/RL/urtiin-duu-traditional-folk-long-song-00115"
             }
-          ]
+          ],
+          "song": {
+            "title": "Талын салхи",
+            "mode": "vocal",
+            "prompt": "制作原创的 蒙古族长调民歌（Urtiin Duu）听辨样曲。参考场景为蒙古国与中国内蒙古等蒙古族社群，图鉴所选时段为世代口传，随地方风格和演出场景延续。旋律由长而舒展的音节、滑音与装饰组成。歌唱在仪式、聚会和舞台都可听见，也能由马头琴等承托。重点呈现一个词在多个音高间展开、很长的唱句与气息跨度、滑音、颤音与高低音区变化。节奏入口为散拍或弹性节拍。编制入口为独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为蒙古语，长元音与装饰。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nТалын салхи зөөлөн үлээнэ\nАлсын уул мананд харагдана\nМорин замаар нар мандана\nМиний дуу холд цуурайтна\n\n[Verse 2]\nАа, тал минь, алсын тал\nАа, салхи минь, зөөлөн салхи\nМорин замаар нар мандана\nМиний дуу холд цуурайтна\nТалын салхи зөөлөн үлээнэ\nАлсын уул мананд харагдана\n\n[Verse 3]\nТалын салхи зөөлөн үлээнэ\nАлсын уул мананд харагдана\nМорин замаар нар мандана\nМиний дуу холд цуурайтна\nАа, тал минь, алсын тал\nАа, салхи минь, зөөлөн салхи"
+          }
         },
         {
           "id": "mongolian-khoomei",
@@ -6846,7 +6978,13 @@
               "label": "联合国教科文组织：蒙古国的呼麦艺术",
               "url": "https://ich.unesco.org/en/RL/mongolian-art-of-singing-khoomei-00210"
             }
-          ]
+          ],
+          "song": {
+            "title": "Overtone on the Steppe",
+            "mode": "vocal",
+            "prompt": "制作原创的 蒙古呼麦（Mongolian Khöömei）听辨样曲。参考场景为蒙古国西部阿尔泰等地及更广的蒙古语文化社群，图鉴所选时段为长期口传，在民间表演和现代舞台延续。本条聚焦蒙古国呼麦实践。演唱者维持基音或低音，再通过共鸣突出上方的泛音旋律，使同一声源听起来有多个层次。重点呈现低音持续不退、上方清亮而可追踪的泛音、两层声音随气息与口腔共鸣变化。编制入口为独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为无词呼麦音节，持续低音与可听泛音。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nOo—ee—oo\nNg—oo—ee\nOo—ee—uu\nNg—oo—ee\n\n[Verse 2]\nOo—ee—oo\nNg—uu—oo\nOo—ee—uu\nNg—oo—ee\nOo—ee—oo\nNg—oo—ee\n\n[Verse 3]\nOo—ee—oo\nNg—oo—ee\nOo—ee—uu\nNg—oo—ee\nOo—ee—oo\nNg—uu—oo"
+          }
         },
         {
           "id": "morin-khuur-music",
@@ -6956,7 +7094,13 @@
               "label": "联合国教科文组织：越南歌筹",
               "url": "https://ich.unesco.org/en/USL/ca-tru-singing-00309"
             }
-          ]
+          ],
+          "song": {
+            "title": "Qua hiên vắng",
+            "mode": "vocal",
+            "prompt": "制作原创的 越南歌筹（Ca Trù）听辨样曲。参考场景为越南北部，图鉴所选时段为长期传承，在礼仪、娱乐与专业演唱中有多种场景。女歌手唱诗并敲 phách，弦乐手弹奏 đàn đáy。欣赏者也可用 trống chầu 鼓对表演作出回应。重点呈现独唱与歌者手中的节拍声、Đàn đáy 的低沉拨弦应答、评赏鼓点进入歌唱停顿。编制入口为独唱主导、原声弦乐。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为越南语，歌筹装饰与拍板留白。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nQua hiên vắng, hạt mưa rơi\nTrăng nghiêng bên cửa, tiếng đàn chơi\nAi đặt chén trà trên gỗ cũ\nHương còn theo gió đến bên người\n\n[Verse 2]\nMột nhịp phách vừa qua\nCòn ngân sau mái nhà\nAi đặt chén trà trên gỗ cũ\nHương còn theo gió đến bên người\nQua hiên vắng, hạt mưa rơi\nTrăng nghiêng bên cửa, tiếng đàn chơi\n\n[Verse 3]\nQua hiên vắng, hạt mưa rơi\nTrăng nghiêng bên cửa, tiếng đàn chơi\nAi đặt chén trà trên gỗ cũ\nHương còn theo gió đến bên người\nMột nhịp phách vừa qua\nCòn ngân sau mái nhà"
+          }
         },
         {
           "id": "don-ca-tai-tu",
@@ -6988,7 +7132,13 @@
               "label": "联合国教科文组织：越南南部才子音乐",
               "url": "https://ich.unesco.org/en/RL/art-of-don-ca-tai-tu-music-and-song-in-south-viet-nam-00733"
             }
-          ]
+          ],
+          "song": {
+            "title": "Nước qua cầu gỗ",
+            "mode": "vocal",
+            "prompt": "制作原创的 越南南部才子音乐（Đờn Ca Tài Tử）听辨样曲。参考场景为越南南部与湄公河三角洲，图鉴所选时段为近代扎根南部社群，在聚会及演出中延续。歌者和乐手以共享曲目为骨架，运用装饰、节奏和旋律变化。常可听见月琴、琴筝和适应地方语汇的拨弦乐器。重点呈现人声和弦乐围绕共同曲调变化、滑音与装饰在多个声部之间流动、小组合奏在歌句间轮流填充。节奏入口为散拍或弹性节拍。编制入口为独唱主导、原声弦乐。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为越南语，南部唱奏、句尾作滑音。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nNước qua cầu gỗ lững lờ\nAi neo con nước bên bờ chiều nay\nTiếng đàn rơi xuống hàng cây\nGió đưa giọng hát qua ngày mưa xa\n\n[Chorus]\nQua cầu nghe tiếng đàn ngân\nBên sông một nhịp, trong lòng một câu\n\n[Verse 2]\nTiếng đàn rơi xuống hàng cây\nGió đưa giọng hát qua ngày mưa xa\nNước qua cầu gỗ lững lờ\nAi neo con nước bên bờ chiều nay\n\n[Chorus]\nQua cầu nghe tiếng đàn ngân\nBên sông một nhịp, trong lòng một câu"
+          }
         }
       ]
     },
@@ -7027,7 +7177,13 @@
               "label": "新西兰 Te Ara：毛利卡帕哈卡表演形式",
               "url": "https://teara.govt.nz/en/kapa-haka/page-1"
             }
-          ]
+          ],
+          "song": {
+            "title": "Tū ki te Ao",
+            "mode": "vocal",
+            "prompt": "制作原创的 毛利哈卡（Māori Haka）听辨样曲。参考场景为奥特亚罗瓦／新西兰的毛利社群，图鉴所选时段为各地长期传承，也在社区活动与比赛中继续创作。哈卡结合集体发声和动作，题材与场景包括迎接、纪念、表达立场等多种用途。本条聚焦众人跟随同一文字和节拍提示的演出。重点呈现同时发声的节奏化毛利语、躯干和手脚动作标出重音、领场呼声与集体回应。编制入口为合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为毛利语新作短呼喊，节奏示意，避免引用既有哈卡。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nE tū, e tū\nKo te rā e ara ana\nKotahi te manawa\nKa anga whakamua\n\n[Verse 2]\nTū kaha, tū tahi\nKo tātou kei konei\nKotahi te manawa\nKa anga whakamua\nE tū, e tū\nKo te rā e ara ana\n\n[Verse 3]\nE tū, e tū\nKo te rā e ara ana\nKotahi te manawa\nKa anga whakamua\nTū kaha, tū tahi\nKo tātou kei konei"
+          }
         },
         {
           "id": "maori-waiata-a-ringa",
@@ -7055,7 +7211,13 @@
               "label": "新西兰 Te Ara：1960 年毛利动作歌演出与访谈录像",
               "url": "https://teara.govt.nz/mi/video/43926/nga-parakitihi-waiata-a-ringa-i-te-tau-1960"
             }
-          ]
+          ],
+          "song": {
+            "title": "Ringa ki te Rā",
+            "mode": "vocal",
+            "prompt": "制作原创的 毛利动作歌（Waiata-ā-ringa）听辨样曲。参考场景为奥特亚罗瓦／新西兰，图鉴所选时段为20 世纪毛利舞台、社群和公共演出中发展。歌者用手势与身体动作传达歌词内容或节拍。歌曲可由群体齐唱或合唱，以共同的歌词与动作维持队列的步调。重点呈现同一句旋律随集体动作前进、手势与词句含义对应、群体持续的歌唱与步伐。编制入口为合唱或人声应答。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为毛利语新作动作歌。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nTōku ringa ki te rā\nTōku ringa ki te wai\nKa huri tātou ki te hau\nKa waiata tātou i te ao\n\n[Chorus]\nRinga ki runga, ringa ki raro\nKa waiata tātou katoa\n\n[Verse 2]\nKa huri tātou ki te hau\nKa waiata tātou i te ao\nTōku ringa ki te rā\nTōku ringa ki te wai\n\n[Chorus]\nRinga ki runga, ringa ki raro\nKa waiata tātou katoa"
+          }
         },
         {
           "id": "maori-waiata-tangi",
@@ -7089,7 +7251,13 @@
               "label": "新西兰 Te Ara：毛利悼歌《E pā tō hau》录音实例",
               "url": "https://teara.govt.nz/en/music/44160/e-pa-to-hau"
             }
-          ]
+          ],
+          "song": {
+            "title": "Te Hau o te Ata",
+            "mode": "vocal",
+            "prompt": "制作原创的 毛利悼歌（Waiata Tangi）听辨样曲。参考场景为奥特亚罗瓦／新西兰毛利社群，图鉴所选时段为传统曲目长期口传，也有珍重保存的文字与录音。吟唱者用悼歌表达失去、乡土、亲族和记忆。这里以无器乐伴奏的吟唱为听例，句长与词的内容和呼吸关系紧密。重点呈现贴着词句运动的旋律、乐句在停顿和终止后回到相关动机、无器乐支撑的人声音色。节奏入口为散拍或弹性节拍。编制入口为无器乐伴奏的人声。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为毛利语现代原创思念词，悼歌的无伴奏声音示意。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nKa tangi te hau i te ata\nKei te maumahara au ki a koe\nE rere ana te wai ki tawhiti\nKa noho tō reo i roto i ahau\n\n[Verse 2]\nE hoa, haere atu rā\nKei konei tonu te aroha\nE rere ana te wai ki tawhiti\nKa noho tō reo i roto i ahau\nKa tangi te hau i te ata\nKei te maumahara au ki a koe\n\n[Verse 3]\nKa tangi te hau i te ata\nKei te maumahara au ki a koe\nE rere ana te wai ki tawhiti\nKa noho tō reo i roto i ahau\nE hoa, haere atu rā\nKei konei tonu te aroha"
+          }
         }
       ]
     },
@@ -7131,7 +7299,13 @@
               "label": "夏威夷大学：Oli 的教学与公开资料",
               "url": "https://www.hawaii.edu/kawaihapai/hana-list/oli/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Ka Makani Mālie",
+            "mode": "vocal",
+            "prompt": "制作原创的 夏威夷奥利吟唱（Hawaiian Oli）听辨样曲。参考场景为夏威夷群岛的夏威夷语文化场景，图鉴所选时段为长期传承，在仪式、迎接和公开演出中有不同用法。以人声带出诗句、记忆和场合的吟唱。这里选取独立演唱的范例，听字句、停连和音节装饰怎样决定旋律。重点呈现夏威夷语字句直接塑造声线、词尾延长或多次转音、无器乐伴奏下的人声起音和气息。节奏入口为散拍或弹性节拍。编制入口为独唱主导、无器乐伴奏的人声。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为夏威夷语原创非仪式短句，无伴奏。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nPā mai ka makani mālie\nMa luna o ke kai uliuli\nHāliu au i ka lā hou\nMa ke ala i ka wanaʻao\n\n[Verse 2]\nE ka makani mālie\nLohe au i kou leo\nHāliu au i ka lā hou\nMa ke ala i ka wanaʻao\nPā mai ka makani mālie\nMa luna o ke kai uliuli\n\n[Verse 3]\nPā mai ka makani mālie\nMa luna o ke kai uliuli\nHāliu au i ka lā hou\nMa ke ala i ka wanaʻao\nE ka makani mālie\nLohe au i kou leo"
+          }
         },
         {
           "id": "hula-kahiko",
@@ -7160,7 +7334,13 @@
               "label": "史密森尼 Folkways：夏威夷音乐的吟唱、舞蹈和弦乐录音",
               "url": "https://folkways.si.edu/na-leo-hawaii/music/article/smithsonian"
             }
-          ]
+          ],
+          "song": {
+            "title": "Ka Leo o ka Ua",
+            "mode": "vocal",
+            "prompt": "制作原创的 古典风格呼啦（Hula Kahiko）听辨样曲。参考场景为夏威夷群岛，图鉴所选时段为传统曲目经师承与近现代的复兴运动延续。演出以舞者的手势、脚步和吟唱实现同一段文本。Ipu 或鼓等打击乐可用来提示节拍和动作转换。重点呈现与舞步一致的葫芦打击或鼓点、吟唱紧扣歌词及手势、重复动作和乐句之间的转换。编制入口为手鼓或拍掌。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为夏威夷语现代原创自然主题，葫芦打击伴随的吟唱示意。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nHāʻule ka ua ma ka ʻāina\nPā mai ka makani i ke kai\nKū ka lā ma luna o ke kuahiwi\nHele mālie nā wāwae i ke ala\n\n[Chorus]\nKa leo o ka ua, lohe au\nI ka ʻāina e ulu ana\n\n[Verse 2]\nKū ka lā ma luna o ke kuahiwi\nHele mālie nā wāwae i ke ala\nHāʻule ka ua ma ka ʻāina\nPā mai ka makani i ke kai\n\n[Chorus]\nKa leo o ka ua, lohe au\nI ka ʻāina e ulu ana"
+          }
         },
         {
           "id": "hawaiian-slack-key",
@@ -7242,7 +7422,13 @@
               "label": "阿德莱德艺术节：约尔恩古音乐人的 Bunggul 公开演出资料",
               "url": "https://2020.adelaidefestival.com.au/events/bunggul/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Pulse and Answer",
+            "mode": "vocal",
+            "prompt": "制作原创的 约尔恩古马尼凯（Yolŋu Manikay）听辨样曲。参考场景为澳大利亚北领地东北阿纳姆地，约尔恩古社群，图鉴所选时段为曲目随家族和地方传承，有公开唱片与演出范例。马尼凯是一类与族群关系、地方记忆和公开或仪式场景相连的歌曲。本条用公开演出中的击节、人声和持续声部为听例。重点呈现短而清楚的吟唱旋律回返、击节木棒标示推进和句尾、持续的吹奏声部托住人声。编制入口为独唱主导。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。用原创词句，按本条目的语言和声乐习惯布置人声。语言为原创无词音节示意唱声与敲击的配合，避免模仿特定氏族曲目和仪式歌词。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nAh, eh, ah\nEh, ah, oh\nAh, eh, ah\nEh, oh\n\n[Verse 2]\nAh, eh, ah\nOh, eh, ah\nAh, eh, ah\nEh, oh\nAh, eh, ah\nEh, ah, oh\n\n[Verse 3]\nAh, eh, ah\nEh, ah, oh\nAh, eh, ah\nEh, oh\nAh, eh, ah\nOh, eh, ah"
+          }
         },
         {
           "id": "yolngu-bunggul",
@@ -7269,7 +7455,13 @@
               "label": "阿德莱德艺术节：Bunggul 公开舞台节目",
               "url": "https://2020.adelaidefestival.com.au/events/bunggul/"
             }
-          ]
+          ],
+          "song": {
+            "title": "Steps in Answer",
+            "mode": "vocal",
+            "prompt": "制作原创的 约尔恩古布恩古尔乐舞（Yolŋu Buŋgul）听辨样曲。参考场景为澳大利亚东北阿纳姆地，约尔恩古社群，图鉴所选时段为传统演出长期延续，也有公开舞台版本。本条聚焦布恩古尔的公开乐舞演出。歌唱与舞蹈通过击节组织段落，舞者和歌手的职责各有分工。重点呈现击节和持续音提示动作转换、歌唱段与舞者的步伐配合、脉冲和重复唱句带动群体表演。让主要节奏或旋律在开头清楚出现，发展一次对答或对照后自然收束。语言为原创无词音节，配合脚步与击节，声音示意，不引用任何氏族作品或仪式歌词。按所给原创词句演唱，保留本风格的句法和演唱重音。",
+            "lyrics": "[Verse 1]\nAh, eh, ah\nOh, ah\nAh, ah, eh\nEh, oh\n\n[Verse 2]\nAh, eh, ah\nOh, ah\nAh, ah, eh\nEh, oh\nAh, eh, ah\nOh, ah\n\n[Verse 3]\nAh, eh, ah\nOh, ah\nAh, ah, eh\nEh, oh\nAh, eh, ah\nOh, ah"
+          }
         }
       ]
     }
