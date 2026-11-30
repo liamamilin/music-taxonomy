@@ -210,7 +210,7 @@ function searchable(text) {
 
 async function start() {
   const [{ sections, families, relations, facets }, tracks] = await Promise.all([
-    loadJSON('./data/taxonomy.json?v=11'), loadJSON('./data/tracks.json?v=5'),
+    loadJSON('./data/taxonomy.json?v=12'), loadJSON('./data/tracks.json?v=6'),
   ]);
   const facetLabels = Object.fromEntries(Object.entries(facets).map(([axis, choices]) =>
     [axis, new Map(choices.map(({ id, label }) => [id, label]))]));

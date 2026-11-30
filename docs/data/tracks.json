@@ -263,5 +263,35 @@
     "model": "Mureka V9.5",
     "candidate": 1,
     "durationSeconds": 183
+  },
+  "chicago-house": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 175
+  },
+  "uplifting-trance": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 166
+  },
+  "jazz-rock-fusion": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 233
+  },
+  "progressive-rock": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 206
+  },
+  "brostep": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 159
+  },
+  "trinidad-steelband": {
+    "model": "Mureka V7.6",
+    "candidate": 1,
+    "durationSeconds": 197
   }
 }
