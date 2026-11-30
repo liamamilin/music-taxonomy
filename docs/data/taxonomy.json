@@ -1,68 +1,1978 @@
 {
+  "sections": [
+    {
+      "id": "roots",
+      "name": "爵士、蓝调与灵魂乐"
+    },
+    {
+      "id": "bands",
+      "name": "流行歌曲与乐队音乐"
+    },
+    {
+      "id": "beats",
+      "name": "电子音乐与嘻哈"
+    },
+    {
+      "id": "americas",
+      "name": "加勒比与拉丁美洲"
+    },
+    {
+      "id": "africa",
+      "name": "非洲流行音乐"
+    },
+    {
+      "id": "traditions",
+      "name": "古典、器乐与戏曲传统"
+    }
+  ],
   "families": [
     {
-      "id": "jazz", "name": "爵士", "english": "Jazz", "color": "#ca6d3c",
+      "id": "jazz",
+      "name": "爵士",
+      "english": "Jazz",
+      "color": "#ca6d3c",
       "description": "从摇摆节奏到复杂和声，听演奏者怎样围绕主题即兴对话。",
       "genres": [
-        {"id":"swing","name":"摇摆爵士","english":"Swing","era":"1930–40 年代兴盛","origin":"美国","description":"面向舞池的大乐队爵士。铜管与萨克斯分组问答，四拍低音让整支乐队保持向前的摆动。","listen":["四拍行进贝斯","分组问答的管乐","摇摆八分音符"],"related":["bebop"],"song":{"title":"午夜舞厅","mode":"instrumental","prompt":"Instrumental 1930s–40s big band swing, around 152 BPM. Walking upright bass, swung ride and light four-on-the-floor kick, saxophone soli answered by muted trumpets and trombones. Introduce a bright eight-bar reed theme, a short tenor sax chorus, then a full-band shout chorus and a clean final hit. Warm small ballroom sound. No vocals."}},
-        {"id":"bebop","name":"比博普","english":"Bebop","era":"1940 年代成形","origin":"美国纽约","description":"小编制爵士把重心移向即兴。旋律常急转弯，鼓手用镲维持速度，并用军鼓和底鼓插入意外重音。","listen":["快速的管乐齐奏","转折密集的和声","镲与军鼓即兴应答"],"related":["swing","bossa-nova"],"song":{"title":"最后一班快车","mode":"instrumental","prompt":"Instrumental mid-1940s bebop quintet at a fast swing tempo around 205 BPM. Alto sax and trumpet state an original angular unison head; piano comps around fast ii–V changes; walking upright bass, ride cymbal and displaced snare accents. Short alto improvisation, trumpet reply, then head out. Small live club, clear acoustic separation. No vocals."}}
+        {
+          "id": "swing",
+          "name": "摇摆爵士",
+          "english": "Swing",
+          "era": "1930–40 年代兴盛",
+          "origin": "美国",
+          "description": "面向舞池的大乐队爵士。铜管与萨克斯分组问答，四拍低音让整支乐队保持向前的摆动。",
+          "listen": [
+            "四拍行进贝斯",
+            "分组问答的管乐",
+            "摇摆八分音符"
+          ],
+          "song": {
+            "title": "午夜舞厅",
+            "mode": "instrumental",
+            "prompt": "Instrumental 1930s–40s big band swing, around 152 BPM. Walking upright bass, swung ride and light four-on-the-floor kick, saxophone soli answered by muted trumpets and trombones. Introduce a bright eight-bar reed theme, a short tenor sax chorus, then a full-band shout chorus and a clean final hit. Warm small ballroom sound. No vocals."
+          },
+          "aliases": [
+            "摇摆乐",
+            "Big Band Swing"
+          ]
+        },
+        {
+          "id": "bebop",
+          "name": "比博普",
+          "english": "Bebop",
+          "era": "1940 年代成形",
+          "origin": "美国纽约",
+          "description": "小编制爵士把重心移向即兴。旋律常急转弯，鼓手用镲维持速度，并用军鼓和底鼓插入意外重音。",
+          "listen": [
+            "快速的管乐齐奏",
+            "转折密集的和声",
+            "镲与军鼓即兴应答"
+          ],
+          "song": {
+            "title": "最后一班快车",
+            "mode": "instrumental",
+            "prompt": "Instrumental mid-1940s bebop quintet at a fast swing tempo around 205 BPM. Alto sax and trumpet state an original angular unison head; piano comps around fast ii–V changes; walking upright bass, ride cymbal and displaced snare accents. Short alto improvisation, trumpet reply, then head out. Small live club, clear acoustic separation. No vocals."
+          },
+          "aliases": [
+            "咆勃爵士",
+            "比波普爵士",
+            "Bop"
+          ]
+        },
+        {
+          "id": "cool-jazz",
+          "name": "冷爵士",
+          "english": "Cool Jazz",
+          "aliases": [],
+          "origin": "美国纽约及加利福尼亚等地",
+          "era": "1940 年代末至 1950 年代兴起",
+          "description": "小编制可以用轻奏和清晰的声部分配来制造张力。冷爵士也包括东岸作品，西海岸爵士与它有交集。",
+          "listen": [
+            "偏轻的人声式管乐音色",
+            "克制的鼓组音量",
+            "多声部编排与留白"
+          ]
+        },
+        {
+          "id": "hard-bop",
+          "name": "硬波普",
+          "english": "Hard Bop",
+          "aliases": [],
+          "origin": "美国纽约、费城等地",
+          "era": "1950 年代中后期兴起",
+          "description": "保留比博普的小组即兴，强化布鲁斯、福音乐和节奏布鲁斯的语汇。短主题常用鲜明的问答节奏。",
+          "listen": [
+            "布鲁斯音与福音式问答",
+            "厚实的铜管齐奏",
+            "推力强的镲和军鼓"
+          ]
+        },
+        {
+          "id": "modal-jazz",
+          "name": "调式爵士",
+          "english": "Modal Jazz",
+          "aliases": [],
+          "origin": "美国",
+          "era": "1950 年代末至 1960 年代形成重要实践",
+          "description": "让乐手在较长时间内依托一个调式或少数和声区域即兴。同一背景下的旋律变化因此更清楚。",
+          "listen": [
+            "和声停留时间长",
+            "围绕调式展开的旋律",
+            "重复低音或持续和弦"
+          ]
+        }
+      ],
+      "section": "roots",
+      "sources": [
+        {
+          "label": "史密森尼：爵士乐导论",
+          "url": "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/education/what-is-jazz"
+        }
       ]
     },
     {
-      "id":"rock","name":"摇滚","english":"Rock","color":"#b25449",
-      "description":"电吉他和反拍构成共同语汇，失真、速度与音墙可以把它推到不同方向。",
-      "genres":[
-        {"id":"punk-rock","name":"朋克摇滚","english":"Punk Rock","era":"1970 年代兴起","origin":"美国、英国等地","description":"精简和弦和短促段落，把冲劲集中在速度、反拍和可以一起喊的副歌上。","listen":["连续下拨的强力和弦","紧贴节拍的军鼓","短句齐喊"],"related":["shoegaze"],"song":{"title":"铁门还开着","mode":"song","prompt":"Raw late-1970s punk rock, roughly 175 BPM, Mandarin vocals. Fast downstroked distorted power chords, root-note bass, hard steady snare, almost no fills. Dry small-room trio and a rowdy group-shout chorus. Short intro and a sudden final chord. Keep the vocal rough and unpolished.","lyrics":"[Verse]\n门卫关了最后一盏灯\n我们数到三就往前冲\n旧球鞋踩响空车棚\n今晚的路没有画在地图中\n\n[Chorus]\n铁门还开着\n把声音带出去\n铁门还开着\n谁也别等许可\n\n[Verse]\n风把海报撕成了两半\n明天照样贴满这条街\n有人说晚点就会习惯\n我们偏要现在说出来\n\n[Chorus]\n铁门还开着\n把声音带出去\n铁门还开着\n谁也别等许可"}},
-        {"id":"shoegaze","name":"盯鞋摇滚","english":"Shoegaze","era":"1980 年代末兴起","origin":"英国","description":"效果器把多层吉他叠成音墙，轻声人声埋在其中。鼓的轮廓常比歌词更容易听清。","listen":["模糊叠加的吉他音墙","低混音的轻声演唱","稳定穿透的实鼓"],"related":["punk-rock","synth-pop"],"song":{"title":"玻璃上的雾","mode":"song","prompt":"Late-1980s UK shoegaze, around 105 BPM, soft Mandarin lead vocal low in the mix. Huge layered reverse-reverb and fuzz electric guitars with gentle pitch bends, a simple grounded bass part and clear live drums. A delicate verse into a wider chorus where a short vocal melody is partly veiled by the guitar wall; slow feedback decay.","lyrics":"[Verse]\n车窗上有一层雾\n指尖写完就模糊\n晚班车拐过隧道\n倒影还留在原处\n\n[Chorus]\n别擦掉玻璃上的雾\n让我再看一会儿\n别擦掉玻璃上的雾\n灯在里面慢慢浮\n\n[Verse]\n你的话只剩两个字\n落在白色的回音里\n这趟车经过每个站\n我只记得你的名字\n\n[Chorus]\n别擦掉玻璃上的雾\n让我再看一会儿\n别擦掉玻璃上的雾\n灯在里面慢慢浮"}}
+      "id": "blues",
+      "section": "roots",
+      "name": "布鲁斯",
+      "english": "Blues",
+      "color": "#836446",
+      "description": "通过歌手与乐器的问答，对比三角洲的原声传统、芝加哥的电声乐队和城市剧场录音。",
+      "sources": [
+        {
+          "label": "美国国会图书馆：布鲁斯",
+          "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/blues/"
+        }
+      ],
+      "genres": [
+        {
+          "id": "delta-blues",
+          "name": "三角洲布鲁斯",
+          "english": "Delta Blues",
+          "aliases": [
+            "三角洲蓝调"
+          ],
+          "origin": "美国密西西比三角洲",
+          "era": "20 世纪初发展，1920–30 年代起有录音",
+          "description": "原声吉他能同时承担低音、节奏和对唱腔的回应。滑棒和反复低音乐句常让单人表演有完整的声部层次。",
+          "listen": [
+            "滑棒吉他的下滑与拖腔",
+            "歌句之间吉他应答",
+            "反复的低音与节奏型"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆：三角洲布鲁斯",
+              "url": "https://blogs.loc.gov/nls-music-notes/2021/09/american-music-from-a-to-z-in-the-nls-music-collection-d-delta-blues/"
+            }
+          ]
+        },
+        {
+          "id": "chicago-blues",
+          "name": "芝加哥布鲁斯",
+          "english": "Chicago Blues",
+          "aliases": [
+            "芝加哥蓝调"
+          ],
+          "origin": "美国芝加哥",
+          "era": "1940–50 年代的电声乐队成形",
+          "description": "南方移民音乐家把布鲁斯带入北方城市，扩音吉他、口琴和鼓组形成俱乐部乐队的声音。",
+          "listen": [
+            "扩音口琴和电吉他",
+            "稳定的乐队 shuffle 或反拍",
+            "延续布鲁斯声乐问答"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆：Muddy Waters",
+              "url": "https://blogs.loc.gov/nls-music-notes/2022/06/hidden-gems-of-the-nls-collection-the-life-and-music-of-muddy-waters/"
+            }
+          ]
+        },
+        {
+          "id": "classic-blues",
+          "name": "古典女性布鲁斯",
+          "english": "Classic Female Blues",
+          "aliases": [
+            "经典女性蓝调"
+          ],
+          "origin": "美国巡演剧场及城市唱片工业",
+          "era": "1920 年代至 1930 年代初兴盛",
+          "description": "专业舞台女歌手用鲜明的叙事、戏剧性咬字和延展唱句与钢琴、管乐或爵士小乐队对话。",
+          "listen": [
+            "突出的剧场式领唱",
+            "钢琴或管乐的应答",
+            "随歌词伸缩的乐句"
+          ]
+        }
       ]
     },
     {
-      "id":"electronic","name":"电子音乐","english":"Electronic","color":"#77774a",
-      "description":"鼓机、合成器和采样塑造节拍与音色。相邻舞曲风格可以从底鼓、贝斯和段落推进里分辨。",
-      "genres":[
-        {"id":"deep-house","name":"深浩室","english":"Deep House","era":"1980 年代兴起","origin":"美国芝加哥等地","description":"浩室的四拍底鼓之上，圆润低音和带灵魂乐、爵士色彩的和弦打开空间。","listen":["每拍落下的底鼓","圆润切分贝斯","爵士色彩的电钢琴和弦"],"related":["detroit-techno","neo-soul"],"song":{"title":"两点十五分","mode":"instrumental","prompt":"Instrumental Chicago deep house, 118 BPM. Steady four-on-the-floor kick, gently swung offbeat open hats, rounded syncopated bass and warm Rhodes minor ninths. Introduce the bass groove early, filter the keys through a short breakdown, then restore the same groove. Intimate late-night club mix, analog warmth. No vocals."}},
-        {"id":"detroit-techno","name":"底特律科技舞曲","english":"Detroit Techno","era":"1980 年代成形","origin":"美国底特律","description":"机器节拍与带未来感的合成器旋律并行。反复的音序器动机通过音色变化慢慢推进。","listen":["重复的机器鼓点","音序器合成器动机","逐层变化的滤波和音色"],"related":["deep-house","synth-pop"],"song":{"title":"高架下的电流","mode":"instrumental","prompt":"Instrumental classic Detroit techno, around 127 BPM. Punchy machine four-on-the-floor beat, mechanical claps, offset metallic hats, repeating analog synth sequencer motif, short futuristic chord stabs and a distant emotive pad. Add and subtract layers over the same pulse; a filter turn reveals the main motif again. Sparse and soulful, no vocals."}}
+      "id": "rnb-soul",
+      "name": "R&B、灵魂乐与放克",
+      "english": "R&B, Soul & Funk",
+      "color": "#86648e",
+      "description": "人声措辞和律动紧密相连。和声、鼓组与混音位置的变化，呈现这条谱系的不同声音。",
+      "genres": [
+        {
+          "id": "neo-soul",
+          "name": "新灵魂乐",
+          "english": "Neo-soul",
+          "era": "1990 年代兴起",
+          "origin": "美国等地",
+          "description": "灵魂乐唱腔与爵士和声、嘻哈节拍相遇。律动可以略带拖拍，鼓、贝斯和人声各有自己的落点。",
+          "listen": [
+            "稍微拖拍的鼓与贝斯",
+            "电钢琴七和弦、九和弦",
+            "贴着律动行进的人声"
+          ],
+          "song": {
+            "title": "厨房里的月亮",
+            "mode": "song",
+            "prompt": "Late-1990s neo-soul at 82 BPM, intimate Mandarin alto with conversational phrasing, slightly behind the beat. Rhodes major sevenths and ninths with passing chords, elastic electric bass, soft loose live drums and guitar fills. Let the chorus backing voices answer with warm close harmonies. End on a softly unresolved chord.",
+            "lyrics": "[Verse]\n咖啡忘在炉子上\n香气绕过没洗的碗\n我把窗推开一半\n让晚风坐在你那一端\n\n[Chorus]\n厨房里的月亮\n落在杯沿上\n今天晚一点也无妨\n我们把椅子靠近些讲\n\n[Verse]\n邻居关上最后一扇窗\n楼下还有车铃响\n水龙头滴下两三拍\n你再把刚才的话说回来\n\n[Chorus]\n厨房里的月亮\n落在杯沿上\n今天晚一点也无妨\n我们把椅子靠近些讲"
+          },
+          "aliases": [
+            "Neo Soul"
+          ]
+        },
+        {
+          "id": "contemporary-rnb",
+          "name": "当代节奏布鲁斯",
+          "english": "Contemporary R&B",
+          "era": "1980 年代以来发展",
+          "origin": "美国等地",
+          "description": "本图鉴选用较新的稀疏制作，突出程序鼓、低频和叠层人声。这个大类也包括多种更稠密的制作风格。",
+          "listen": [
+            "稀疏程序鼓与低频",
+            "贴耳主唱和细小转音",
+            "多层人声和声"
+          ],
+          "song": {
+            "title": "消息未发送",
+            "mode": "song",
+            "prompt": "Minimal late-night contemporary R&B, 75 BPM, close Mandarin lead with breath and tasteful short melisma. Crisp programmed snaps, soft pad, deep sub bass and carefully stacked vocal harmonies. Sparse verses, a fuller half-time hook, a brief vocal-only turnaround, then a gentle resolution. Modern clean mix.",
+            "lyrics": "[Verse]\n光标亮了一下又暗掉\n你那行晚安隔得很遥远\n我用拇指往回滑了好几遍\n想把今晚缩成几个字再见\n\n[Chorus]\n消息未发送\n手指停在半空\n留一行给明天\n留一行给你读懂\n\n[Verse]\n雨声靠近窗沿的时候\n屋里的回音变短了些\n把屏幕翻过去扣在桌面\n这一夜还有地方能留给睡眠\n\n[Chorus]\n消息未发送\n手指停在半空\n留一行给明天\n留一行给你读懂"
+          },
+          "aliases": [
+            "现代 R&B",
+            "当代 RnB"
+          ]
+        },
+        {
+          "id": "southern-soul",
+          "name": "南方灵魂乐",
+          "english": "Southern Soul",
+          "aliases": [],
+          "origin": "美国南部，孟菲斯和马斯尔肖尔斯等地",
+          "era": "1960 年代兴盛",
+          "description": "福音音乐的唱腔进入录音室乐队和流行歌曲。风格兼有强烈的独唱、应答和松弛而稳定的节奏组。",
+          "listen": [
+            "近似福音领唱的咬字",
+            "管乐或伴唱回应",
+            "有重量的贝斯和反拍"
+          ]
+        },
+        {
+          "id": "funk",
+          "name": "放克",
+          "english": "Funk",
+          "aliases": [
+            "放克乐"
+          ],
+          "origin": "美国非裔音乐场景",
+          "era": "1960 年代中后期成形",
+          "description": "用多声部切分构成重复的律动。乐队常突出小节的第一拍，吉他、贝斯、鼓和管乐在小节内部各留空位。",
+          "listen": [
+            "明显的小节第一拍",
+            "闷音吉他与跳动贝斯",
+            "鼓和管乐彼此错位的短句"
+          ]
+        }
+      ],
+      "section": "roots",
+      "sources": [
+        {
+          "label": "美国国会图书馆：非裔美国歌曲",
+          "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/ethnic/african-american-song/"
+        },
+        {
+          "label": "摇滚名人堂：Parliament-Funkadelic",
+          "url": "https://rockhall.com/wp-content/uploads/2024/03/Parliament_Funkadelic_1997.pdf"
+        }
       ]
     },
     {
-      "id":"hip-hop","name":"嘻哈","english":"Hip-Hop","color":"#846347",
-      "description":"以节拍和说唱为中心，听鼓组音色、循环的密度，以及声音怎样切进拍点之间。",
-      "genres":[
-        {"id":"boom-bap","name":"Boom Bap","english":"Boom Bap","era":"1980 年代末至 1990 年代兴盛","origin":"美国东海岸等地","description":"鼓机重放的厚底鼓和硬军鼓构成骨架，短采样循环为说唱留出清晰的位置。","listen":["清楚对答的底鼓与军鼓","短采样循环感","人声紧贴反拍"],"related":["trap","neo-soul"],"song":{"title":"收摊以后","mode":"song","prompt":"Early-1990s East Coast boom bap, 91 BPM, dry Mandarin rap with clear diction and syncopated internal rhymes. Heavy kick, hard snare on two and four, dusty original two-bar piano and upright-bass loop with sampler grain, occasional scratch accent. Rap stays forward over a spare verse; keep the hook chanted.","lyrics":"[Verse]\n卷帘门落下 铺满一地铝光\n小摊主把硬币 倒进空铁罐\n一条街白天挤得没地方转弯\n到凌晨只剩扫帚 在找遗漏的账\n门口纸杯压扁 贴住最后一张单\n楼上传来水声 有人刚下完班\n我把耳机摘下 让军鼓歇一晚\n铁罐碰着台面 自己续了两拍\n\n[Chorus]\n收摊以后 街还在走\n一声两声 回音在后头\n收摊以后 夜慢半拍\n下一盏灯 等我们回来\n\n[Verse]\n塑料凳摞起 露出地上的线\n昨晚那道粉笔 今天还没退完\n把空街分成两边 手指拨过每一栏\n漏掉的节奏 留给明天接着算\n\n[Chorus]\n收摊以后 街还在走\n一声两声 回音在后头\n收摊以后 夜慢半拍\n下一盏灯 等我们回来"}},
-        {"id":"trap","name":"陷阱说唱","english":"Trap","era":"2000 年代逐步成形","origin":"美国南部，尤以亚特兰大为代表","description":"滑音 808 低频和细碎踩镲拉开上下两端，中间留下宽阔空拍给说唱。","listen":["滑音 808 低频","三连音踩镲滚奏","半速军鼓与宽阔留白"],"related":["boom-bap","contemporary-rnb"],"song":{"title":"隧道倒数","mode":"song","prompt":"Southern hip-hop trap with Mandarin rap, 140 BPM in halftime. Long sliding 808 sub notes, sharp clap on beat three, triplet hi-hat rolls, sparse dark two-note bell motif. Stop-start deadpan delivery, a little ad-lib call and response, oversized empty spaces between phrases, then a tight clipped hook.","lyrics":"[Verse]\n四盏灯 三道弯\n后视镜里的光越缩越窄\n脚下微微一颤 低音把地面推开\n我有一句没说完 留到出口再讲\n\n[Chorus]\n三 二 一 走\n留半拍给我开口\n三 二 一 走\n把回声留在身后\n\n[Verse]\n黑一段 亮一段\n指针每跳一格 我就少讲一半\n出口贴着白光 一闪 一闪\n不用谁来催 我踩过最后一环\n\n[Chorus]\n三 二 一 走\n留半拍给我开口\n三 二 一 走\n把回声留在身后"}}
+      "id": "pop",
+      "name": "流行音乐",
+      "english": "Pop",
+      "color": "#ad5e78",
+      "description": "主歌铺垫、副歌给出记忆点，歌词、旋律与制作共同决定歌曲的辨识度。",
+      "genres": [
+        {
+          "id": "synth-pop",
+          "name": "合成器流行",
+          "english": "Synth-pop",
+          "era": "1970 年代末至 1980 年代兴起",
+          "origin": "英国及欧洲等地",
+          "description": "合成器承担旋律和低音，鼓机塑造清晰反拍，声响规整而副歌鲜明。",
+          "listen": [
+            "鼓机反拍",
+            "合成器琶音与贝斯",
+            "清晰上扬的副歌旋律"
+          ],
+          "song": {
+            "title": "绿灯闪烁",
+            "mode": "song",
+            "prompt": "1980s-style synth-pop song, about 115 BPM, bright Mandarin lead with an unforced upper register. Bouncing analog synth bass, bright arpeggios, drum-machine backbeat and a wide chorus synth pad. Clear verse–chorus contrast, a memorable ascending hook, brief synth interlude and crisp ending.",
+            "lyrics": "[Verse]\n玻璃楼把黄昏折了一道\n行人都赶着同一班表\n你站在街的另一面挥手\n我把没回的消息先收好\n\n[Chorus]\n绿灯闪烁 闪烁\n我从人群里跑向你\n城市转过一圈 一圈\n你还在原地等我\n\n[Verse]\n口袋里有两张电影票\n开场前还来得及买面包\n你数到七 我已经到了\n整条斑马线跟着我跳\n\n[Chorus]\n绿灯闪烁 闪烁\n我从人群里跑向你\n城市转过一圈 一圈\n你还在原地等我"
+          },
+          "aliases": [
+            "Synthpop",
+            "合成器流行乐"
+          ]
+        },
+        {
+          "id": "mandopop-ballad",
+          "name": "华语抒情流行",
+          "english": "Mandopop Ballad",
+          "era": "20 世纪后半叶发展",
+          "origin": "华语音乐圈",
+          "description": "以普通话演唱的流行抒情范式。主歌侧重叙事，副歌用旋律和编制的扩张放大情绪。",
+          "listen": [
+            "贴近口语的主歌",
+            "钢琴与弦乐递进",
+            "拉长尾音的抒情副歌"
+          ],
+          "song": {
+            "title": "末班站牌",
+            "mode": "song",
+            "prompt": "Mandopop piano ballad around 72 BPM, intimate and clear Mandarin tenor. Exposed piano and soft bass in the first verse, gentle kit and bowed strings open up the chorus, a stripped bridge before a fuller final chorus. Sustained vowels without oversinging; restrained final piano cadence.",
+            "lyrics": "[Verse]\n站牌换过两次颜色\n你认得最旧的那一格\n那晚末班车开得太快\n我把告别说成了等待\n\n[Chorus]\n那盏灯还亮在末班站牌\n等后来的人从雨里走来\n我也学会把话慢一点说开\n把没说完的那一句 留在月台\n\n[Verse]\n对面的店终究搬了家\n路边的树比屋顶还高啦\n我有时经过会停一下\n听远去的车声慢慢变小啊\n\n[Bridge]\n风从车门里钻出来\n吹走那张过期的站牌\n\n[Chorus]\n那盏灯还亮在末班站牌\n等后来的人从雨里走来\n我也学会把话慢一点说开\n把没说完的那一句 留在月台"
+          },
+          "aliases": [
+            "华语流行情歌",
+            "国语抒情歌"
+          ]
+        },
+        {
+          "id": "city-pop",
+          "name": "城市流行",
+          "english": "City Pop",
+          "aliases": [
+            "日本城市流行",
+            "シティ・ポップ"
+          ],
+          "origin": "日本",
+          "era": "1970 年代末至 1980 年代兴盛",
+          "description": "后来的整理者用 City Pop 指认一批日本都市感流行录音，常听到放克、迪斯科和 AOR 等配器语汇；它的唱片边界一直有变化。",
+          "listen": [
+            "音型活跃的电贝斯",
+            "平滑的扩展和弦",
+            "电钢琴、合成器和清脆吉他"
+          ]
+        },
+        {
+          "id": "dance-pop",
+          "name": "舞曲流行",
+          "english": "Dance-pop",
+          "aliases": [
+            "Dance Pop"
+          ],
+          "origin": "欧美以及其他流行音乐市场",
+          "era": "1980 年代起广泛发展",
+          "description": "用舞池节拍承载简洁的流行曲式，主唱、副歌与钩子通常始终清楚。这里指单曲式的制作范式。",
+          "listen": [
+            "底鼓和踩镲给出可跳的脉冲",
+            "反复出现的短副歌",
+            "人声和声与电子编曲相配合"
+          ]
+        }
+      ],
+      "section": "bands",
+      "sources": [
+        {
+          "label": "MusicBrainz：流派术语",
+          "url": "https://musicbrainz.org/genres"
+        }
       ]
     },
     {
-      "id":"pop","name":"流行音乐","english":"Pop","color":"#ad5e78",
-      "description":"主歌铺垫、副歌给出记忆点，歌词、旋律与制作共同决定歌曲的辨识度。",
-      "genres":[
-        {"id":"synth-pop","name":"合成器流行","english":"Synth-pop","era":"1970 年代末至 1980 年代兴起","origin":"英国及欧洲等地","description":"合成器承担旋律和低音，鼓机塑造清晰反拍，声响规整而副歌鲜明。","listen":["鼓机反拍","合成器琶音与贝斯","清晰上扬的副歌旋律"],"related":["detroit-techno","mandopop-ballad"],"song":{"title":"绿灯闪烁","mode":"song","prompt":"1980s-style synth-pop song, about 115 BPM, bright Mandarin lead with an unforced upper register. Bouncing analog synth bass, bright arpeggios, drum-machine backbeat and a wide chorus synth pad. Clear verse–chorus contrast, a memorable ascending hook, brief synth interlude and crisp ending.","lyrics":"[Verse]\n玻璃楼把黄昏折了一道\n行人都赶着同一班表\n你站在街的另一面挥手\n我把没回的消息先收好\n\n[Chorus]\n绿灯闪烁 闪烁\n我从人群里跑向你\n城市转过一圈 一圈\n你还在原地等我\n\n[Verse]\n口袋里有两张电影票\n开场前还来得及买面包\n你数到七 我已经到了\n整条斑马线跟着我跳\n\n[Chorus]\n绿灯闪烁 闪烁\n我从人群里跑向你\n城市转过一圈 一圈\n你还在原地等我"}},
-        {"id":"mandopop-ballad","name":"华语抒情流行","english":"Mandopop Ballad","era":"20 世纪后半叶发展","origin":"华语音乐圈","description":"以普通话演唱的流行抒情范式。主歌侧重叙事，副歌用旋律和编制的扩张放大情绪。","listen":["贴近口语的主歌","钢琴与弦乐递进","拉长尾音的抒情副歌"],"related":["synth-pop","contemporary-rnb"],"song":{"title":"末班站牌","mode":"song","prompt":"Mandopop piano ballad around 72 BPM, intimate and clear Mandarin tenor. Exposed piano and soft bass in the first verse, gentle kit and bowed strings open up the chorus, a stripped bridge before a fuller final chorus. Sustained vowels without oversinging; restrained final piano cadence.","lyrics":"[Verse]\n站牌换过两次颜色\n你认得最旧的那一格\n那晚末班车开得太快\n我把告别说成了等待\n\n[Chorus]\n那盏灯还亮在末班站牌\n等后来的人从雨里走来\n我也学会把话慢一点说开\n把没说完的那一句 留在月台\n\n[Verse]\n对面的店终究搬了家\n路边的树比屋顶还高啦\n我有时经过会停一下\n听远去的车声慢慢变小啊\n\n[Bridge]\n风从车门里钻出来\n吹走那张过期的站牌\n\n[Chorus]\n那盏灯还亮在末班站牌\n等后来的人从雨里走来\n我也学会把话慢一点说开\n把没说完的那一句 留在月台"}}
+      "id": "rock",
+      "name": "摇滚",
+      "english": "Rock",
+      "color": "#b25449",
+      "description": "电吉他和反拍构成共同语汇，失真、速度与音墙可以把它推到不同方向。",
+      "genres": [
+        {
+          "id": "punk-rock",
+          "name": "朋克摇滚",
+          "english": "Punk Rock",
+          "era": "1970 年代兴起",
+          "origin": "美国、英国等地",
+          "description": "精简和弦和短促段落，把冲劲集中在速度、反拍和可以一起喊的副歌上。",
+          "listen": [
+            "连续下拨的强力和弦",
+            "紧贴节拍的军鼓",
+            "短句齐喊"
+          ],
+          "song": {
+            "title": "铁门还开着",
+            "mode": "song",
+            "prompt": "Raw late-1970s punk rock, roughly 175 BPM, Mandarin vocals. Fast downstroked distorted power chords, root-note bass, hard steady snare, almost no fills. Dry small-room trio and a rowdy group-shout chorus. Short intro and a sudden final chord. Keep the vocal rough and unpolished.",
+            "lyrics": "[Verse]\n门卫关了最后一盏灯\n我们数到三就往前冲\n旧球鞋踩响空车棚\n今晚的路没有画在地图中\n\n[Chorus]\n铁门还开着\n把声音带出去\n铁门还开着\n谁也别等许可\n\n[Verse]\n风把海报撕成了两半\n明天照样贴满这条街\n有人说晚点就会习惯\n我们偏要现在说出来\n\n[Chorus]\n铁门还开着\n把声音带出去\n铁门还开着\n谁也别等许可"
+          },
+          "aliases": [
+            "朋克",
+            "Punk"
+          ]
+        },
+        {
+          "id": "shoegaze",
+          "name": "盯鞋摇滚",
+          "english": "Shoegaze",
+          "era": "1980 年代末兴起",
+          "origin": "英国",
+          "description": "效果器把多层吉他叠成音墙，轻声人声埋在其中。鼓的轮廓常比歌词更容易听清。",
+          "listen": [
+            "模糊叠加的吉他音墙",
+            "低混音的轻声演唱",
+            "稳定穿透的实鼓"
+          ],
+          "song": {
+            "title": "玻璃上的雾",
+            "mode": "song",
+            "prompt": "Late-1980s UK shoegaze, around 105 BPM, soft Mandarin lead vocal low in the mix. Huge layered reverse-reverb and fuzz electric guitars with gentle pitch bends, a simple grounded bass part and clear live drums. A delicate verse into a wider chorus where a short vocal melody is partly veiled by the guitar wall; slow feedback decay.",
+            "lyrics": "[Verse]\n车窗上有一层雾\n指尖写完就模糊\n晚班车拐过隧道\n倒影还留在原处\n\n[Chorus]\n别擦掉玻璃上的雾\n让我再看一会儿\n别擦掉玻璃上的雾\n灯在里面慢慢浮\n\n[Verse]\n你的话只剩两个字\n落在白色的回音里\n这趟车经过每个站\n我只记得你的名字\n\n[Chorus]\n别擦掉玻璃上的雾\n让我再看一会儿\n别擦掉玻璃上的雾\n灯在里面慢慢浮"
+          },
+          "aliases": [
+            "自赏摇滚",
+            "Shoegazing"
+          ]
+        },
+        {
+          "id": "blues-rock",
+          "name": "蓝调摇滚",
+          "english": "Blues Rock",
+          "aliases": [
+            "布鲁斯摇滚"
+          ],
+          "origin": "美国、英国",
+          "era": "1960 年代兴起",
+          "description": "把电声布鲁斯的吉他语汇放进音量更大、反拍更重的摇滚乐队，段落常围绕重复的吉他乐句发展。",
+          "listen": [
+            "带弯音的电吉他",
+            "布鲁斯音阶与循环",
+            "稳定的摇滚反拍"
+          ]
+        },
+        {
+          "id": "psychedelic-rock",
+          "name": "迷幻摇滚",
+          "english": "Psychedelic Rock",
+          "aliases": [],
+          "origin": "美国、英国等地",
+          "era": "1960 年代中后期兴盛",
+          "description": "长篇即兴、调式段落和录音室效果都可用来改变听觉空间。与车库摇滚和后来的前卫摇滚有交集。",
+          "listen": [
+            "延长的器乐或调式段落",
+            "延迟或磁带效果",
+            "有层次的吉他和键盘"
+          ]
+        },
+        {
+          "id": "grunge",
+          "name": "垃圾摇滚",
+          "english": "Grunge",
+          "aliases": [
+            "西雅图之声"
+          ],
+          "origin": "美国太平洋西北地区，尤以西雅图为代表",
+          "era": "1980 年代末成形，1990 年代初走红",
+          "description": "西雅图场景常把朋克的粗粝和金属的重吉他放在一起。动感来自音量反差，也可以来自低沉迟缓的乐句。",
+          "listen": [
+            "带噪声的厚吉他",
+            "平静与爆发的段落反差",
+            "粗粝而贴近口语的唱腔"
+          ]
+        }
+      ],
+      "section": "bands",
+      "sources": [
+        {
+          "label": "摇滚名人堂：城市与音乐现场",
+          "url": "https://rockhall.com/exhibitions/cities-and-sounds/"
+        }
       ]
     },
     {
-      "id":"rnb-soul","name":"R&B 与灵魂乐","english":"R&B & Soul","color":"#86648e",
-      "description":"人声措辞和律动紧密相连。和声、鼓组与混音位置的变化，呈现这条谱系的不同声音。",
-      "genres":[
-        {"id":"neo-soul","name":"新灵魂乐","english":"Neo-soul","era":"1990 年代兴起","origin":"美国等地","description":"灵魂乐唱腔与爵士和声、嘻哈节拍相遇。律动可以略带拖拍，鼓、贝斯和人声各有自己的落点。","listen":["稍微拖拍的鼓与贝斯","电钢琴七和弦、九和弦","贴着律动行进的人声"],"related":["contemporary-rnb","boom-bap","deep-house"],"song":{"title":"厨房里的月亮","mode":"song","prompt":"Late-1990s neo-soul at 82 BPM, intimate Mandarin alto with conversational phrasing, slightly behind the beat. Rhodes major sevenths and ninths with passing chords, elastic electric bass, soft loose live drums and guitar fills. Let the chorus backing voices answer with warm close harmonies. End on a softly unresolved chord.","lyrics":"[Verse]\n咖啡忘在炉子上\n香气绕过没洗的碗\n我把窗推开一半\n让晚风坐在你那一端\n\n[Chorus]\n厨房里的月亮\n落在杯沿上\n今天晚一点也无妨\n我们把椅子靠近些讲\n\n[Verse]\n邻居关上最后一扇窗\n楼下还有车铃响\n水龙头滴下两三拍\n你再把刚才的话说回来\n\n[Chorus]\n厨房里的月亮\n落在杯沿上\n今天晚一点也无妨\n我们把椅子靠近些讲"}},
-        {"id":"contemporary-rnb","name":"当代节奏布鲁斯","english":"Contemporary R&B","era":"1980 年代以来发展","origin":"美国等地","description":"本图鉴选用较新的稀疏制作，突出程序鼓、低频和叠层人声。这个大类也包括多种更稠密的制作风格。","listen":["稀疏程序鼓与低频","贴耳主唱和细小转音","多层人声和声"],"related":["neo-soul","trap","mandopop-ballad"],"song":{"title":"消息未发送","mode":"song","prompt":"Minimal late-night contemporary R&B, 75 BPM, close Mandarin lead with breath and tasteful short melisma. Crisp programmed snaps, soft pad, deep sub bass and carefully stacked vocal harmonies. Sparse verses, a fuller half-time hook, a brief vocal-only turnaround, then a gentle resolution. Modern clean mix.","lyrics":"[Verse]\n光标亮了一下又暗掉\n你那行晚安隔得很遥远\n我用拇指往回滑了好几遍\n想把今晚缩成几个字再见\n\n[Chorus]\n消息未发送\n手指停在半空\n留一行给明天\n留一行给你读懂\n\n[Verse]\n雨声靠近窗沿的时候\n屋里的回音变短了些\n把屏幕翻过去扣在桌面\n这一夜还有地方能留给睡眠\n\n[Chorus]\n消息未发送\n手指停在半空\n留一行给明天\n留一行给你读懂"}}
+      "id": "metal",
+      "section": "bands",
+      "name": "重金属谱系",
+      "english": "Metal",
+      "color": "#7d5f72",
+      "description": "自重型摇滚分化出的多个风格，宜对照吉他乐句、拨弦与鼓组的组合。",
+      "sources": [
+        {
+          "label": "摇滚名人堂：Black Sabbath 档案",
+          "url": "https://library.rockhall.com/black_sabbath"
+        },
+        {
+          "label": "摇滚名人堂：Metallica 档案",
+          "url": "https://rockhall.com/wp-content/uploads/2024/03/Metallica_2009.pdf"
+        }
+      ],
+      "genres": [
+        {
+          "id": "traditional-heavy-metal",
+          "name": "传统重金属",
+          "english": "Traditional Heavy Metal",
+          "aliases": [
+            "Heavy Metal",
+            "经典重金属"
+          ],
+          "origin": "英国等地",
+          "era": "1970 年代至 1980 年代初定型",
+          "description": "厚重的重复乐句与高辨识度的人声、吉他独奏形成早期重金属的骨架。各乐队对速度和音域的选择不同。",
+          "listen": [
+            "厚重失真的吉他反复乐句",
+            "清晰的高音主唱或旋律",
+            "突出的吉他独奏"
+          ]
+        },
+        {
+          "id": "thrash-metal",
+          "name": "激流金属",
+          "english": "Thrash Metal",
+          "aliases": [
+            "鞭挞金属"
+          ],
+          "origin": "美国与德国等地",
+          "era": "1980 年代兴起",
+          "description": "金属的沉重吉他借用硬核朋克的速度和紧迫感。手掌闷音与快速交替拨弦让重复乐句像打击乐。",
+          "listen": [
+            "闷音的快速拨弦",
+            "切换紧密的吉他和鼓",
+            "短促而有冲击力的唱法"
+          ]
+        },
+        {
+          "id": "doom-metal",
+          "name": "厄运金属",
+          "english": "Doom Metal",
+          "aliases": [],
+          "origin": "英国、美国等地",
+          "era": "1970 年代有先声，1980 年代以后形成场景",
+          "description": "慢速与长延音让失真吉他的重量占据空间，重复乐句通过极小的音高或节奏偏移制造张力。",
+          "listen": [
+            "缓慢的重吉他乐句",
+            "低音与失真延音",
+            "给鼓和人声留出的大片空隙"
+          ]
+        }
       ]
     },
     {
-      "id":"reggae-dub","name":"雷鬼与 Dub","english":"Reggae & Dub","color":"#568071",
-      "description":"从强调反拍的牙买加乐队律动，走到把调音台本身当作乐器的录音室传统。",
-      "genres":[
-        {"id":"roots-reggae","name":"根源雷鬼","english":"Roots Reggae","era":"1970 年代兴盛","origin":"牙买加","description":"低音走向、切分的反拍吉他和 one-drop 鼓点让律动有独特的重心。传统歌词常涉及信仰或社会议题。","listen":["反拍吉他扫弦","第三拍 one-drop 重音","旋律化贝斯"],"related":["dub"],"song":{"title":"街口的水龙头","mode":"song","prompt":"1970s Jamaican roots reggae band, roughly 76 BPM. One-drop drums emphasizing beat three, offbeat guitar skank, organ bubble and a prominent melodic electric bass line. Plainspoken English lead, warm harmony answers and an easy live groove. Socially grounded lyrics about neighbors sharing water, no vocal accent imitation.","lyrics":"[Verse]\nThe water stopped at half past five\nWe brought our empty cans outside\nThe baker waved us to her door\nSaid take your share, we'll find some more\n\n[Chorus]\nPass it down the line, my friend\nLet the last cup reach the end\nPass it down the line tonight\nWe can keep the corner bright\n\n[Verse]\nA little truck came up the hill\nThe queue was long, the block stood still\nWe found a chair for Mr. Ray\nAnd let the children lead the way\n\n[Chorus]\nPass it down the line, my friend\nLet the last cup reach the end\nPass it down the line tonight\nWe can keep the corner bright"}},
-        {"id":"dub","name":"Dub","english":"Dub","era":"1960 年代末至 1970 年代成形","origin":"牙买加录音室文化","description":"贝斯和鼓留在中心，吉他、管乐等片段时隐时现。磁带延迟和弹簧混响让一次击打延伸成新的节拍。","listen":["突出的鼓与贝斯","突然收掉的其他声部","渐次消散的回声与混响"],"related":["roots-reggae","detroit-techno"],"song":{"title":"空巷回声","mode":"instrumental","prompt":"Instrumental 1970s Jamaican dub mixing style, about 75 BPM. Deep melodic bass and dry one-drop drum groove stay central. Drop guitar skank and organ in and out of the mix; every now and then send a snare hit or brief horn stab into tape echo and spring reverb. Bold mixer mutes create real empty space. No lead vocals."}}
+      "id": "country",
+      "section": "bands",
+      "name": "乡村与蓝草",
+      "english": "Country & Bluegrass",
+      "color": "#a57649",
+      "description": "同一大谱系里既有拨弦合奏，也有舞厅电声和唱片工业塑造的弦乐编曲。",
+      "sources": [
+        {
+          "label": "乡村音乐名人堂：乐器与演奏传统",
+          "url": "https://www.countrymusichalloffame.org/learn/family-and-community-resources/history-of-country-music-instruments"
+        }
+      ],
+      "genres": [
+        {
+          "id": "bluegrass",
+          "name": "蓝草",
+          "english": "Bluegrass",
+          "aliases": [
+            "蓝草音乐"
+          ],
+          "origin": "美国东南部，含肯塔基与阿巴拉契亚地区的传统",
+          "era": "1940 年代定型",
+          "description": "原声弦乐队围绕歌唱与轮流独奏活动，班卓琴滚奏和曼陀林反拍可以提供无鼓组的节奏推动。",
+          "listen": [
+            "班卓琴连贯滚奏",
+            "曼陀林短促反拍",
+            "小提琴与拨弦乐器轮流独奏"
+          ]
+        },
+        {
+          "id": "honky-tonk-country",
+          "name": "酒馆乡村",
+          "english": "Honky-tonk Country",
+          "aliases": [
+            "Honky Tonk",
+            "酒吧乡村"
+          ],
+          "origin": "美国南部与西南部",
+          "era": "1940–50 年代兴盛",
+          "description": "面向酒吧和舞池的乡村歌曲，日常叙事常由有鼻音的主唱和滑动的钢棒吉他相互回应。",
+          "listen": [
+            "两拍舞曲与稳定反拍",
+            "钢棒吉他滑音",
+            "小提琴或钢琴填句"
+          ]
+        },
+        {
+          "id": "nashville-sound",
+          "name": "纳什维尔之声",
+          "english": "Nashville Sound",
+          "aliases": [],
+          "origin": "美国纳什维尔",
+          "era": "1950 年代末至 1960 年代兴盛",
+          "description": "录音室用弦乐、合唱和更柔和的伴奏，为乡村叙事提供面向大众电台的流行制作。",
+          "listen": [
+            "柔和的弦乐层",
+            "平滑的人声合唱",
+            "清晰居中的领唱和简洁节奏组"
+          ]
+        }
       ]
     },
     {
-      "id":"brazilian","name":"巴西桑巴谱系","english":"Brazilian Samba Traditions","color":"#52829a",
-      "description":"用桑巴和波萨诺瓦对照两种声音，从鲜明的集体打击乐走到近距离的吉他切分。",
-      "genres":[
-        {"id":"samba","name":"桑巴","english":"Samba","era":"20 世纪初城市桑巴成形","origin":"巴西里约热内卢等地","description":"桑巴包含多种地区和演出传统。本图鉴选择以拨弦和手持打击乐带动的里约小编制作为切入口。","listen":["低鼓重音和细密打击乐","卡瓦基纽切分扫弦","主唱与合唱应答"],"related":["bossa-nova"],"song":{"title":"Luz na Calçada","mode":"song","prompt":"Brazilian Portuguese small-ensemble Rio samba, around 100 BPM counted in two. Syncopated cavaquinho and seven-string acoustic guitar, surdo low accents, pandeiro and tamborim weave around the melody. Natural lead voice and a community call-and-response chorus. Acoustic street gathering feel, steady momentum.","lyrics":"[Verse]\nQuando a loja fecha a porta\nTem risada no portão\nUma mesa na calçada\nJá virou roda no chão\n\n[Chorus]\nDeixa a luz da rua acesa\nDeixa a roda continuar\nQuem chegou de mão vazia\nTem lugar pra se sentar\n\n[Verse]\nO vizinho traz dois copos\nEu ajeito o violão\nLá de cima alguém responde\nBatucando no balcão\n\n[Chorus]\nDeixa a luz da rua acesa\nDeixa a roda continuar\nQuem chegou de mão vazia\nTem lugar pra se sentar"}},
-        {"id":"bossa-nova","name":"波萨诺瓦","english":"Bossa Nova","era":"1950 年代末成形","origin":"巴西里约热内卢","description":"吉他在低音和切分和弦之间交替，保留桑巴律动，同时为细腻的变色和弦与轻唱留出空间。","listen":["尼龙弦吉他切分","丰富的延伸和弦","低音量的人声和轻打击乐"],"related":["samba","bebop"],"song":{"title":"Maré de Vidro","mode":"song","prompt":"Intimate early Brazilian bossa nova, about 116 BPM counted in two. Brazilian Portuguese close soft singing with minimal vibrato. Nylon-string guitar alternates a firm bass pulse with syncopated extended chords. Light brushed percussion and discreet upright bass. A gentle instrumental reply after the first chorus, ending on a single guitar chord.","lyrics":"[Verse]\nNo vidro da janela\nO mar veio descansar\nA luz ficou pequena\nNa hora de voltar\n\n[Chorus]\nDevagar, maré de vidro\nDeixa a rua se apagar\nNo silêncio mais baixinho\nDá pra ouvir você chegar\n\n[Verse]\nO barco corta a sombra\nSem pressa de tocar o cais\nEu deixo a xícara na mesa\nE a noite pede um pouco mais\n\n[Chorus]\nDevagar, maré de vidro\nDeixa a rua se apagar\nNo silêncio mais baixinho\nDá pra ouvir você chegar"}}
+      "id": "electronic",
+      "name": "电子音乐",
+      "english": "Electronic",
+      "color": "#77774a",
+      "description": "鼓机、合成器和采样塑造节拍与音色。相邻舞曲风格可以从底鼓、贝斯和段落推进里分辨。",
+      "genres": [
+        {
+          "id": "deep-house",
+          "name": "深浩室",
+          "english": "Deep House",
+          "era": "1980 年代兴起",
+          "origin": "美国芝加哥等地",
+          "description": "浩室的四拍底鼓之上，圆润低音和带灵魂乐、爵士色彩的和弦打开空间。",
+          "listen": [
+            "每拍落下的底鼓",
+            "圆润切分贝斯",
+            "爵士色彩的电钢琴和弦"
+          ],
+          "song": {
+            "title": "两点十五分",
+            "mode": "instrumental",
+            "prompt": "Instrumental Chicago deep house, 118 BPM. Steady four-on-the-floor kick, gently swung offbeat open hats, rounded syncopated bass and warm Rhodes minor ninths. Introduce the bass groove early, filter the keys through a short breakdown, then restore the same groove. Intimate late-night club mix, analog warmth. No vocals."
+          },
+          "aliases": [
+            "深度浩室",
+            "深度浩斯"
+          ]
+        },
+        {
+          "id": "detroit-techno",
+          "name": "底特律科技舞曲",
+          "english": "Detroit Techno",
+          "era": "1980 年代成形",
+          "origin": "美国底特律",
+          "description": "机器节拍与带未来感的合成器旋律并行。反复的音序器动机通过音色变化慢慢推进。",
+          "listen": [
+            "重复的机器鼓点",
+            "音序器合成器动机",
+            "逐层变化的滤波和音色"
+          ],
+          "song": {
+            "title": "高架下的电流",
+            "mode": "instrumental",
+            "prompt": "Instrumental classic Detroit techno, around 127 BPM. Punchy machine four-on-the-floor beat, mechanical claps, offset metallic hats, repeating analog synth sequencer motif, short futuristic chord stabs and a distant emotive pad. Add and subtract layers over the same pulse; a filter turn reveals the main motif again. Sparse and soulful, no vocals."
+          },
+          "aliases": [
+            "底特律 Techno",
+            "底特律铁克诺"
+          ]
+        },
+        {
+          "id": "chicago-house",
+          "name": "早期芝加哥浩室",
+          "english": "Early Chicago House",
+          "aliases": [
+            "芝加哥浩室",
+            "Chicago House"
+          ],
+          "origin": "美国芝加哥",
+          "era": "1980 年代兴起",
+          "description": "芝加哥俱乐部的 DJ 和制作人把迪斯科延长、重组，并用鼓机和合成器构造可持续衔接的舞池律动。",
+          "listen": [
+            "四拍底鼓和反拍拍手",
+            "逐层叠加的鼓机声部",
+            "循环的贝斯与和弦"
+          ],
+          "sources": [
+            {
+              "label": "芝加哥旅游局：浩室的俱乐部历史",
+              "url": "https://www.choosechicago.com/blog/music/the-history-of-house-music-in-chicago/"
+            }
+          ]
+        },
+        {
+          "id": "jungle",
+          "name": "丛林舞曲",
+          "english": "Jungle",
+          "aliases": [
+            "丛林音乐"
+          ],
+          "origin": "英国",
+          "era": "1990 年代初兴起",
+          "description": "英国锐舞音乐把高速切片的碎拍与厚重的低音、牙买加音响系统语汇结合起来。与鼓打贝斯有重叠。",
+          "listen": [
+            "高速切片的 breakbeat",
+            "独立行进的次低音",
+            "Dub 或 dancehall 声响线索"
+          ],
+          "sources": [
+            {
+              "label": "青年文化博物馆：丛林舞曲现场口述史",
+              "url": "https://www.museumofyouthculture.com/the-jungle-years-with-tristan-oneill-interview/"
+            }
+          ]
+        },
+        {
+          "id": "ambient",
+          "name": "氛围音乐",
+          "english": "Ambient",
+          "aliases": [
+            "环境音乐"
+          ],
+          "origin": "英国等地的实验与录音场景",
+          "era": "1970 年代末作为唱片风格得到广泛辨识",
+          "description": "把听觉注意力放在空间、音色与缓慢的变化上。脉冲可以很弱，也可以由反复动机隐约勾勒。",
+          "listen": [
+            "长延音和缓慢音色变化",
+            "偏弱或稀疏的节拍",
+            "余响与空间层次"
+          ]
+        }
+      ],
+      "section": "beats",
+      "sources": [
+        {
+          "label": "密歇根州立大学博物馆：底特律机器音乐",
+          "url": "https://museum.msu.edu/exhibition/detroit-and-the-rise-of-machine-music/"
+        }
       ]
+    },
+    {
+      "id": "hip-hop",
+      "name": "嘻哈",
+      "english": "Hip-Hop",
+      "color": "#846347",
+      "description": "以节拍和说唱为中心，听鼓组音色、循环的密度，以及声音怎样切进拍点之间。",
+      "genres": [
+        {
+          "id": "boom-bap",
+          "name": "Boom Bap",
+          "english": "Boom Bap",
+          "era": "1980 年代末至 1990 年代兴盛",
+          "origin": "美国东海岸等地",
+          "description": "鼓机重放的厚底鼓和硬军鼓构成骨架，短采样循环为说唱留出清晰的位置。",
+          "listen": [
+            "清楚对答的底鼓与军鼓",
+            "短采样循环感",
+            "人声紧贴反拍"
+          ],
+          "song": {
+            "title": "收摊以后",
+            "mode": "song",
+            "prompt": "Early-1990s East Coast boom bap, 91 BPM, dry Mandarin rap with clear diction and syncopated internal rhymes. Heavy kick, hard snare on two and four, dusty original two-bar piano and upright-bass loop with sampler grain, occasional scratch accent. Rap stays forward over a spare verse; keep the hook chanted.",
+            "lyrics": "[Verse]\n卷帘门落下 铺满一地铝光\n小摊主把硬币 倒进空铁罐\n一条街白天挤得没地方转弯\n到凌晨只剩扫帚 在找遗漏的账\n门口纸杯压扁 贴住最后一张单\n楼上传来水声 有人刚下完班\n我把耳机摘下 让军鼓歇一晚\n铁罐碰着台面 自己续了两拍\n\n[Chorus]\n收摊以后 街还在走\n一声两声 回音在后头\n收摊以后 夜慢半拍\n下一盏灯 等我们回来\n\n[Verse]\n塑料凳摞起 露出地上的线\n昨晚那道粉笔 今天还没退完\n把空街分成两边 手指拨过每一栏\n漏掉的节奏 留给明天接着算\n\n[Chorus]\n收摊以后 街还在走\n一声两声 回音在后头\n收摊以后 夜慢半拍\n下一盏灯 等我们回来"
+          },
+          "aliases": [
+            "Boom-Bap"
+          ]
+        },
+        {
+          "id": "trap",
+          "name": "陷阱说唱",
+          "english": "Trap",
+          "era": "2000 年代逐步成形",
+          "origin": "美国南部，尤以亚特兰大为代表",
+          "description": "滑音 808 低频和细碎踩镲拉开上下两端，中间留下宽阔空拍给说唱。",
+          "listen": [
+            "滑音 808 低频",
+            "三连音踩镲滚奏",
+            "半速军鼓与宽阔留白"
+          ],
+          "song": {
+            "title": "隧道倒数",
+            "mode": "song",
+            "prompt": "Southern hip-hop trap with Mandarin rap, 140 BPM in halftime. Long sliding 808 sub notes, sharp clap on beat three, triplet hi-hat rolls, sparse dark two-note bell motif. Stop-start deadpan delivery, a little ad-lib call and response, oversized empty spaces between phrases, then a tight clipped hook.",
+            "lyrics": "[Verse]\n四盏灯 三道弯\n后视镜里的光越缩越窄\n脚下微微一颤 低音把地面推开\n我有一句没说完 留到出口再讲\n\n[Chorus]\n三 二 一 走\n留半拍给我开口\n三 二 一 走\n把回声留在身后\n\n[Verse]\n黑一段 亮一段\n指针每跳一格 我就少讲一半\n出口贴着白光 一闪 一闪\n不用谁来催 我踩过最后一环\n\n[Chorus]\n三 二 一 走\n留半拍给我开口\n三 二 一 走\n把回声留在身后"
+          },
+          "aliases": [
+            "陷阱音乐",
+            "Trap Rap"
+          ]
+        },
+        {
+          "id": "jazz-rap",
+          "name": "爵士说唱",
+          "english": "Jazz Rap",
+          "aliases": [],
+          "origin": "美国，纽约等地",
+          "era": "1980 年代末至 1990 年代兴起",
+          "description": "说唱节拍用爵士录音采样或现场乐手形成和声、短句与律动。爵士元素可以是循环的背景，也可以参与现场即兴。",
+          "listen": [
+            "爵士钢琴或管乐短句",
+            "吸收爵士语汇的贝斯",
+            "保持在前景的押韵"
+          ]
+        },
+        {
+          "id": "g-funk",
+          "name": "G-Funk",
+          "english": "G-Funk",
+          "aliases": [
+            "Gangsta Funk"
+          ],
+          "origin": "美国加利福尼亚",
+          "era": "1990 年代初兴起",
+          "description": "西岸嘻哈将放克乐的低音和合成器音色重新组织成相对舒缓的说唱节拍。常见的高音滑奏和慢摆是这一时期的辨识点。",
+          "listen": [
+            "高音单音合成器滑奏",
+            "圆润而反复的放克贝斯",
+            "从容的中慢速反拍"
+          ]
+        }
+      ],
+      "section": "beats",
+      "sources": [
+        {
+          "label": "史密森尼：嘻哈与说唱选集",
+          "url": "https://americanhistory.si.edu/press/releases/hip-hop-comes-smithsonian"
+        }
+      ]
+    },
+    {
+      "id": "reggae-dub",
+      "name": "牙买加斯卡与雷鬼谱系",
+      "english": "Ska, Reggae & Dub",
+      "color": "#568071",
+      "description": "从斯卡的明亮反拍，经雷鬼乐队与 Dub 录音室，到为音响系统创作的 Dancehall。",
+      "genres": [
+        {
+          "id": "roots-reggae",
+          "name": "根源雷鬼",
+          "english": "Roots Reggae",
+          "era": "1970 年代兴盛",
+          "origin": "牙买加",
+          "description": "低音走向、切分的反拍吉他和 one-drop 鼓点让律动有独特的重心。传统歌词常涉及信仰或社会议题。",
+          "listen": [
+            "反拍吉他扫弦",
+            "第三拍 one-drop 重音",
+            "旋律化贝斯"
+          ],
+          "song": {
+            "title": "街口的水龙头",
+            "mode": "song",
+            "prompt": "1970s Jamaican roots reggae band, roughly 76 BPM. One-drop drums emphasizing beat three, offbeat guitar skank, organ bubble and a prominent melodic electric bass line. Plainspoken English lead, warm harmony answers and an easy live groove. Socially grounded lyrics about neighbors sharing water, no vocal accent imitation.",
+            "lyrics": "[Verse]\nThe water stopped at half past five\nWe brought our empty cans outside\nThe baker waved us to her door\nSaid take your share, we'll find some more\n\n[Chorus]\nPass it down the line, my friend\nLet the last cup reach the end\nPass it down the line tonight\nWe can keep the corner bright\n\n[Verse]\nA little truck came up the hill\nThe queue was long, the block stood still\nWe found a chair for Mr. Ray\nAnd let the children lead the way\n\n[Chorus]\nPass it down the line, my friend\nLet the last cup reach the end\nPass it down the line tonight\nWe can keep the corner bright"
+          },
+          "aliases": [
+            "根源雷吉",
+            "Roots Rock Reggae"
+          ]
+        },
+        {
+          "id": "dub",
+          "name": "Dub",
+          "english": "Dub",
+          "era": "1960 年代末至 1970 年代成形",
+          "origin": "牙买加录音室文化",
+          "description": "贝斯和鼓留在中心，吉他、管乐等片段时隐时现。磁带延迟和弹簧混响让一次击打延伸成新的节拍。",
+          "listen": [
+            "突出的鼓与贝斯",
+            "突然收掉的其他声部",
+            "渐次消散的回声与混响"
+          ],
+          "song": {
+            "title": "空巷回声",
+            "mode": "instrumental",
+            "prompt": "Instrumental 1970s Jamaican dub mixing style, about 75 BPM. Deep melodic bass and dry one-drop drum groove stay central. Drop guitar skank and organ in and out of the mix; every now and then send a snare hit or brief horn stab into tape echo and spring reverb. Bold mixer mutes create real empty space. No lead vocals."
+          },
+          "aliases": [
+            "Dub Music"
+          ]
+        },
+        {
+          "id": "ska",
+          "name": "斯卡",
+          "english": "Ska",
+          "aliases": [
+            "牙买加斯卡"
+          ],
+          "origin": "牙买加",
+          "era": "1950 年代末至 1960 年代初成形",
+          "description": "牙买加早期流行乐把当地律动与美国节奏布鲁斯等元素结合。明亮的管乐和急促反拍支撑起更快的舞步。",
+          "listen": [
+            "轻快的反拍和弦",
+            "活跃的行进贝斯",
+            "管乐短动机交替"
+          ]
+        },
+        {
+          "id": "dancehall",
+          "name": "舞厅雷鬼",
+          "english": "Dancehall",
+          "aliases": [
+            "舞厅音乐",
+            "牙买加舞厅音乐"
+          ],
+          "origin": "牙买加",
+          "era": "1970 年代末至 1980 年代发展",
+          "description": "音响系统里的歌手和说唱式 deejay 可以共享同一个 riddim。1980 年代中期以后，数码制作成为重要一支。",
+          "listen": [
+            "同一个 riddim 上的人声变体",
+            "说唱式 deejay 措辞",
+            "低音和有弹性的鼓组"
+          ]
+        }
+      ],
+      "section": "americas",
+      "sources": [
+        {
+          "label": "联合国教科文组织：牙买加雷鬼",
+          "url": "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398"
+        },
+        {
+          "label": "史密森尼：牙买加流行音乐脉络",
+          "url": "https://folklife.si.edu/magazine/black-history-in-roots-reggae-music"
+        }
+      ]
+    },
+    {
+      "id": "brazilian",
+      "name": "巴西桑巴谱系",
+      "english": "Brazilian Samba Traditions",
+      "color": "#52829a",
+      "description": "用桑巴和波萨诺瓦对照两种声音，从鲜明的集体打击乐走到近距离的吉他切分。",
+      "genres": [
+        {
+          "id": "samba",
+          "name": "里约小编制桑巴",
+          "english": "Rio Small-ensemble Samba",
+          "era": "20 世纪初城市桑巴成形",
+          "origin": "巴西里约热内卢等地",
+          "description": "里约的一种桑巴合奏实践，用人声应答、拨弦和手持打击乐带动小编制现场。",
+          "listen": [
+            "低鼓重音和细密打击乐",
+            "卡瓦基纽切分扫弦",
+            "主唱与合唱应答"
+          ],
+          "song": {
+            "title": "Luz na Calçada",
+            "mode": "song",
+            "prompt": "Brazilian Portuguese small-ensemble Rio samba, around 100 BPM counted in two. Syncopated cavaquinho and seven-string acoustic guitar, surdo low accents, pandeiro and tamborim weave around the melody. Natural lead voice and a community call-and-response chorus. Acoustic street gathering feel, steady momentum.",
+            "lyrics": "[Verse]\nQuando a loja fecha a porta\nTem risada no portão\nUma mesa na calçada\nJá virou roda no chão\n\n[Chorus]\nDeixa a luz da rua acesa\nDeixa a roda continuar\nQuem chegou de mão vazia\nTem lugar pra se sentar\n\n[Verse]\nO vizinho traz dois copos\nEu ajeito o violão\nLá de cima alguém responde\nBatucando no balcão\n\n[Chorus]\nDeixa a luz da rua acesa\nDeixa a roda continuar\nQuem chegou de mão vazia\nTem lugar pra se sentar"
+          },
+          "aliases": [
+            "桑巴",
+            "Samba"
+          ]
+        },
+        {
+          "id": "bossa-nova",
+          "name": "波萨诺瓦",
+          "english": "Bossa Nova",
+          "era": "1950 年代末成形",
+          "origin": "巴西里约热内卢",
+          "description": "吉他在低音和切分和弦之间交替，保留桑巴律动，同时为细腻的变色和弦与轻唱留出空间。",
+          "listen": [
+            "尼龙弦吉他切分",
+            "丰富的延伸和弦",
+            "低音量的人声和轻打击乐"
+          ],
+          "song": {
+            "title": "Maré de Vidro",
+            "mode": "song",
+            "prompt": "Intimate early Brazilian bossa nova, about 116 BPM counted in two. Brazilian Portuguese close soft singing with minimal vibrato. Nylon-string guitar alternates a firm bass pulse with syncopated extended chords. Light brushed percussion and discreet upright bass. A gentle instrumental reply after the first chorus, ending on a single guitar chord.",
+            "lyrics": "[Verse]\nNo vidro da janela\nO mar veio descansar\nA luz ficou pequena\nNa hora de voltar\n\n[Chorus]\nDevagar, maré de vidro\nDeixa a rua se apagar\nNo silêncio mais baixinho\nDá pra ouvir você chegar\n\n[Verse]\nO barco corta a sombra\nSem pressa de tocar o cais\nEu deixo a xícara na mesa\nE a noite pede um pouco mais\n\n[Chorus]\nDevagar, maré de vidro\nDeixa a rua se apagar\nNo silêncio mais baixinho\nDá pra ouvir você chegar"
+          },
+          "aliases": [
+            "巴萨诺瓦",
+            "Bossa"
+          ]
+        },
+        {
+          "id": "samba-enredo",
+          "name": "主题桑巴",
+          "english": "Samba-enredo",
+          "aliases": [
+            "桑巴学校主题曲",
+            "Samba Enredo"
+          ],
+          "origin": "巴西里约热内卢等地的桑巴学校",
+          "era": "20 世纪在狂欢节游行中发展",
+          "description": "一首歌叙述当年游行的主题。持续推进的步伐、醒目的副歌和大型打击乐队让整支队伍能共同唱奏。",
+          "listen": [
+            "大型 bateria 打击乐队",
+            "连续行进的低鼓",
+            "便于集体齐唱的主题副歌"
+          ]
+        }
+      ],
+      "section": "americas",
+      "sources": [
+        {
+          "label": "美国国会图书馆：巴西音乐馆藏",
+          "url": "https://blogs.loc.gov/music/2023/09/brazil-de-mis-amores/"
+        },
+        {
+          "label": "美国国会图书馆：波萨诺瓦录音档案",
+          "url": "https://blogs.loc.gov/now-see-hear/2021/08/from-the-recording-registry-the-girl-from-ipanema-1963/"
+        }
+      ]
+    },
+    {
+      "id": "cuban-salsa",
+      "section": "americas",
+      "name": "古巴舞曲与萨尔萨",
+      "english": "Cuban Dance Music & Salsa",
+      "color": "#b67252",
+      "description": "用古巴本地舞曲与跨地发展的萨尔萨，追踪 clave、反复伴奏和不同编制。",
+      "sources": [
+        {
+          "label": "史密森尼：萨尔萨的跨地音乐传统",
+          "url": "https://americanhistory.si.edu/explore/stories/yomo-toro-cuatro"
+        }
+      ],
+      "genres": [
+        {
+          "id": "son-cubano",
+          "name": "古巴松乐",
+          "english": "Son Cubano",
+          "aliases": [
+            "古巴颂乐",
+            "Cuban Son"
+          ],
+          "origin": "古巴东部，后在哈瓦那传播",
+          "era": "20 世纪初兴盛",
+          "description": "歌唱与舞蹈相伴。传统小编制用 tres 拨弦唱奏，常从叙述性歌段过渡到持续的领唱与合唱问答。",
+          "listen": [
+            "Clave 节奏框架",
+            "Tres 的循环拨弦",
+            "领唱与合唱反复问答"
+          ]
+        },
+        {
+          "id": "mambo",
+          "name": "曼波",
+          "english": "Mambo",
+          "aliases": [],
+          "origin": "古巴发展，在墨西哥和美国等地传播",
+          "era": "1940–50 年代兴盛",
+          "description": "在本图鉴所选的大乐队曼波里，铜管和萨克斯用分层切分乐句彼此呼应，打击乐把强弱交错拉成舞步。",
+          "listen": [
+            "铜管与萨克斯声部切分",
+            "康加鼓和牛铃",
+            "短句反复与突出的全乐队重音"
+          ]
+        },
+        {
+          "id": "salsa",
+          "name": "萨尔萨",
+          "english": "Salsa",
+          "aliases": [
+            "萨尔萨舞曲",
+            "莎莎"
+          ],
+          "origin": "纽约与加勒比音乐网络",
+          "era": "1960 年代末至 1970 年代兴盛",
+          "description": "纽约的波多黎各、古巴和其他加勒比音乐家发展出跨地域的舞曲场景，吸收了 son montuno、曼波、爵士等语汇。",
+          "listen": [
+            "Clave 与切分低音",
+            "钢琴反复音型和管乐段落",
+            "领唱与合唱问答"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "west-african-pop",
+      "section": "africa",
+      "name": "西非高生活与城市流行",
+      "english": "Highlife & West African Pop",
+      "color": "#88843d",
+      "description": "从加纳高生活的舞厅和吉他合奏，走向尼日利亚的大乐队律动和当代录音制作。",
+      "sources": [
+        {
+          "label": "加纳旅游、文化与创意艺术部：音乐传统",
+          "url": "https://www.motcca.gov.gh/music/"
+        }
+      ],
+      "genres": [
+        {
+          "id": "highlife",
+          "name": "高生活音乐",
+          "english": "Highlife",
+          "aliases": [
+            "高生活",
+            "高莱夫"
+          ],
+          "origin": "加纳、尼日利亚等西非沿海地区",
+          "era": "20 世纪上半叶发展",
+          "description": "舞厅乐队和吉他乐队都形成了高生活的实践。切分的高音吉他和富于旋律的铜管可以轮流成为焦点。",
+          "listen": [
+            "切分的吉他短句",
+            "层层相扣的打击乐节奏",
+            "旋律清楚的唱句或铜管"
+          ]
+        },
+        {
+          "id": "afrobeat",
+          "name": "非洲节拍",
+          "english": "Afrobeat",
+          "aliases": [
+            "Afro-beat",
+            "非洲节拍乐"
+          ],
+          "origin": "尼日利亚及加纳音乐网络",
+          "era": "1960 年代末至 1970 年代形成",
+          "description": "由拉各斯等地的乐队发展出的大编制律动，结合高生活、爵士和放克等语汇。常经过漫长的器乐铺陈再引入人声。",
+          "listen": [
+            "多层长时重复的乐队律动",
+            "长段铜管句与即兴",
+            "领唱与合唱或政治叙述"
+          ],
+          "sources": [
+            {
+              "label": "Dosunmu：Afrobeat 的风格与场景研究",
+              "url": "https://eprints-prod-01.library.pitt.edu/10261/"
+            }
+          ]
+        },
+        {
+          "id": "afrobeats",
+          "name": "西非当代流行",
+          "english": "Afrobeats",
+          "aliases": [
+            "非洲流行节拍"
+          ],
+          "origin": "尼日利亚、加纳及其侨民网络",
+          "era": "2000 年代以来兴起",
+          "description": "Afrobeats 是多种当代西非流行声音的通称。本条聚焦节拍程序化、突出旋律主唱的单曲制作。",
+          "listen": [
+            "有切分的程序化打击乐",
+            "带旋律的短句副歌",
+            "贝斯与键盘让出人声空间"
+          ],
+          "sources": [
+            {
+              "label": "The Black Scholar：加纳、尼日利亚与 Afrobeats 的声音美学",
+              "url": "https://doi.org/10.1080/00064246.2024.2364572"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "south-african-dance",
+      "section": "africa",
+      "name": "南非都会舞曲",
+      "english": "South African Urban Dance",
+      "color": "#6d8274",
+      "description": "对照约翰内斯堡、德班与豪登省舞池的发展，听鼓机、反复人声和低频如何随场景变化。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "kwaito",
+          "name": "夸伊托",
+          "english": "Kwaito",
+          "aliases": [
+            "克韦托"
+          ],
+          "origin": "南非约翰内斯堡与索韦托等都会区",
+          "era": "1990 年代初兴起",
+          "description": "DJ 和制作人重组速度偏慢的浩室节拍，配合街区语言的口号式人声和简洁的低音。",
+          "listen": [
+            "速度放缓的浩室脉冲",
+            "口语式重复唱句",
+            "反拍拍手与圆润低音"
+          ],
+          "sources": [
+            {
+              "label": "南非国际传统音乐图书馆期刊：Kwaito 历史研究",
+              "url": "https://journal.ru.ac.za/index.php/africanmusic/article/view/2529"
+            }
+          ]
+        },
+        {
+          "id": "gqom",
+          "name": "Gqom",
+          "english": "Gqom",
+          "aliases": [
+            "德班 Gqom"
+          ],
+          "origin": "南非德班",
+          "era": "2010 年代初兴起",
+          "description": "用有空隙的强力底鼓与反复的打击乐图形构成舞池张力。暗色合成器与简短的人声可插在空拍里。",
+          "listen": [
+            "偏离四拍恒定落点的底鼓",
+            "暗色且稀疏的合成器",
+            "反复打击与突然断开的空隙"
+          ],
+          "sources": [
+            {
+              "label": "Journal of the Musical Arts in Africa：Gqom 历史研究",
+              "url": "https://www.ajol.info/index.php/jmaa/article/view/224123"
+            }
+          ]
+        },
+        {
+          "id": "amapiano",
+          "name": "Amapiano",
+          "english": "Amapiano",
+          "aliases": [
+            "阿马皮亚诺"
+          ],
+          "origin": "南非豪登省，包括比勒陀利亚、约翰内斯堡及周边",
+          "era": "2010 年代兴起",
+          "description": "缓速电子节拍、键盘和弦与层次丰富的打击乐相遇。常见的 log drum 在中低频通过滑动音高和切分形成独立乐句。",
+          "listen": [
+            "Log drum 的滑动低音",
+            "松散交错的沙锤与鼓",
+            "柔和键盘和弦与渐次叠加的声部"
+          ],
+          "sources": [
+            {
+              "label": "比勒陀利亚大学：Amapiano 与南非城市文化研究",
+              "url": "https://repository.up.ac.za/bitstreams/6f82dab5-746e-4017-ac0c-1218153d6a21/download"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "western-classical",
+      "section": "traditions",
+      "name": "欧洲古典器乐",
+      "english": "Western Classical Instrumental Music",
+      "color": "#6a7689",
+      "description": "这一支按器乐写作与演奏语言选取典型范式。时期之间有重叠，也包含许多其他体裁。",
+      "sources": [
+        {
+          "label": "美国国会图书馆：音乐史原始文献",
+          "url": "https://www.loc.gov/collections/moldenhauer-archives/articles-and-essays/guide-to-archives/music-history/"
+        }
+      ],
+      "genres": [
+        {
+          "id": "baroque-instrumental",
+          "name": "巴洛克器乐",
+          "english": "Baroque Instrumental Music",
+          "aliases": [
+            "巴罗克",
+            "Baroque"
+          ],
+          "origin": "欧洲意大利、德语区、法国等地",
+          "era": "约 17 世纪至 18 世纪中叶",
+          "description": "通奏低音、重复材料和独奏与合奏的反差在许多巴洛克器乐作品里并存。声部怎样对答比速度本身更容易辨认。",
+          "listen": [
+            "有持续支撑的低音声部",
+            "上声部装饰与模仿",
+            "独奏、合奏或动机回返"
+          ]
+        },
+        {
+          "id": "classical-period-instrumental",
+          "name": "古典主义器乐",
+          "english": "Classical-period Instrumental Music",
+          "aliases": [
+            "维也纳古典乐派",
+            "Classical Period"
+          ],
+          "origin": "欧洲中部，维也纳等地",
+          "era": "约 18 世纪中叶至 19 世纪初",
+          "description": "清楚的乐句和主题对比支撑许多奏鸣曲、四重奏和交响曲。发展段可以拆开主题，再让它以可辨识的方式回归。",
+          "listen": [
+            "句法清楚的主题",
+            "可辨识的和声终止",
+            "主题对比、转调和再现"
+          ]
+        },
+        {
+          "id": "romantic-instrumental",
+          "name": "浪漫主义器乐",
+          "english": "Romantic Instrumental Music",
+          "aliases": [
+            "浪漫派",
+            "Romantic Period"
+          ],
+          "origin": "欧洲多个音乐中心",
+          "era": "19 世纪为主",
+          "description": "钢琴独奏、室内乐和管弦乐用更长的旋律、半音和声、速度弹性与音色变化塑造叙事。作品跨度很大。",
+          "listen": [
+            "可伸缩的旋律呼吸",
+            "变化的力度与织体",
+            "丰富的半音和声"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinese-instrumental",
+      "section": "traditions",
+      "name": "中国传统器乐",
+      "english": "Chinese Instrumental Traditions",
+      "color": "#75834d",
+      "description": "从古琴独奏到丝竹乐社和地方合奏，按有独立曲目与演奏实践的传统选取入口。",
+      "sources": [],
+      "genres": [
+        {
+          "id": "guqin",
+          "name": "古琴琴乐",
+          "english": "Guqin Music",
+          "aliases": [
+            "古琴",
+            "琴乐",
+            "Qin"
+          ],
+          "origin": "中国，流传于多地琴派",
+          "era": "传统可追溯至古代，历代持续发展",
+          "description": "七弦琴独奏常以散音、泛音和按音的对照展开。音与音之间的移指、摩擦和停顿都构成可聆听的细节。",
+          "listen": [
+            "散音、泛音与按音交替",
+            "按弦移指带出的滑音",
+            "留白多、句长有弹性"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：古琴及其音乐",
+              "url": "https://ich.unesco.org/en/RL/guqin-and-its-music-00061?lang=en"
+            }
+          ]
+        },
+        {
+          "id": "jiangnan-sizhu",
+          "name": "江南丝竹",
+          "english": "Jiangnan Sizhu",
+          "aliases": [
+            "江南絲竹",
+            "Jiangnan Silk and Bamboo"
+          ],
+          "origin": "中国长江下游，以上海、苏南、浙北等地为代表",
+          "era": "明清以来发展，近代城市乐社发扬",
+          "description": "弦乐与竹制吹奏乐器围绕共同曲调，以各自的装饰、节奏和音区形成多线合奏。",
+          "listen": [
+            "二胡与笛、箫等交织",
+            "同一旋律出现不同装饰",
+            "小合奏里彼此让位"
+          ],
+          "sources": [
+            {
+              "label": "中国非遗数字博物馆：江南丝竹",
+              "url": "https://www.ihchina.cn/project_details/12529/"
+            }
+          ]
+        },
+        {
+          "id": "guangdong-music",
+          "name": "广东音乐",
+          "english": "Guangdong Music",
+          "aliases": [
+            "粤乐",
+            "Cantonese Instrumental Music"
+          ],
+          "origin": "中国珠江三角洲",
+          "era": "清末民初以后以地方器乐合奏发展",
+          "description": "高胡的明亮音色与扬琴、秦琴等声部配合。曲调往往短而鲜活，演奏可用装饰音扩展旋律轮廓。",
+          "listen": [
+            "高胡在高音区引领",
+            "扬琴敲击声和拨弦声",
+            "明亮而灵活的旋律装饰"
+          ],
+          "sources": [
+            {
+              "label": "中国非遗数字博物馆：广东音乐",
+              "url": "https://www.ihchina.cn/project_details/12551"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinese-opera",
+      "section": "traditions",
+      "name": "中国戏曲",
+      "english": "Chinese Opera Traditions",
+      "color": "#aa5754",
+      "description": "从曲牌、板式、念白和锣鼓进入地方剧种，演出传统也包含身段和舞台程式。",
+      "sources": [
+        {
+          "label": "联合国教科文组织：中国非遗名录",
+          "url": "https://ich.unesco.org/en/state/china-CN?cp=CN&info=elements-on-the-lists&topic=en-state"
+        }
+      ],
+      "genres": [
+        {
+          "id": "kunqu",
+          "name": "昆曲",
+          "english": "Kunqu Opera",
+          "aliases": [
+            "昆剧",
+            "昆腔",
+            "Kun Opera"
+          ],
+          "origin": "中国江南，昆山一带为早期发源地",
+          "era": "明代成熟，明清广泛传播",
+          "description": "用曲牌组织唱段，唱腔细腻悠长，笛、箫等伴奏托住字音和拖腔。演唱与身段、剧本文辞相联。",
+          "listen": [
+            "长而有层次的拖腔",
+            "以笛声衬托唱句",
+            "一组曲牌组织的场景"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：昆曲",
+              "url": "https://ich.unesco.org/en/RL/kun-qu-opera-00004"
+            }
+          ]
+        },
+        {
+          "id": "peking-opera",
+          "name": "京剧",
+          "english": "Peking Opera",
+          "aliases": [
+            "京戏",
+            "Beijing Opera",
+            "Jingju"
+          ],
+          "origin": "中国北京，并吸收来自多地的声腔",
+          "era": "19 世纪定型",
+          "description": "西皮、二黄等声腔通过不同板式展开。京胡和锣鼓既衬托歌唱，也提示角色、动作和场景的变化。",
+          "listen": [
+            "京胡跟随或补充唱腔",
+            "锣鼓点提示舞台动作",
+            "同一声腔下不同速度板式"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：京剧",
+              "url": "https://ich.unesco.org/en/RL/peking-opera-00418"
+            }
+          ]
+        },
+        {
+          "id": "cantonese-opera",
+          "name": "粤剧",
+          "english": "Cantonese Opera",
+          "aliases": [
+            "广府大戏",
+            "Yueju (Cantonese Opera)"
+          ],
+          "origin": "中国广东、香港、澳门及海外粤语社群",
+          "era": "清代发展，20 世纪广泛传播",
+          "description": "唱、念、做、打共同构成演出。粤语唱念的字音与梆黄等声腔、牌子和锣鼓经配合。",
+          "listen": [
+            "粤语唱腔与念白",
+            "梆黄等板腔变化",
+            "高音拉弦和锣鼓引导动作"
+          ],
+          "sources": [
+            {
+              "label": "联合国教科文组织：粤剧",
+              "url": "https://ich.unesco.org/en/RL/cantonese-opera-00203"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hindustani",
+      "section": "traditions",
+      "name": "北印度拉格声乐",
+      "english": "Hindustani Vocal Traditions",
+      "color": "#9a6c48",
+      "description": "以拉格的旋律规范和塔拉的循环节奏为参照，比较几种不同的声乐传统。",
+      "sources": [
+        {
+          "label": "Darbar 音乐节：北印度古典声乐演出格式",
+          "url": "https://darbar.org/performance-format-for-hindustani-classical-vocals-elements-of-a-classical-recital/"
+        },
+        {
+          "label": "Darbar 音乐节：图姆里与轻古典声乐",
+          "url": "https://darbar.org/an-introduction-to-light-classical-thumri-dadra-and-other-styles/"
+        }
+      ],
+      "genres": [
+        {
+          "id": "dhrupad",
+          "name": "德鲁帕德",
+          "english": "Dhrupad",
+          "aliases": [
+            "德鲁帕德唱法",
+            "达鲁帕德"
+          ],
+          "origin": "北印度",
+          "era": "至迟在 16 世纪形成重要传统",
+          "description": "一个完整呈现往往从展开拉格的无固定拍引子进入有节奏的作曲段。厚实的鼓音和持续音让人声线条格外清楚。",
+          "listen": [
+            "慢慢展开的 alap",
+            "Tanpura 持续音",
+            "有拍段中的 pakhawaj 双面鼓"
+          ]
+        },
+        {
+          "id": "khayal",
+          "name": "卡雅尔",
+          "english": "Khayal",
+          "aliases": [
+            "卡亚尔",
+            "Khyāl",
+            "Khyal"
+          ],
+          "origin": "北印度",
+          "era": "18 世纪发展成重要声乐形式",
+          "description": "围绕预作的短歌曲扩展旋律和节奏，即兴的速度、组合和弹性突出。一个演出可以先慢后快。",
+          "listen": [
+            "变形并回到短小固定唱句",
+            "塔布拉鼓提示循环落点",
+            "快速旋律跑句与滑音"
+          ]
+        },
+        {
+          "id": "thumri",
+          "name": "图姆里",
+          "english": "Thumri",
+          "aliases": [
+            "图姆丽",
+            "Thumrī"
+          ],
+          "origin": "北印度，勒克瑙与瓦拉纳西等地",
+          "era": "19 世纪以来广泛发展",
+          "description": "轻古典声乐强调歌词的情感和语义。演唱者会对同一句词反复换重音、速度和装饰，旋律可灵活处理相近的拉格语汇。",
+          "listen": [
+            "同一句词的多次演绎",
+            "以装饰音和滑音塑造语气",
+            "伴奏对唱句作出回应"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gamelan",
+      "section": "traditions",
+      "name": "印尼甘美兰",
+      "english": "Indonesian Gamelan",
+      "color": "#638072",
+      "description": "甘美兰既指合奏也指乐器组合，本图鉴对照中爪哇宫廷传统和巴厘岛的一种具体合奏风格。",
+      "sources": [
+        {
+          "label": "联合国教科文组织：甘美兰音乐传统",
+          "url": "https://ich.unesco.org/en/RL/gamelan-01607"
+        }
+      ],
+      "genres": [
+        {
+          "id": "central-javanese-court-gamelan",
+          "name": "中爪哇宫廷甘美兰",
+          "english": "Central Javanese Court Gamelan",
+          "aliases": [
+            "中爪哇甘美兰"
+          ],
+          "origin": "印度尼西亚，中爪哇日惹与梭罗等地",
+          "era": "历史传统延续至今",
+          "description": "乐队围绕旋律骨架安排不同密度的音型。大锣和较小的锣在循环中各有位置，精细装饰常与稳健的结构同在。",
+          "listen": [
+            "大锣标出循环层次",
+            "不同密度的金属琴声部",
+            "有空间感的延音与鼓信号"
+          ]
+        },
+        {
+          "id": "gong-kebyar",
+          "name": "巴厘岛贡克比亚尔",
+          "english": "Balinese Gong Kebyar",
+          "aliases": [
+            "贡格比亚尔",
+            "Gong Kebyar"
+          ],
+          "origin": "印度尼西亚巴厘岛",
+          "era": "20 世纪初兴起",
+          "description": "这一类巴厘甘美兰擅长强弱、速度与织体的突变。互锁声部把快速音型分给多名乐手，汇成同一条听觉线。",
+          "listen": [
+            "互锁的 kotekan 音型",
+            "力度和速度骤变",
+            "成对金属琴造成的音色拍频"
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "chicago-house",
+      "to": "deep-house",
+      "kind": "influence",
+      "note": "早期浩室的四拍脉冲延续下来，深浩室更突出爵士与灵魂乐色彩的和声。"
+    },
+    {
+      "from": "bebop",
+      "to": "hard-bop",
+      "kind": "influence",
+      "note": "小编制比博普的即兴和快速和声是硬波普的基础，后者更突出布鲁斯与福音乐语汇。"
+    },
+    {
+      "from": "delta-blues",
+      "to": "chicago-blues",
+      "kind": "influence",
+      "note": "来自密西西比的音乐家把滑音与歌唱问答带进芝加哥，扩音改变了乐队的声音。"
+    },
+    {
+      "from": "chicago-blues",
+      "to": "blues-rock",
+      "kind": "influence",
+      "note": "电声布鲁斯的弯音、循环和应答进入了摇滚的高音量编制。"
+    },
+    {
+      "from": "punk-rock",
+      "to": "thrash-metal",
+      "kind": "influence",
+      "note": "硬核朋克的速度和冲击力是激流金属的来源之一。"
+    },
+    {
+      "from": "traditional-heavy-metal",
+      "to": "doom-metal",
+      "kind": "influence",
+      "note": "早期重金属的低音区、厚失真和缓慢反复乐句成为厄运金属重要的声音来源。"
+    },
+    {
+      "from": "ska",
+      "to": "roots-reggae",
+      "kind": "influence",
+      "note": "牙买加流行音乐经由 rocksteady 等过渡，保留了反拍重心，节奏组的落点继续演变。"
+    },
+    {
+      "from": "roots-reggae",
+      "to": "dub",
+      "kind": "influence",
+      "note": "Dub 从包括根源雷鬼在内的录音制作中抽出鼓、贝斯与片段，在混音台上重组。"
+    },
+    {
+      "from": "dancehall",
+      "to": "jungle",
+      "kind": "influence",
+      "note": "英国丛林舞曲借鉴牙买加音响系统的低音、deejay 声线和节拍语汇。"
+    },
+    {
+      "from": "funk",
+      "to": "g-funk",
+      "kind": "influence",
+      "note": "G-Funk 把放克，尤其是 P-Funk 的低音与合成器语汇放进西岸说唱制作。"
+    },
+    {
+      "from": "southern-soul",
+      "to": "neo-soul",
+      "kind": "influence",
+      "note": "新灵魂乐延续了早期灵魂乐的唱腔与应答，另吸收爵士和嘻哈制作语汇。"
+    },
+    {
+      "from": "son-cubano",
+      "to": "salsa",
+      "kind": "influence",
+      "note": "萨尔萨广泛使用古巴 son 与 son montuno 的节拍、伴奏和领唱问答。"
+    },
+    {
+      "from": "mambo",
+      "to": "salsa",
+      "kind": "influence",
+      "note": "曼波的铜管编排和切分语言是萨尔萨大乐队声音的来源之一。"
+    },
+    {
+      "from": "highlife",
+      "to": "afrobeat",
+      "kind": "influence",
+      "note": "高生活的合奏和舞曲语汇与放克、爵士一起进入 Afrobeat。"
+    },
+    {
+      "from": "samba",
+      "to": "bossa-nova",
+      "kind": "influence",
+      "note": "波萨诺瓦吉他将桑巴的低音与切分压缩到近距离的伴奏中。"
+    },
+    {
+      "from": "swing",
+      "to": "bebop",
+      "kind": "compare",
+      "note": "同样有摇摆八分与行进贝斯，可以对照大乐队舞厅与高速小编制即兴。"
+    },
+    {
+      "from": "bebop",
+      "to": "bossa-nova",
+      "kind": "compare",
+      "note": "两者都用丰富和声，旋律密度与伴奏节奏相差很大。"
+    },
+    {
+      "from": "cool-jazz",
+      "to": "hard-bop",
+      "kind": "compare",
+      "note": "对照管乐力度、鼓的存在感与声部留白。"
+    },
+    {
+      "from": "modal-jazz",
+      "to": "bebop",
+      "kind": "compare",
+      "note": "比较和声变换速度如何影响即兴的句法。"
+    },
+    {
+      "from": "classic-blues",
+      "to": "delta-blues",
+      "kind": "compare",
+      "note": "比较城市剧场乐队和原声吉他独唱如何回应唱腔。"
+    },
+    {
+      "from": "punk-rock",
+      "to": "shoegaze",
+      "kind": "compare",
+      "note": "都可用强失真，朋克强调拨弦与反拍，盯鞋摇滚把失真叠为音墙。"
+    },
+    {
+      "from": "psychedelic-rock",
+      "to": "shoegaze",
+      "kind": "compare",
+      "note": "都能用效果处理扩展空间，听段落是否以长器乐即兴或层叠吉他构成。"
+    },
+    {
+      "from": "grunge",
+      "to": "punk-rock",
+      "kind": "compare",
+      "note": "比较粗粝的吉他和短句唱法，注意速度与厚重感的变化。"
+    },
+    {
+      "from": "grunge",
+      "to": "doom-metal",
+      "kind": "compare",
+      "note": "慢速重吉他的重量相近，歌曲结构与声线通常不同。"
+    },
+    {
+      "from": "shoegaze",
+      "to": "synth-pop",
+      "kind": "compare",
+      "note": "对照以层叠吉他与电子音色塑造歌曲质地的不同方式。"
+    },
+    {
+      "from": "deep-house",
+      "to": "detroit-techno",
+      "kind": "compare",
+      "note": "在共同四拍底鼓之上，对照灵魂乐式和声与持续的音序器动机。"
+    },
+    {
+      "from": "detroit-techno",
+      "to": "synth-pop",
+      "kind": "compare",
+      "note": "都可用鼓机和合成器，舞池长段落与短曲副歌的推进不同。"
+    },
+    {
+      "from": "deep-house",
+      "to": "neo-soul",
+      "kind": "compare",
+      "note": "两者都可用爵士色彩的电钢琴和弦，比较四拍舞池与松弛的拖拍律动。"
+    },
+    {
+      "from": "jungle",
+      "to": "dub",
+      "kind": "compare",
+      "note": "都能让低音成为独立前景，鼓型的速度和留白方式不同。"
+    },
+    {
+      "from": "ambient",
+      "to": "dub",
+      "kind": "compare",
+      "note": "对照两者怎样通过延音、回声和声部进出表现空间。"
+    },
+    {
+      "from": "boom-bap",
+      "to": "trap",
+      "kind": "compare",
+      "note": "对照硬军鼓与短循环，和半速军鼓、808 滑音与密集踩镲。"
+    },
+    {
+      "from": "boom-bap",
+      "to": "jazz-rap",
+      "kind": "compare",
+      "note": "比较采样式鼓组骨架，注意爵士和声或现场演奏在爵士说唱中的比重。"
+    },
+    {
+      "from": "boom-bap",
+      "to": "neo-soul",
+      "kind": "compare",
+      "note": "对照采样式反拍与现场节奏组怎样围绕主唱留空。"
+    },
+    {
+      "from": "trap",
+      "to": "contemporary-rnb",
+      "kind": "compare",
+      "note": "对照程序鼓、低频留白和说唱或旋律演唱如何占用相同空间。"
+    },
+    {
+      "from": "synth-pop",
+      "to": "mandopop-ballad",
+      "kind": "compare",
+      "note": "比较副歌用合成器推起与用钢琴、弦乐推进的差异。"
+    },
+    {
+      "from": "synth-pop",
+      "to": "dance-pop",
+      "kind": "compare",
+      "note": "两个标签在一些单曲上会重叠，可以比较合成器音色与舞池节拍各自的比重。"
+    },
+    {
+      "from": "city-pop",
+      "to": "funk",
+      "kind": "compare",
+      "note": "一部分日本城市流行录音借用了放克式电贝斯与切分吉他。"
+    },
+    {
+      "from": "contemporary-rnb",
+      "to": "neo-soul",
+      "kind": "compare",
+      "note": "同样突出唱腔和律动，比较程序化鼓组与偏松弛的现场声部。"
+    },
+    {
+      "from": "contemporary-rnb",
+      "to": "mandopop-ballad",
+      "kind": "compare",
+      "note": "贴耳演唱可以出现在两者中，比较节拍留白与弦乐推动的副歌。"
+    },
+    {
+      "from": "chicago-blues",
+      "to": "southern-soul",
+      "kind": "compare",
+      "note": "比较电声乐队的反拍，以及口琴或人声、铜管怎样形成应答。"
+    },
+    {
+      "from": "roots-reggae",
+      "to": "dancehall",
+      "kind": "compare",
+      "note": "比较乐队连续演奏与多个歌手共享同一 riddim 的做法。"
+    },
+    {
+      "from": "dub",
+      "to": "detroit-techno",
+      "kind": "compare",
+      "note": "比较用混响、静音制造空间和用滤波、声部叠加改变机器律动。"
+    },
+    {
+      "from": "samba",
+      "to": "samba-enredo",
+      "kind": "compare",
+      "note": "两者同属桑巴传统，小编制与游行打击乐队的声音规模和唱段功能不同。"
+    },
+    {
+      "from": "samba",
+      "to": "salsa",
+      "kind": "compare",
+      "note": "两者都有多层切分与领唱应答，听桑巴与基于 clave 的不同节奏组织。"
+    },
+    {
+      "from": "highlife",
+      "to": "son-cubano",
+      "kind": "compare",
+      "note": "对照拨弦短句和弦乐在两种合奏中如何提供节奏与旋律。"
+    },
+    {
+      "from": "afrobeat",
+      "to": "afrobeats",
+      "kind": "compare",
+      "note": "两个英文名只差一个 s，可以听长段乐队即兴与单曲式流行制作的差别。"
+    },
+    {
+      "from": "afrobeats",
+      "to": "dancehall",
+      "kind": "compare",
+      "note": "部分制作共享程序鼓与加勒比节奏语汇，具体作品的节奏型多样。"
+    },
+    {
+      "from": "bluegrass",
+      "to": "honky-tonk-country",
+      "kind": "compare",
+      "note": "对照原声弦乐分工和舞池上的带电伴奏。"
+    },
+    {
+      "from": "honky-tonk-country",
+      "to": "nashville-sound",
+      "kind": "compare",
+      "note": "同属乡村歌曲传统，比较钢棒吉他填句和弦乐、合唱所占的位置。"
+    },
+    {
+      "from": "baroque-instrumental",
+      "to": "classical-period-instrumental",
+      "kind": "compare",
+      "note": "对照通奏低音、复调写作与较清楚的主题句法。"
+    },
+    {
+      "from": "classical-period-instrumental",
+      "to": "romantic-instrumental",
+      "kind": "compare",
+      "note": "许多体裁延续下来，可以比较句法、和声密度与速度弹性。"
+    },
+    {
+      "from": "guqin",
+      "to": "jiangnan-sizhu",
+      "kind": "compare",
+      "note": "对照独奏里停顿和移指的空间，与合奏中同曲调被多件乐器装饰的方式。"
+    },
+    {
+      "from": "jiangnan-sizhu",
+      "to": "guangdong-music",
+      "kind": "compare",
+      "note": "两者都是地方小合奏传统，比较吹弦交织和高胡、扬琴的明亮前景。"
+    },
+    {
+      "from": "kunqu",
+      "to": "peking-opera",
+      "kind": "compare",
+      "note": "比较曲牌组织唱段与按照板式发展声腔的做法。"
+    },
+    {
+      "from": "peking-opera",
+      "to": "cantonese-opera",
+      "kind": "compare",
+      "note": "比较板腔与锣鼓的用法，也可听不同语音如何落进唱腔。"
+    },
+    {
+      "from": "guangdong-music",
+      "to": "cantonese-opera",
+      "kind": "compare",
+      "note": "在同一区域对照器乐曲和戏曲伴奏的功能及高音拉弦音色。"
+    },
+    {
+      "from": "dhrupad",
+      "to": "khayal",
+      "kind": "compare",
+      "note": "都发展拉格，比较铺陈速度、有拍段和打击乐伴奏。"
+    },
+    {
+      "from": "khayal",
+      "to": "thumri",
+      "kind": "compare",
+      "note": "对照围绕拉格展开的即兴和围绕同一句歌词改变表情的做法。"
+    },
+    {
+      "from": "central-javanese-court-gamelan",
+      "to": "gong-kebyar",
+      "kind": "compare",
+      "note": "比较锣标示的循环、声部互锁的密度与速度、力度变化。"
+    },
+    {
+      "from": "kwaito",
+      "to": "chicago-house",
+      "kind": "compare",
+      "note": "对照四拍舞池语言和南非都会场景里放慢速度、加入口语人声后的做法。"
+    },
+    {
+      "from": "kwaito",
+      "to": "gqom",
+      "kind": "compare",
+      "note": "两者共享南非舞池与街区的文化背景，可以比较规则的浩室脉冲与更碎、更重的底鼓。"
+    },
+    {
+      "from": "gqom",
+      "to": "amapiano",
+      "kind": "compare",
+      "note": "对照德班舞曲的空拍和重击，与 Amapiano 的键盘和弦、摇摆打击及滑动低音。"
     }
   ]
 }

@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f5f3ea">
   <meta name="description" content="从流派到子风格，边听边分辨音乐中的节奏、音色与编制。">
   <title>Music Taxonomy · 音乐风格图鉴</title>
-  <link rel="stylesheet" href="./assets/style.css?v=1">
-  <script type="module" src="./assets/app.js?v=1"></script>
+  <link rel="stylesheet" href="./assets/style.css?v=2">
+  <script type="module" src="./assets/app.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#atlas">跳到图鉴</a>
@@ -31,10 +31,13 @@
     <section class="atlas wrap" id="atlas" aria-labelledby="atlas-title">
       <div class="atlas-heading">
         <div><h2 id="atlas-title">风格索引</h2><p id="catalog-count" class="index-caption" aria-live="polite"></p></div>
-        <div class="search-box">
-          <span class="glass" aria-hidden="true"></span>
-          <label class="visually-hidden" for="search">搜索风格、乐器或听辨特征</label>
-          <input id="search" type="search" placeholder="搜索风格或关键词" autocomplete="off">
+        <div class="atlas-controls">
+          <div class="search-box">
+            <span class="glass" aria-hidden="true"></span>
+            <label class="visually-hidden" for="search">搜索风格、别名、地区或听辨特征</label>
+            <input id="search" type="search" placeholder="搜索风格、别名或关键词" autocomplete="off">
+          </div>
+          <label class="audio-filter"><input id="audio-only" type="checkbox"> 索引仅显示有试听的风格</label>
         </div>
       </div>
       <div class="atlas-grid">
@@ -46,9 +49,10 @@
     <section id="method" class="method wrap" aria-labelledby="method-title">
       <h2 id="method-title">这张图怎么读</h2>
       <div class="method-copy">
-        <p>树的路径是「音乐 → 曲风家族 → 子风格」。每个子风格有一个主要入口，方便浏览。跨流派的联系通过「相关风格」串起来，例如 Deep House 与 Neo-soul 都可以听到爵士和声的影响。</p>
-        <p>发源地、兴盛年代和听辨特征帮助你建立坐标。图鉴里的 Mureka 样曲用来突出特定的节奏、编制或制作方式。真实音乐的流派边界会重叠，也会随时间变化。</p>
-        <p class="sources"><a href="https://support.discogs.com/hc/en-us/articles/360005055213-Database-Guidelines-9-Genres-Styles">Discogs 分类</a><a href="https://musicbrainz.org/genres">MusicBrainz 术语</a><a href="https://arxiv.org/abs/1612.01840">FMA 数据集论文</a></p>
+        <p>索引路径由「分区 → 家族 → 风格」组成。分区提供浏览入口，家族承载曲风谱系或演奏传统，末级风格提供可听辨的范例。地区、时期和中英文别名可以跨分区查找。</p>
+        <p>「影响了」和「受其影响」标出音乐语言怎样传递。「对照听」指出适合比较的节奏、音色或编制，例如深浩室与新灵魂乐的电钢琴和声。</p>
+        <p>Mureka 样曲用来突出条目的声音特征。各条目和家族的资料链接提供历史、演奏或录音背景。</p>
+        <p class="sources"><a href="https://support.discogs.com/hc/en-us/articles/360005055213-Database-Guidelines-9-Genres-Styles">Discogs 分类</a><a href="https://musicbrainz.org/genres">MusicBrainz 术语</a><a href="https://arxiv.org/abs/1612.01840">FMA 数据集论文</a><a href="https://www.w3.org/TR/skos-reference/#semantic-relations">SKOS 关系模型</a></p>
       </div>
     </section>
   </main>

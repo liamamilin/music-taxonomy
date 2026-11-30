@@ -1,6 +1,7 @@
 const index = document.querySelector('#index');
 const detail = document.querySelector('#detail');
 const search = document.querySelector('#search');
+const audioOnly = document.querySelector('#audio-only');
 const count = document.querySelector('#catalog-count');
 
 function element(tag, className, content) {
@@ -62,6 +63,7 @@ function genreLink(genre, className) {
 
 function trackCard(genre, track) {
   const song = genre.song;
+  if (!song) return element('p', 'track-pending', '样曲待制作');
   const card = element('section', 'track');
   card.setAttribute('aria-label', '样曲');
   const mark = element('span', 'track-mark', '♫');
@@ -89,36 +91,63 @@ function trackCard(genre, track) {
   return card;
 }
 
-function renderDetail(genre, genres, tracks) {
-  const { family, song } = genre;
-  const path = element('p', 'breadcrumb', `音乐 / ${family.name}`);
+function relatedSection(links) {
+  const block = element('section', 'related-block');
+  const list = element('ul', 'related');
+  for (const { genre, label, note } of links) {
+    const item = element('li');
+    const heading = element('div', 'relation-heading');
+    heading.append(element('span', 'relation-label', label), genreLink(genre, ''));
+    item.append(heading, element('p', 'relation-note', note));
+    list.append(item);
+  }
+  block.append(element('h4', '', '风格之间的联系'), list);
+  return block;
+}
+
+function sourceList(sources) {
+  const group = element('details', 'details-notes');
+  const list = element('ul', 'reference-list');
+  for (const { label, url } of sources) {
+    const item = element('li');
+    const link = element('a', '', label);
+    link.href = url;
+    item.append(link);
+    list.append(item);
+  }
+  group.append(element('summary', '', '查阅资料'), list);
+  return group;
+}
+
+function renderDetail(genre, track, relations) {
+  const { family, section, song } = genre;
+  const path = element('p', 'breadcrumb', `${section.name} / ${family.name}`);
   const heading = element('h3', '', genre.name);
   heading.tabIndex = -1;
   const description = element('p', 'genre-description', genre.description);
   const metadata = element('dl', 'meta');
-  for (const [label, value] of [['起源', genre.origin], ['时期', genre.era]]) {
+  const fields = [['起源或主要场景', genre.origin], ['时期', genre.era]];
+  if (genre.aliases.length) fields.push(['别名', genre.aliases.join(' / ')]);
+  for (const [label, value] of fields) {
     const pair = element('div');
     pair.append(element('dt', '', label), element('dd', '', value));
     metadata.append(pair);
   }
   const listen = element('ul', 'tags');
   for (const point of genre.listen) listen.append(element('li', '', point));
-  const related = element('section', 'related-block');
-  const relatedLinks = element('ul', 'related');
-  for (const id of genre.related) {
-    const item = element('li');
-    item.append(genreLink(genres.get(id), ''));
-    relatedLinks.append(item);
-  }
-  related.append(element('h4', '', '相关风格'), relatedLinks);
-  const notes = element('details', 'details-notes');
-  notes.append(element('summary', '', song.lyrics ? '制作提示与原始歌词' : '制作提示'), element('p', '', song.prompt));
-  if (song.lyrics) notes.append(element('pre', '', song.lyrics));
   const content = [path, heading];
   if (genre.english !== genre.name) content.push(element('p', 'subtitle', genre.english));
   else heading.style.marginBottom = '16px';
-  content.push(description, metadata, element('p', 'listen-title', '听辨线索'), listen,
-    trackCard(genre, tracks[genre.id]), related, notes);
+  content.push(description, metadata, element('p', 'listen-title', '听辨线索'), listen, trackCard(genre, track));
+  if (relations.length) content.push(relatedSection(relations));
+  if (song) {
+    const notes = element('details', 'details-notes');
+    notes.append(element('summary', '', song.lyrics ? '制作提示与原始歌词' : '制作提示'), element('p', '', song.prompt));
+    if (song.lyrics) notes.append(element('pre', '', song.lyrics));
+    content.push(notes);
+  }
+  const sources = [...(genre.sources ?? []), ...family.sources];
+  if (sources.length) content.push(sourceList(sources));
   detail.replaceChildren(...content);
 }
 
@@ -128,32 +157,49 @@ async function loadJSON(url) {
   return response.json();
 }
 
+function searchable(text) {
+  return text.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[-‐‑–—]+/g, ' ');
+}
+
 async function start() {
-  const [{ families }, tracks] = await Promise.all([
+  const [{ sections, families, relations }, tracks] = await Promise.all([
     loadJSON('./data/taxonomy.json'), loadJSON('./data/tracks.json'),
   ]);
-  const genres = new Map(families.flatMap(family => family.genres.map(genre => [genre.id, { ...genre, family }])));
+  const sectionById = new Map(sections.map(section => [section.id, section]));
+  const genres = new Map();
+  for (const family of families) {
+    const section = sectionById.get(family.section);
+    for (const genre of family.genres) {
+      const words = [section.name, family.name, family.english, genre.id, genre.name, genre.english,
+        ...genre.aliases, genre.description, genre.origin, genre.era, ...genre.listen];
+      genres.set(genre.id, { ...genre, family, section, searchText: searchable(words.join(' ')) });
+    }
+  }
+  const linksByGenre = new Map(Array.from(genres.keys(), id => [id, []]));
+  for (const { from, to, kind, note } of relations) {
+    const isInfluence = kind === 'influence';
+    linksByGenre.get(from).push({ genre: genres.get(to), label: isInfluence ? '影响了' : '对照听', note });
+    linksByGenre.get(to).push({ genre: genres.get(from), label: isInfluence ? '受其影响' : '对照听', note });
+  }
   const openFamilies = new Set();
-  const label = `${families.length} 个曲风家族 · ${genres.size} 种子风格 · ${Object.keys(tracks).length} 首试听`;
+  const label = `${sections.length} 个分区 · ${families.length} 个家族 · ${genres.size} 种风格 · ${Object.keys(tracks).length} 首试听`;
   let selected = null;
 
   function renderIndex() {
-    const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    const sections = [];
+    const terms = searchable(search.value).trim().split(/\s+/).filter(Boolean);
+    const filtering = terms.length > 0 || audioOnly.checked;
+    const sectionGroups = new Map(sections.map(section => [section.id, []]));
     let visibleCount = 0;
     for (const family of families) {
-      const matching = family.genres.filter(genre => {
-        const words = [family.name, family.english, genre.id, genre.name, genre.english,
-          genre.description, genre.origin, genre.era, ...genre.listen].join(' ').toLowerCase();
-        return terms.every(term => words.includes(term));
-      });
+      const matching = family.genres.filter(({ id }) => (!audioOnly.checked || tracks[id]) &&
+        terms.every(term => genres.get(id).searchText.includes(term)));
       if (!matching.length) continue;
       visibleCount += matching.length;
       const group = element('details', 'family');
       group.style.setProperty('--family', family.color);
-      group.open = terms.length > 0 || openFamilies.has(family.id);
+      group.open = filtering || openFamilies.has(family.id);
       group.addEventListener('toggle', () => {
-        if (terms.length) return;
+        if (filtering || !group.isConnected) return;
         if (group.open) openFamilies.add(family.id);
         else openFamilies.delete(family.id);
       });
@@ -168,10 +214,18 @@ async function start() {
         list.append(item);
       }
       group.append(summary, element('p', 'family-description', family.description), list);
-      sections.push(group);
+      sectionGroups.get(family.section).push(group);
     }
-    count.textContent = terms.length ? `${visibleCount} 种匹配风格` : label;
-    index.replaceChildren(...(sections.length ? sections : [element('p', 'empty', '没有匹配风格。试试“爵士”或“合成器”。')]));
+    const groups = [];
+    for (const section of sections) {
+      const matches = sectionGroups.get(section.id);
+      if (!matches.length) continue;
+      const group = element('section', 'catalog-section');
+      group.append(element('h3', 'catalog-section-title', section.name), ...matches);
+      groups.push(group);
+    }
+    count.textContent = filtering ? `${visibleCount} 种匹配风格` : label;
+    index.replaceChildren(...(groups.length ? groups : [element('p', 'empty', '没有匹配风格。试试其他关键词或调整试听筛选。')]));
   }
 
   function select(id, focus = false) {
@@ -181,7 +235,7 @@ async function start() {
       selected = id;
       openFamilies.add(genre.family.id);
       renderIndex();
-      renderDetail(genre, genres, tracks);
+      renderDetail(genre, tracks[id], linksByGenre.get(id));
     }
     if (focus) detail.querySelector('h3').focus();
   }
@@ -190,6 +244,7 @@ async function start() {
   select(genres.has(initial) ? initial : 'swing');
   if (genres.has(initial)) detail.scrollIntoView({ behavior: 'instant', block: 'start' });
   search.addEventListener('input', renderIndex);
+  audioOnly.addEventListener('change', renderIndex);
   window.addEventListener('hashchange', () => select(location.hash.slice(1) || 'swing'));
   document.querySelector('.atlas-grid').addEventListener('click', event => {
     const link = event.target.closest('a[href^="#"]');
