@@ -50,6 +50,35 @@
       "description": "从摇摆节奏到复杂和声，听演奏者怎样围绕主题即兴对话。",
       "genres": [
         {
+          "id": "new-orleans-jazz",
+          "name": "新奥尔良早期爵士",
+          "english": "Early New Orleans Jazz",
+          "aliases": [
+            "新奥尔良传统爵士",
+            "New Orleans Jazz",
+            "Traditional New Orleans Jazz"
+          ],
+          "origin": "美国新奥尔良",
+          "era": "1900 年代前后成形，1920 年代录音扩散",
+          "description": "小乐队把布鲁斯、拉格泰姆和铜管乐队的语汇带到跳舞与游行场景。短号领奏时，单簧管在上方穿行，长号在低处补句。",
+          "listen": [
+            "短号、单簧管和长号同时编织旋律",
+            "句尾的长号滑音",
+            "鼓和低音乐器维持可行进的脉搏"
+          ],
+          "entryType": "style",
+          "rhythm": [],
+          "sound": [
+            "winds"
+          ],
+          "sources": [
+            {
+              "label": "美国国家公园管理局 · 新奥尔良早期爵士",
+              "url": "https://www.nps.gov/jazz/learn/historyculture/history_early.htm"
+            }
+          ]
+        },
+        {
           "id": "swing",
           "name": "摇摆爵士",
           "english": "Swing",
@@ -169,6 +198,127 @@
             "winds",
             "keys"
           ]
+        },
+        {
+          "id": "jazz-manouche",
+          "name": "曼努什爵士",
+          "english": "Jazz Manouche",
+          "aliases": [
+            "Gypsy Jazz",
+            "Hot Club Jazz",
+            "吉普赛爵士"
+          ],
+          "origin": "法国巴黎及西欧",
+          "era": "1930 年代形成代表性录音",
+          "description": "Django Reinhardt 与 Stéphane Grappelli 的巴黎录音让这种弦乐爵士广为人知。节奏吉他的短促刷弦托住独奏，小提琴与吉他轮流领奏。",
+          "listen": [
+            "节奏吉他短促的 la pompe 刷弦",
+            "轻快摇摆中的弦乐独奏",
+            "小提琴与吉他的接句"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "swing"
+          ],
+          "sound": [
+            "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆 · Le Jazz Hot",
+              "url": "https://blogs.loc.gov/nls-music-notes/2017/01/le-jazz-hot/"
+            }
+          ]
+        },
+        {
+          "id": "afro-cuban-jazz",
+          "name": "非裔古巴爵士",
+          "english": "Afro-Cuban Jazz",
+          "aliases": [
+            "古巴爵士",
+            "Cubop"
+          ],
+          "origin": "古巴、美国纽约等地",
+          "era": "1940 年代形成代表性大乐队作品",
+          "description": "古巴打击乐的分工与爵士的管乐编排、即兴相接。以 Dizzy Gillespie 与 Chano Pozo 的合作为例，反复节奏动机给铜管齐奏与独奏搭出框架。",
+          "listen": [
+            "康加鼓与钟铃的分层",
+            "Clave 节奏及其重音位置",
+            "成组铜管与打击乐的问答"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "offbeat",
+            "meter-cycle"
+          ],
+          "sound": [
+            "winds",
+            "hand-percussion"
+          ],
+          "sources": [
+            {
+              "label": "史密森尼美国历史博物馆 · 非裔古巴爵士音乐会",
+              "url": "https://americanhistory.si.edu/explore/stories/conga-drums-and-collaboration-peek-inside-our-afro-cuban-jazz-concerts"
+            }
+          ]
+        },
+        {
+          "id": "free-jazz",
+          "name": "自由爵士",
+          "english": "Free Jazz",
+          "aliases": [],
+          "origin": "美国纽约等地，后扩展到欧洲等地",
+          "era": "1950 年代末至 1960 年代形成",
+          "description": "以 Ornette Coleman 早期录音为入口，管乐可以随旋律走向展开即兴。不同作品对固定和弦、拍号和主题的保留程度各异，合奏中的相互应答始终值得追踪。",
+          "listen": [
+            "主题过后声部怎样脱离预设和弦",
+            "独奏线之间的插话和呼应",
+            "鼓与低音怎样伸缩时间感"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "elastic"
+          ],
+          "sound": [
+            "winds"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆 · 《The Shape of Jazz to Come》",
+              "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/ShapeOfJazzToCome.pdf"
+            }
+          ]
+        },
+        {
+          "id": "jazz-rock-fusion",
+          "name": "爵士摇滚融合",
+          "english": "Jazz-Rock Fusion",
+          "aliases": [
+            "爵士融合",
+            "Jazz Fusion",
+            "Fusion"
+          ],
+          "origin": "美国及英国等地",
+          "era": "1960 年代末至 1970 年代形成",
+          "description": "爵士即兴进入电声编制和较长的循环段落。Miles Davis 的《Bitches Brew》可作为入口，电钢琴与电贝斯重复短动机，管乐即兴穿过多层节奏。",
+          "listen": [
+            "电钢琴和电贝斯的反复动机",
+            "多层鼓与打击乐",
+            "管乐或电吉他在循环之上的即兴"
+          ],
+          "entryType": "collection",
+          "rhythm": [],
+          "sound": [
+            "keys",
+            "electric-guitar",
+            "winds"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆 · 《Bitches Brew》录音解析",
+              "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Bitches-Brew_Kaplan.pdf"
+            }
+          ]
         }
       ],
       "section": "roots",
@@ -277,6 +427,71 @@
             "winds",
             "solo-voice"
           ]
+        },
+        {
+          "id": "piedmont-blues",
+          "name": "皮德蒙特蓝调",
+          "english": "Piedmont Blues",
+          "aliases": [
+            "东海岸蓝调",
+            "East Coast Blues"
+          ],
+          "origin": "美国东南部皮德蒙特地区及东海岸",
+          "era": "1920–30 年代有代表性录音，此后持续传承",
+          "description": "原声吉他指弹常让拇指交替弹低音，其余手指同时弹切分旋律。Elizabeth Cotten 的录音能听见低音和高音的独立运动。",
+          "listen": [
+            "拇指交替的低音",
+            "拍间浮动的高音句",
+            "演唱与吉他之间的接句"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "acoustic-strings",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆 · Elizabeth Cotten《Freight Train》",
+              "url": "https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/FreightTrain.pdf"
+            }
+          ]
+        },
+        {
+          "id": "jump-blues",
+          "name": "跳跃蓝调",
+          "english": "Jump Blues",
+          "aliases": [
+            "跳跃布鲁斯"
+          ],
+          "origin": "美国",
+          "era": "1940 年代兴盛",
+          "description": "Louis Jordan 一类的小乐队把布鲁斯句式带进明快的舞蹈节奏。萨克斯反复句划出段落，主唱用口语节奏和乐队互答。",
+          "listen": [
+            "轻快的摇摆或洗牌节奏",
+            "萨克斯的重复短句",
+            "主唱与乐手的幽默问答"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "swing"
+          ],
+          "sound": [
+            "winds",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "摇滚名人堂 · Louis Jordan",
+              "url": "https://rockhall.com/inductees/louis-jordan/"
+            },
+            {
+              "label": "摇滚名人堂 · 摇滚的根源",
+              "url": "https://rockhall.com/exhibitions/roots-of-rock/"
+            }
+          ]
         }
       ]
     },
@@ -287,6 +502,84 @@
       "color": "#86648e",
       "description": "人声措辞和律动紧密相连。和声、鼓组与混音位置的变化，呈现这条谱系的不同声音。",
       "genres": [
+        {
+          "id": "early-rnb",
+          "name": "早期节奏布鲁斯",
+          "english": "Early Rhythm and Blues",
+          "aliases": [
+            "战后 R&B",
+            "Classic R&B",
+            "Rhythm & Blues",
+            "Early R&B"
+          ],
+          "origin": "美国",
+          "era": "1940 年代末至 1950 年代",
+          "description": "战后唱片业的 R&B 汇集了多种非裔美国流行录音，包括蓝调舞曲、小编制管乐及声乐组合。本条把听辨范围限定在战后早期录音。",
+          "listen": [
+            "强反拍和滚动的钢琴",
+            "萨克斯反复句",
+            "独唱和声乐组合的应答"
+          ],
+          "entryType": "collection",
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "winds",
+            "keys",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "摇滚名人堂 · 摇滚的根源",
+              "url": "https://rockhall.com/exhibitions/roots-of-rock/"
+            },
+            {
+              "label": "摇滚名人堂 · Louis Jordan",
+              "url": "https://rockhall.com/inductees/louis-jordan/"
+            }
+          ]
+        },
+        {
+          "id": "soul",
+          "name": "经典灵魂乐",
+          "english": "Classic Soul",
+          "aliases": [
+            "灵魂乐",
+            "Soul Music",
+            "Soul"
+          ],
+          "origin": "美国底特律、孟菲斯、费城等地",
+          "era": "1950 年代末至 1970 年代",
+          "description": "福音乐的呼应、节奏布鲁斯的鼓和贝斯，以及流行歌曲写作在这里汇合。各地录音室发展出不同的节奏、歌手与编曲传统。",
+          "listen": [
+            "主唱拉长字尾或临时加入转音",
+            "主唱与伴唱的呼应",
+            "贝斯与军鼓在反拍上的配合"
+          ],
+          "entryType": "collection",
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "solo-voice",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "摇滚名人堂 · 摇滚的根源",
+              "url": "https://rockhall.com/exhibitions/roots-of-rock/"
+            },
+            {
+              "label": "Motown 博物馆 · 历史与录音传统",
+              "url": "https://www.motownmuseum.org/legacy/"
+            },
+            {
+              "label": "摇滚名人堂 · Kenny Gamble 与 Leon Huff",
+              "url": "https://rockhall.com/wp-content/uploads/2024/03/Kenny_Gamble___Leon_Huff_2008.pdf"
+            }
+          ]
+        },
         {
           "id": "neo-soul",
           "name": "新灵魂乐",
@@ -369,7 +662,8 @@
           "sound": [
             "winds",
             "group-vocals"
-          ]
+          ],
+          "parent": "soul"
         },
         {
           "id": "funk",
@@ -394,6 +688,75 @@
             "electric-guitar",
             "winds"
           ]
+        },
+        {
+          "id": "motown-soul",
+          "name": "摩城灵魂乐",
+          "english": "Motown Soul",
+          "aliases": [
+            "底特律摩城之声",
+            "Motown Sound"
+          ],
+          "origin": "美国底特律",
+          "era": "1960 年代形成标志性录音",
+          "description": "以 Motown 厂牌在底特律的 1960 年代灵魂乐录音为入口。旋律性贝斯与手铃突出反拍，伴唱和短器乐句让副歌容易记住。",
+          "listen": [
+            "手铃加强的反拍",
+            "会自己走出旋律的低音",
+            "主唱离开句子后的伴唱回应"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "group-vocals",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "Motown 博物馆 · 历史与录音传统",
+              "url": "https://www.motownmuseum.org/legacy/"
+            }
+          ],
+          "parent": "soul"
+        },
+        {
+          "id": "philly-soul",
+          "name": "费城灵魂乐",
+          "english": "Philadelphia Soul",
+          "aliases": [
+            "费城之声",
+            "Philly Soul",
+            "Philadelphia Sound"
+          ],
+          "origin": "美国费城",
+          "era": "1960 年代末至 1970 年代兴盛",
+          "description": "以 Gamble、Huff 和 Thom Bell 等制作人和编曲家的录音为入口。弦乐和铜管铺展旋律，节奏组持续推进，主唱和伴唱自然交接。",
+          "listen": [
+            "弦乐上扬的长线条",
+            "稳定又有推力的贝斯与鼓",
+            "主唱与叠唱的呼应"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "group-vocals",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "摇滚名人堂 · Kenny Gamble 与 Leon Huff",
+              "url": "https://rockhall.com/wp-content/uploads/2024/03/Kenny_Gamble___Leon_Huff_2008.pdf"
+            },
+            {
+              "label": "摇滚名人堂 · Thom Bell 档案",
+              "url": "https://library.rockhall.com/thom_bell"
+            }
+          ],
+          "parent": "soul"
         }
       ],
       "section": "roots",
@@ -575,7 +938,8 @@
             "acoustic-strings",
             "keys",
             "solo-voice"
-          ]
+          ],
+          "parent": "mandopop"
         },
         {
           "id": "cantopop",
@@ -714,6 +1078,36 @@
             "electronic-beats",
             "synths"
           ]
+        },
+        {
+          "id": "mandopop",
+          "name": "华语流行（国语）",
+          "english": "Mandopop",
+          "aliases": [
+            "国语流行",
+            "国语流行音乐",
+            "华语流行音乐",
+            "Mandarin Pop"
+          ],
+          "origin": "中国大陆、台湾、香港及东南亚华语社群等地",
+          "era": "20 世纪形成多条产业与创作传统",
+          "description": "这里以普通话演唱为索引，涵盖不同地区的流行录音与创作网络。听辨可从字音怎样进入旋律、主唱如何被编曲突出，以及副歌句子如何重复入手。",
+          "listen": [
+            "字音、呼吸与旋律的结合",
+            "主歌和副歌如何区别",
+            "乐队、弦乐或电子编曲如何托住主唱"
+          ],
+          "entryType": "collection",
+          "rhythm": [],
+          "sound": [
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "台北流行音乐中心 · 台湾流行音乐常设展",
+              "url": "https://www.tmc.taipei/en/blog/show/TMC-Permanent-Exhibition"
+            }
+          ]
         }
       ],
       "section": "bands",
@@ -725,12 +1119,196 @@
       ]
     },
     {
+      "id": "disco-dance",
+      "name": "迪斯科",
+      "english": "Disco",
+      "color": "#a35275",
+      "description": "从俱乐部舞曲的四拍底鼓与贝斯出发，听弦乐编排、电子制作与加速舞曲的分支。",
+      "genres": [
+        {
+          "id": "disco",
+          "name": "迪斯科舞曲",
+          "english": "Disco",
+          "aliases": [
+            "Disco Music"
+          ],
+          "origin": "美国纽约、费城等地，后风行国际",
+          "era": "1970 年代在俱乐部发展并广泛流行",
+          "description": "俱乐部 DJ 与录音室共同塑造延长的舞曲结构。贝斯、鼓和节奏吉他驱动重复段落，弦乐、铜管和伴唱可以轮流接过焦点。",
+          "listen": [
+            "稳定四拍底鼓和拍间开镲",
+            "切分贝斯和节奏吉他",
+            "前奏、间奏与长版混音的段落衔接"
+          ],
+          "entryType": "collection",
+          "rhythm": [
+            "four-on-floor",
+            "offbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆 · 《Le Freak》录音解析",
+              "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/LeFreak.pdf"
+            },
+            {
+              "label": "美国国会图书馆 · 《I Feel Love》录音解析",
+              "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/IFeelLove_Hamsley.pdf"
+            }
+          ]
+        },
+        {
+          "id": "euro-disco",
+          "name": "欧洲迪斯科",
+          "english": "Euro Disco",
+          "aliases": [
+            "欧陆迪斯科",
+            "European Disco",
+            "Eurodisco"
+          ],
+          "origin": "西欧录音室，包括德国慕尼黑等地",
+          "era": "1970 年代中后期形成多种制作路线",
+          "description": "欧洲录音室制作的迪斯科在编曲和配器上很多样。以慕尼黑出品的《I Feel Love》为听辨入口，合成器低音序列承担了整首歌的连续运动。",
+          "listen": [
+            "四拍底鼓上的电子低音序列",
+            "反复音型中的变调或滤波",
+            "人声长线条和重复伴奏的叠合"
+          ],
+          "entryType": "collection",
+          "rhythm": [
+            "four-on-floor"
+          ],
+          "sound": [
+            "synths",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆 · 《I Feel Love》录音解析",
+              "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/IFeelLove_Hamsley.pdf"
+            }
+          ],
+          "parent": "disco"
+        },
+        {
+          "id": "italo-disco",
+          "name": "意大利迪斯科",
+          "english": "Italo Disco",
+          "aliases": [
+            "Italodisco"
+          ],
+          "origin": "意大利，并经欧洲厂牌传播",
+          "era": "1980 年代初至中期兴盛",
+          "description": "以意大利制作人和厂牌在 1980 年代的合成器舞曲为入口。节奏机和循环贝斯构成底层，合成器钩子与人声在其上轮换。",
+          "listen": [
+            "鼓机的四拍和弹跳的合成器贝斯",
+            "可反复辨认的合成器短旋律",
+            "主唱、叠唱或器乐钩子的交接"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "four-on-floor"
+          ],
+          "sound": [
+            "synths",
+            "electronic-beats"
+          ],
+          "sources": [
+            {
+              "label": "Alexander Robotnick · 意大利迪斯科创作访谈",
+              "url": "https://www.alexander-robotnick.it/old-interview/"
+            }
+          ],
+          "parent": "euro-disco"
+        },
+        {
+          "id": "hi-nrg",
+          "name": "高速迪斯科",
+          "english": "Hi-NRG",
+          "aliases": [
+            "高能迪斯科",
+            "High Energy Disco"
+          ],
+          "origin": "美国旧金山、英国等地",
+          "era": "1970 年代末至 1980 年代在俱乐部发展",
+          "description": "迪斯科衍生的高速俱乐部舞曲。以 Sylvester 和 Patrick Cowley 的录音为入口，连续的合成器低音与强拍给高音演唱留下很大的动态空间。",
+          "listen": [
+            "持续的快速四拍脉搏",
+            "八度跳动的合成器低音",
+            "高音主唱与密集伴奏之间的张力"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "four-on-floor"
+          ],
+          "sound": [
+            "synths",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆 · Sylvester《You Make Me Feel (Mighty Real)》",
+              "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/YouMakeMeFeel.pdf"
+            }
+          ],
+          "parent": "disco"
+        }
+      ],
+      "section": "bands",
+      "sources": [
+        {
+          "label": "美国国会图书馆 · 《Le Freak》录音解析",
+          "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/LeFreak.pdf"
+        },
+        {
+          "label": "美国国会图书馆 · 《I Feel Love》录音解析",
+          "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/IFeelLove_Hamsley.pdf"
+        }
+      ]
+    },
+    {
       "id": "rock",
       "name": "摇滚",
       "english": "Rock",
       "color": "#b25449",
       "description": "电吉他和反拍构成共同语汇，失真、速度与音墙可以把它推到不同方向。",
       "genres": [
+        {
+          "id": "early-rock-and-roll",
+          "name": "早期摇滚乐",
+          "english": "Early Rock and Roll",
+          "aliases": [
+            "摇滚与滚奏",
+            "Rock ’n’ Roll",
+            "Rock & Roll"
+          ],
+          "origin": "美国南方与中西部等地",
+          "era": "1950 年代兴起",
+          "description": "对节奏布鲁斯、乡村和福音乐语汇的吸收，经多个地方录音网络进入流行市场。钢琴、萨克斯和电吉他在不同录音里接过领奏。",
+          "listen": [
+            "鲜明的第二、四拍",
+            "十二小节或其他短循环上的重复句",
+            "主唱和器乐填句的轮换"
+          ],
+          "entryType": "collection",
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "winds",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "摇滚名人堂 · 摇滚的根源",
+              "url": "https://rockhall.com/exhibitions/roots-of-rock/"
+            }
+          ]
+        },
         {
           "id": "punk-rock",
           "name": "朋克摇滚",
@@ -921,6 +1499,191 @@
           "sound": [
             "electric-guitar"
           ]
+        },
+        {
+          "id": "rockabilly",
+          "name": "罗卡比利",
+          "english": "Rockabilly",
+          "aliases": [
+            "Rock-A-Billy"
+          ],
+          "origin": "美国南方，孟菲斯等录音中心",
+          "era": "1950 年代中期形成代表性录音",
+          "description": "乡村的吉他与站立贝斯和摇滚的反拍在小编制里相遇。拍击琴弦的低音、短促电吉他与演唱中的跳音常同时出现。",
+          "listen": [
+            "站立贝斯拍弦声",
+            "干脆的电吉他短句",
+            "主唱跳音与录音回声"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "美国国会图书馆 · Rockabilly",
+              "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/rockabilly/"
+            }
+          ],
+          "parent": "early-rock-and-roll"
+        },
+        {
+          "id": "instrumental-surf-rock",
+          "name": "器乐冲浪摇滚",
+          "english": "Instrumental Surf Rock",
+          "aliases": [
+            "器乐冲浪音乐",
+            "Instrumental Surf",
+            "Surf Guitar"
+          ],
+          "origin": "美国南加州等地",
+          "era": "1960 年代初兴盛",
+          "description": "以 Dick Dale 一类的器乐录音为入口。快速拨弦和弹簧混响使电吉他的旋律边缘清楚又带回弹，鼓组把短主题推向下一个循环。",
+          "listen": [
+            "电吉他的快速重复拨弦",
+            "弹簧混响的尾响",
+            "鼓组急促过门与短旋律钩子"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "electric-guitar"
+          ],
+          "sources": [
+            {
+              "label": "录音学院 · Dick Dale 的冲浪摇滚录音",
+              "url": "https://qa.grammy.com/news/remembering-dick-dale-get-soaked-these-7-surf-rock-classics"
+            }
+          ]
+        },
+        {
+          "id": "garage-rock",
+          "name": "车库摇滚",
+          "english": "Garage Rock",
+          "aliases": [
+            "Sixties Garage",
+            "60s Garage Rock"
+          ],
+          "origin": "美国、加拿大等地",
+          "era": "1960 年代地方乐队与独立单曲兴盛",
+          "description": "以《Nuggets》收录的 1960 年代乐队为听辨入口。短吉他动机、突出的军鼓和急切的主唱把冲劲压缩进几分钟的单曲。",
+          "listen": [
+            "短小反复的失真吉他或风琴句",
+            "强反拍的军鼓",
+            "音量和咬字都靠前的主唱"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "backbeat"
+          ],
+          "sound": [
+            "electric-guitar",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "Rhino · 《Nuggets》合辑与曲目",
+              "url": "https://images.rhino.com/press-release/nuggets-original-artyfacts-first-psychedelic-era-1965-1968"
+            }
+          ]
+        },
+        {
+          "id": "progressive-rock",
+          "name": "前卫摇滚",
+          "english": "Progressive Rock",
+          "aliases": [
+            "Prog Rock",
+            "Prog"
+          ],
+          "origin": "英国等地，后扩展至欧洲及其他地区",
+          "era": "1960 年代末兴起，1970 年代扩展",
+          "description": "有些乐队把整面唱片或组曲作为写作单位，使一段旋律能在多个速度、拍号和音色里再现。古典、爵士和民谣的素材可进入同一首长曲。",
+          "listen": [
+            "一个主题怎样在长曲中重现",
+            "乐段间的拍号与速度转折",
+            "合成器、管风琴与吉他的分工"
+          ],
+          "entryType": "collection",
+          "rhythm": [],
+          "sound": [
+            "keys",
+            "electric-guitar"
+          ],
+          "sources": [
+            {
+              "label": "摇滚名人堂图书与档案馆 · 前卫摇滚文献",
+              "url": "https://library.rockhall.com/progressive_rock"
+            }
+          ]
+        },
+        {
+          "id": "post-punk",
+          "name": "后朋克",
+          "english": "Post-Punk",
+          "aliases": [
+            "Post Punk"
+          ],
+          "origin": "英国、美国等地",
+          "era": "1970 年代末至 1980 年代初形成多条路线",
+          "description": "朋克之后的乐队把重复、低音和录音室空间当成写作素材。以 Joy Division 一类录音为入口，贝斯承担部分主旋律，吉他与人声经常隔空相答。",
+          "listen": [
+            "靠前的贝斯旋律",
+            "鼓与吉他的机械重复或空拍",
+            "人声和器乐之间的空间感"
+          ],
+          "entryType": "collection",
+          "rhythm": [],
+          "sound": [
+            "electric-guitar",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "摇滚名人堂 · Joy Division 与 New Order",
+              "url": "https://rockhall.com/inductees/joy-division-new-order/"
+            }
+          ]
+        },
+        {
+          "id": "gothic-post-punk",
+          "name": "哥特摇滚",
+          "english": "Gothic Rock",
+          "aliases": [
+            "哥特后朋克",
+            "Goth Rock",
+            "Gothic Post-Punk"
+          ],
+          "origin": "英国",
+          "era": "1970 年代末至 1980 年代成形",
+          "description": "这里以 Bauhaus 等早期后朋克乐队的哥特摇滚录音为入口。延宕的鼓、回声尾音和戏剧化的低音区人声一起建构阴暗感。",
+          "listen": [
+            "反复的低音线与空旷的鼓",
+            "带回声的高频吉他线",
+            "人声忽远忽近的戏剧张力"
+          ],
+          "entryType": "style",
+          "rhythm": [],
+          "sound": [
+            "electric-guitar",
+            "solo-voice"
+          ],
+          "sources": [
+            {
+              "label": "Beggars Banquet · Bauhaus 录音与沿革",
+              "url": "https://beggarsbanquetrecords.com/wp/artists/bauhaus/"
+            },
+            {
+              "label": "Bauhaus · 首支单曲创作回顾",
+              "url": "https://bauhausmerch.com/blog/bela-lugosis-dead-the-single-that-started-it"
+            }
+          ],
+          "parent": "post-punk"
         }
       ],
       "section": "bands",
@@ -1251,6 +2014,41 @@
             {
               "label": "Fairport Convention：乐队与英国民谣摇滚的历史",
               "url": "https://www.fairportconvention.com/fairport-history/"
+            }
+          ]
+        },
+        {
+          "id": "taiwan-campus-folk",
+          "name": "台湾校园民歌",
+          "english": "Taiwanese Campus Folk",
+          "aliases": [
+            "校园民歌",
+            "台湾民歌运动",
+            "Campus Folk Song"
+          ],
+          "origin": "台湾的校园、创作比赛与唱片场景",
+          "era": "1970 年代中后期至 1980 年代初兴盛",
+          "description": "从校园演出到唱片发行，创作者用国语写自己的经验，也有将现代诗谱成歌曲的作品。吉他分解和弦为叙述性的演唱留出空间。",
+          "listen": [
+            "木吉他的扫弦和分解和弦",
+            "按句意推进的字词和旋律",
+            "清晰齐唱或较少修饰的独唱"
+          ],
+          "entryType": "collection",
+          "rhythm": [],
+          "sound": [
+            "acoustic-strings",
+            "solo-voice",
+            "group-vocals"
+          ],
+          "sources": [
+            {
+              "label": "台湾文化记忆库 · 校园民歌资料",
+              "url": "https://tcmb.culture.tw/zh-tw/detail?id=128957&indexCode=Culture_Object"
+            },
+            {
+              "label": "台北流行音乐中心 · 台湾流行音乐常设展",
+              "url": "https://www.tmc.taipei/en/blog/show/TMC-Permanent-Exhibition"
             }
           ]
         }
@@ -1699,6 +2497,73 @@
           "sound": [
             "synths"
           ]
+        },
+        {
+          "id": "trance",
+          "name": "出神舞曲",
+          "english": "Trance",
+          "aliases": [
+            "迷幻出神",
+            "Trance Music"
+          ],
+          "origin": "德国等欧洲俱乐部场景",
+          "era": "1990 年代初逐步成形",
+          "description": "以数小节重复的合成器音型和渐进叠加制造方向感。DJ 舞曲版常让鼓组在中段淡出，再把主旋律与四拍底鼓带回来。",
+          "listen": [
+            "重复音型的逐层叠加",
+            "鼓消退后延展的合成器和声",
+            "四拍底鼓与主旋律重新汇合"
+          ],
+          "entryType": "collection",
+          "rhythm": [
+            "four-on-floor"
+          ],
+          "sound": [
+            "synths",
+            "electronic-beats"
+          ],
+          "sources": [
+            {
+              "label": "Amsterdam Dance Event · Paul van Dyk 艺术家档案",
+              "url": "https://www.amsterdam-dance-event.nl/en/artists-speakers/paul-van-dyk/24623/"
+            },
+            {
+              "label": "Armada Music · Who’s Afraid Of 138?!",
+              "url": "https://www.armadamusic.com/labels/whos-afraid-of-138"
+            }
+          ]
+        },
+        {
+          "id": "uplifting-trance",
+          "name": "昂扬出神舞曲",
+          "english": "Uplifting Trance",
+          "aliases": [
+            "振奋出神舞曲",
+            "Uplifting"
+          ],
+          "origin": "英国、荷兰等欧洲舞曲场景",
+          "era": "1990 年代末至 2000 年代形成代表性路线",
+          "description": "出神舞曲中以旋律和情绪抬升为重的一路。中段抽掉大部分鼓组，保留铺底和声与渐强，随后让明亮主旋律和高速底鼓回到同一层。",
+          "listen": [
+            "滚动低音与快速四拍",
+            "无鼓段逐步展开的和声",
+            "明亮宽阔的合成器主旋律回归"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "four-on-floor"
+          ],
+          "sound": [
+            "synths",
+            "electronic-beats"
+          ],
+          "sources": [
+            {
+              "label": "Armada Music · Who’s Afraid Of 138?!",
+              "url": "https://www.armadamusic.com/labels/whos-afraid-of-138"
+            }
+          ],
+          "parent": "trance"
         }
       ],
       "section": "beats",
@@ -1706,6 +2571,122 @@
         {
           "label": "密歇根州立大学博物馆：底特律机器音乐",
           "url": "https://museum.msu.edu/exhibition/detroit-and-the-rise-of-machine-music/"
+        }
+      ]
+    },
+    {
+      "id": "uk-bass-scenes",
+      "name": "英国低音舞曲场景",
+      "english": "UK Bass Scenes",
+      "color": "#5866a0",
+      "description": "从英国车库、声音系统与海盗电台交会处进入，听不同场景如何处理次低频、鼓与 MC。",
+      "genres": [
+        {
+          "id": "dubstep",
+          "name": "杜布碎拍",
+          "english": "Dubstep",
+          "aliases": [
+            "Dub Step",
+            "英式 Dubstep",
+            "UK Dubstep"
+          ],
+          "origin": "英国南伦敦及其俱乐部、电台网络",
+          "era": "2000 年代初成形，随后国际化",
+          "description": "从英国车库场景中发展出的低音舞曲。以南伦敦早期作品为入口，鼓击之间通常留出空间，让长音次低频、切分和回声成为前景。",
+          "listen": [
+            "约 140 BPM 框架中的半速反拍",
+            "可用耳机追踪的长音次低频",
+            "散落的鼓击和混响尾音"
+          ],
+          "entryType": "collection",
+          "rhythm": [
+            "halftime",
+            "offbeat"
+          ],
+          "sound": [
+            "synths",
+            "electronic-beats"
+          ],
+          "sources": [
+            {
+              "label": "Red Bull Music Academy · Skream 访谈",
+              "url": "https://www.redbullmusicacademy.com/lectures/skream-zen-skreamism/"
+            }
+          ]
+        },
+        {
+          "id": "brostep",
+          "name": "重型 Dubstep",
+          "english": "Brostep",
+          "aliases": [
+            "美式重型 Dubstep"
+          ],
+          "origin": "美国等地的国际电子舞曲场景",
+          "era": "2000 年代末至 2010 年代初兴起",
+          "description": "以 Skrillex 早期作品在北美流行的路线为例，Drop 把不断变形的中频贝斯推到前景。鼓的半速脉搏让音色之间的急促切换更清楚。",
+          "listen": [
+            "铺垫之后突然出现的 Drop",
+            "带失真并快速变形的中频贝斯",
+            "重击军鼓与切碎的电子音"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "halftime"
+          ],
+          "sound": [
+            "synths",
+            "electronic-beats"
+          ],
+          "sources": [
+            {
+              "label": "NPR · Skrillex 访谈",
+              "url": "https://www.wwno.org/2014-03-22/skrillex-the-darling-of-dubstep-steps-out-for-recess"
+            }
+          ],
+          "parent": "dubstep"
+        },
+        {
+          "id": "grime",
+          "name": "格莱姆",
+          "english": "Grime",
+          "aliases": [
+            "英国 Grime",
+            "伦敦 Grime"
+          ],
+          "origin": "英国伦敦东部及其海盗电台网络",
+          "era": "2000 年代初成形",
+          "description": "海盗电台和现场轮流开麦是早期场景的重要部分。稀疏的电子音色为 MC 留出空间，押韵与切分可以在几小节内换速或交棒。",
+          "listen": [
+            "棱角分明的合成器短句",
+            "鼓拍之间的空白",
+            "MC 变换流速和互相交棒"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "synths",
+            "electronic-beats",
+            "rap"
+          ],
+          "sources": [
+            {
+              "label": "V&A · NoLay 电台与演出回忆",
+              "url": "https://www.vam.ac.uk/articles/nolay-podcast-interview-story-of-grime"
+            }
+          ]
+        }
+      ],
+      "section": "beats",
+      "sources": [
+        {
+          "label": "Red Bull Music Academy · Skream 访谈",
+          "url": "https://www.redbullmusicacademy.com/lectures/skream-zen-skreamism/"
+        },
+        {
+          "label": "V&A · NoLay 讲述 Grime 场景",
+          "url": "https://www.vam.ac.uk/articles/nolay-podcast-interview-story-of-grime"
         }
       ]
     },
@@ -1823,6 +2804,105 @@
             "synths",
             "rap"
           ]
+        },
+        {
+          "id": "drill",
+          "name": "钻头说唱",
+          "english": "Drill",
+          "aliases": [
+            "钻头音乐",
+            "Drill Rap",
+            "Drill Music"
+          ],
+          "origin": "美国芝加哥兴起，后在英国、美国纽约等地发展出地方场景",
+          "era": "2010 年代初兴起",
+          "description": "围绕芝加哥早期录音发展起来的说唱谱系。地方制作人改写鼓的落点、低音和说唱流速，使芝加哥与英国等地的作品出现不同律动。",
+          "listen": [
+            "低音、底鼓和人声分处哪些空隙",
+            "军鼓落点怎样移动",
+            "重复短句和说唱流速怎样相接"
+          ],
+          "entryType": "collection",
+          "rhythm": [],
+          "sound": [
+            "rap",
+            "electronic-beats"
+          ],
+          "sources": [
+            {
+              "label": "PBS Sound Field · 各地 Drill 音乐的演变",
+              "url": "https://www.pbs.org/video/why-have-so-many-countries-adopted-drill-rap-c05zdf/"
+            }
+          ]
+        },
+        {
+          "id": "chicago-drill",
+          "name": "芝加哥 Drill",
+          "english": "Chicago Drill",
+          "aliases": [
+            "Chicago Drill Rap",
+            "芝加哥钻头说唱"
+          ],
+          "origin": "美国芝加哥",
+          "era": "2010 年代初形成代表性录音",
+          "description": "以 Chief Keef 等人的早期芝加哥录音为入口。简洁的和声背景、沉重的 808 鼓与反复的说唱钩子一起构成紧张感。",
+          "listen": [
+            "短循环合成器旋律",
+            "低沉底鼓和急促踩镲",
+            "反复出现的人声短句"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "halftime"
+          ],
+          "sound": [
+            "rap",
+            "electronic-beats",
+            "synths"
+          ],
+          "sources": [
+            {
+              "label": "PBS Sound Field · 各地 Drill 音乐的演变",
+              "url": "https://www.pbs.org/video/why-have-so-many-countries-adopted-drill-rap-c05zdf/"
+            }
+          ],
+          "parent": "drill"
+        },
+        {
+          "id": "uk-drill",
+          "name": "英国 Drill",
+          "english": "UK Drill",
+          "aliases": [
+            "英式钻头说唱",
+            "London Drill"
+          ],
+          "origin": "英国伦敦南部等地",
+          "era": "2010 年代中期形成鲜明制作语汇",
+          "description": "伦敦的制作人把芝加哥录音的声响转成更错位的底鼓和军鼓组合，滑动的 808 低音常绕开鼓点，为 MC 的短句留出空白。",
+          "listen": [
+            "滑音 808 在节拍之间游走",
+            "延后或切分的军鼓",
+            "说唱短句贴住不对称的重音"
+          ],
+          "entryType": "style",
+          "rhythm": [
+            "offbeat"
+          ],
+          "sound": [
+            "rap",
+            "electronic-beats"
+          ],
+          "sources": [
+            {
+              "label": "PBS Sound Field · 各地 Drill 音乐的演变",
+              "url": "https://www.pbs.org/video/why-have-so-many-countries-adopted-drill-rap-c05zdf/"
+            },
+            {
+              "label": "Dazed · 伦敦早期 Drill 创作者访谈",
+              "url": "https://www.dazeddigital.com/music/article/35706/1/uk-drill-artists-and-crews"
+            }
+          ],
+          "parent": "drill"
         }
       ],
       "section": "beats",
@@ -6317,6 +7397,168 @@
       "to": "yolngu-bunggul",
       "kind": "compare",
       "note": "从公开演出里对照单独聆听唱段与一同观看舞步、击节和唱段时的组织方式。"
+    },
+    {
+      "from": "new-orleans-jazz",
+      "to": "swing",
+      "kind": "influence",
+      "note": "早期爵士的舞蹈脉搏和集体即兴进入后来大乐队。顺着新奥尔良乐手向芝加哥、纽约迁徙的录音，可以听到小组声部交织逐渐被分组编排放大。"
+    },
+    {
+      "from": "jazz-manouche",
+      "to": "swing",
+      "kind": "compare",
+      "note": "两边都有摇摆感。对照木吉他的 la pompe 短促刷弦与大乐队的行进贝斯、分组管乐。"
+    },
+    {
+      "from": "bebop",
+      "to": "free-jazz",
+      "kind": "compare",
+      "note": "听独奏是否反复绕回固定和弦框架，并比较鼓手何时维持拍速、何时随旋律移动。"
+    },
+    {
+      "from": "modal-jazz",
+      "to": "jazz-rock-fusion",
+      "kind": "compare",
+      "note": "两者都可在较长的和声框架里展开即兴。对照原声小组的留白与融合录音中电声短动机形成的重叠层次。"
+    },
+    {
+      "from": "delta-blues",
+      "to": "piedmont-blues",
+      "kind": "compare",
+      "note": "对照部分三角洲蓝调录音中的滑棒、反复低音与皮德蒙特指弹中稳定的交替低音和切分高音。"
+    },
+    {
+      "from": "jump-blues",
+      "to": "early-rnb",
+      "kind": "influence",
+      "note": "Louis Jordan 等人的布鲁斯舞曲把萨克斯反复句和口语演唱带入战后早期 R&B 的录音语汇。"
+    },
+    {
+      "from": "early-rnb",
+      "to": "soul",
+      "kind": "influence",
+      "note": "节奏布鲁斯的强反拍、小乐队编制和短器乐句进入经典灵魂乐录音。"
+    },
+    {
+      "from": "black-gospel",
+      "to": "soul",
+      "kind": "influence",
+      "note": "福音乐的领唱与合唱应答、长音转音和逐步抬高的演唱强度进入灵魂乐录音。"
+    },
+    {
+      "from": "philly-soul",
+      "to": "neo-soul",
+      "kind": "compare",
+      "note": "对照费城灵魂乐伸展的弦乐与新灵魂乐的电钢琴、和弦延伸及稍靠后的声乐节奏。"
+    },
+    {
+      "from": "motown-soul",
+      "to": "southern-soul",
+      "kind": "compare",
+      "note": "用摩城录音的旋律型贝斯、手铃和伴唱，对照南方灵魂乐里更突出的管乐填句和福音式领唱。"
+    },
+    {
+      "from": "philly-soul",
+      "to": "disco",
+      "kind": "influence",
+      "note": "费城录音里的持续舞蹈脉搏、弦乐与铜管编配被一部分迪斯科制作人延伸为更长的舞曲段落。"
+    },
+    {
+      "from": "disco",
+      "to": "chicago-house",
+      "kind": "influence",
+      "note": "芝加哥俱乐部的 DJ 延续迪斯科播放实践，把长版舞曲的四拍与循环思路带进鼓机和合成器制作。"
+    },
+    {
+      "from": "italo-disco",
+      "to": "synth-pop",
+      "kind": "compare",
+      "note": "两边常用鼓机与合成器钩子。对照编曲是围绕长版舞步脉搏演进，还是用主歌和副歌快速推进。"
+    },
+    {
+      "from": "early-rnb",
+      "to": "early-rock-and-roll",
+      "kind": "influence",
+      "note": "早期摇滚录音吸收战后 R&B 的反拍、十二小节段落及萨克斯和钢琴反复句。"
+    },
+    {
+      "from": "honky-tonk-country",
+      "to": "rockabilly",
+      "kind": "compare",
+      "note": "对照两种小编制里的乡村吉他、贝斯和演唱。罗卡比利录音常把拍击贝斯与摇滚反拍推到前景。"
+    },
+    {
+      "from": "instrumental-surf-rock",
+      "to": "garage-rock",
+      "kind": "compare",
+      "note": "两者常用简短反复的电吉他主题。对照冲浪器乐的长混响及快速拨弦，与车库录音中干脆的失真和靠前的主唱。"
+    },
+    {
+      "from": "progressive-rock",
+      "to": "psychedelic-rock",
+      "kind": "compare",
+      "note": "听重复动机怎样延展。可以比较前卫摇滚的分乐段发展与迷幻摇滚靠效果和长段即兴推动的录音。"
+    },
+    {
+      "from": "punk-rock",
+      "to": "post-punk",
+      "kind": "influence",
+      "note": "后朋克延续朋克乐队自行发行和演出的实践，发展出不同的低音领奏、重复和录音室实验。"
+    },
+    {
+      "from": "gothic-post-punk",
+      "to": "shoegaze",
+      "kind": "compare",
+      "note": "两类吉他都可拉开空间。试着比较回声清楚的独立线条和多层叠加的吉他音墙。"
+    },
+    {
+      "from": "uk-garage",
+      "to": "dubstep",
+      "kind": "influence",
+      "note": "南伦敦的制作人从车库场景出发，保留切分的鼓拍，留出更多位置给次低频与半速重拍。"
+    },
+    {
+      "from": "uk-garage",
+      "to": "grime",
+      "kind": "influence",
+      "note": "早期 MC 与制作人在英国车库的电台和演出网络中活动，逐步发展以更稀疏底轨和密集说唱为中心的作品。"
+    },
+    {
+      "from": "dub",
+      "to": "dubstep",
+      "kind": "compare",
+      "note": "在两种音乐里追踪次低频、空拍和回声。牙买加 Dub 常把已有伴奏拆开混音，早期 Dubstep 常从程序鼓和合成器低音起步。"
+    },
+    {
+      "from": "dubstep",
+      "to": "grime",
+      "kind": "compare",
+      "note": "两边分享部分伦敦电台与唱片场景。试比较次低频和半速反拍如何推动器乐舞曲，以及短促鼓组如何给 MC 划出呼吸位。"
+    },
+    {
+      "from": "trance",
+      "to": "techno",
+      "kind": "compare",
+      "note": "两边都用四拍底鼓。对照和声、主旋律的蓄势与回归，以及鼓、音色和短循环的持续微调。"
+    },
+    {
+      "from": "taiwan-campus-folk",
+      "to": "mandopop",
+      "kind": "influence",
+      "note": "校园民歌的创作者、歌手和录音实践进入台湾国语流行产业，把以国语写词谱曲的唱作方式带进后续唱片。"
+    },
+    {
+      "from": "chicago-drill",
+      "to": "uk-drill",
+      "kind": "influence",
+      "note": "芝加哥早期录音为伦敦创作者提供入口。伦敦制作把 808 和鼓的重音重新分布，形成常见的滑音低频与错位军鼓。"
+    },
+    {
+      "from": "uk-drill",
+      "to": "grime",
+      "kind": "compare",
+      "note": "在伦敦的两类录音里追踪 MC 怎么落字，比较错位鼓点和滑音 808，与稀疏的合成器动机及轮流开麦的节奏。"
     }
   ],
   "facets": {
