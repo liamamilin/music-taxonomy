@@ -284,6 +284,10 @@
             {
               "label": "史密森尼美国历史博物馆 · 非裔古巴爵士音乐会",
               "url": "https://americanhistory.si.edu/explore/stories/conga-drums-and-collaboration-peek-inside-our-afro-cuban-jazz-concerts"
+            },
+            {
+              "label": "史密森尼非裔美国人历史和文化博物馆：Gillespie、Chano Pozo 与非裔古巴爵士",
+              "url": "https://nmaahc.si.edu/explore/stories/harmonious-mixes"
             }
           ],
           "song": {
@@ -5488,7 +5492,7 @@
           "sources": [
             {
               "label": "联合国教科文组织：伊拉克马卡姆",
-              "url": "https://ich.unesco.org/en/RL/guqin-art-00076"
+              "url": "https://ich.unesco.org/en/RL/iraqi-maqam-00076?RL=00076"
             }
           ],
           "song": {
@@ -5635,7 +5639,7 @@
       "sources": [
         {
           "label": "联合国教科文组织：伊朗音乐的拉迪夫",
-          "url": "https://ich.unesco.org/en/RL/radif-of-Iranian-music-00279"
+          "url": "https://ich.unesco.org/en/RL/radif-of-iranian-music-00279?RL=00279"
         }
       ],
       "genres": [
@@ -5651,17 +5655,23 @@
           "entryType": "tradition",
           "origin": "伊朗的古典音乐与演出网络",
           "era": "近代形成多个传承版本，持续由师徒与演奏实践保存",
-          "description": "拉迪夫是按达斯特加和阿瓦兹等调式组织的典范旋律素材。演奏者以学习到的曲调路线为基础，在特定乐段中即兴演奏或演唱。",
+          "description": "拉迪夫是师徒传授的典范曲目，由许多短曲调组成。达斯特加为这些曲调提供调式和展开次序。演奏者选取熟悉的曲调作为即兴的起点，可以借独唱或器乐展开。",
           "listen": [
             "曲调围绕调式骨干音展开",
-            "以声乐或弦乐呈现同一套旋律语汇",
-            "自由和有固定节拍的段落并存"
+            "短曲调的动机怎样在独唱或器乐中变奏",
+            "散拍段落和有固定节拍的曲段怎样衔接"
           ],
           "rhythm": [
             "elastic"
           ],
           "sound": [
             "acoustic-strings"
+          ],
+          "sources": [
+            {
+              "label": "Encyclopaedia Iranica：Bruno Nettl 论拉迪夫曲目与调式组织",
+              "url": "https://www.iranicaonline.org/articles/iran-xi-persian-music/"
+            }
           ]
         },
         {
@@ -8593,6 +8603,84 @@
       "to": "son-jarocho",
       "kind": "compare",
       "note": "比较塞斯的 cuatro 与哈罗乔松的 requinto 如何用短句组织乐段，两种传统都可搭配演唱诗节。"
+    },
+    {
+      "from": "bebop",
+      "to": "afro-cuban-jazz",
+      "kind": "influence",
+      "note": "Gillespie 与康加鼓手 Chano Pozo 合作时，把比博普的管乐语汇与古巴打击乐合在一起。以《Manteca》为例，听铜管怎样在反复的低音和鼓型上进入。"
+    },
+    {
+      "from": "afro-cuban-jazz",
+      "to": "salsa",
+      "kind": "compare",
+      "note": "两者都可以从打击乐、低音和铜管的层次听起。比较爵士独奏怎样在反复动机上展开，以及萨尔萨的钢琴循环怎样承托领唱与合唱。"
+    },
+    {
+      "from": "cantopop",
+      "to": "cantonese-opera",
+      "kind": "compare",
+      "note": "从粤语流行情歌的试听听字音和副歌旋律，再到粤剧听唱腔如何拉长一个字，锣鼓如何提示唱段的转折。"
+    },
+    {
+      "from": "korean-idol-pop",
+      "to": "dance-pop",
+      "kind": "compare",
+      "note": "留意韩国偶像组合如何在唱段、说唱和合唱之间交接，再听舞曲流行如何在连续的舞步脉冲上让短副歌反复出现。"
+    },
+    {
+      "from": "euro-disco",
+      "to": "hi-nrg",
+      "kind": "compare",
+      "note": "两边都先找四拍底鼓。再比较《I Feel Love》持续的合成器序列，以及 Sylvester 录音里跳动的低音线与高音主唱。"
+    },
+    {
+      "from": "extreme-metal",
+      "to": "traditional-heavy-metal",
+      "kind": "compare",
+      "note": "先听传统重金属突出的主唱旋律和吉他独奏，再选死亡金属的低吼或黑金属的尖啸试听，比较人声与密集失真吉他的层次。"
+    },
+    {
+      "from": "liquid-dnb",
+      "to": "jungle",
+      "kind": "compare",
+      "note": "两者都可先听快速碎拍和独立的次低音。接着比较这两首样曲里的碎拍切口、和弦延续时值，以及旋律在混音中的位置。"
+    },
+    {
+      "from": "uplifting-trance",
+      "to": "minimal-techno",
+      "kind": "compare",
+      "note": "比较昂扬出神舞曲如何抽掉鼓组再让主旋律和底鼓回归，以及极简科技舞曲如何维持四拍并微调循环里的重音与音色。"
+    },
+    {
+      "from": "brostep",
+      "to": "trap",
+      "kind": "compare",
+      "note": "先用半速军鼓对齐两首试听，再听重型 Dubstep 变形的中频贝斯，以及陷阱说唱分处高低两端的踩镲与 808 次低音。"
+    },
+    {
+      "from": "drill",
+      "to": "trap",
+      "kind": "compare",
+      "note": "以陷阱说唱的军鼓、踩镲和 808 为参照，再听芝加哥 Drill 和英国 Drill，留意滑音低频、军鼓和歌词重音各自落在什么位置。"
+    },
+    {
+      "from": "samba-tradition",
+      "to": "puerto-rican-bomba",
+      "kind": "compare",
+      "note": "从里约小编制桑巴听主唱与合唱的应答、卡瓦基纽的切分扫弦，再去邦巴听两种桶鼓怎样分工，高音鼓怎样回应舞步的重音。"
+    },
+    {
+      "from": "persian-radif-tradition",
+      "to": "iraqi-maqam",
+      "kind": "compare",
+      "note": "从声乐阿瓦兹听旋律怎样绕着骨干音展开，从恰哈尔梅兹拉布听固定拍型。再到伊拉克马卡姆听独唱如何展开诗句、器乐怎样在停顿间应答。"
+    },
+    {
+      "from": "romantic-piano-nocturne",
+      "to": "classical-string-quartet",
+      "kind": "compare",
+      "note": "听夜曲高声部的歌唱性旋律与低声部的分解和弦，再听弦乐四重奏的主题怎样在不同音域之间递接。"
     }
   ],
   "facets": {
