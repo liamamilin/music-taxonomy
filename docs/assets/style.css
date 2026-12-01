@@ -95,6 +95,7 @@ h2{font-size:clamp(25px,4vw,37px);font-weight:850;letter-spacing:-.065em;line-he
 .track audio,.track-status,.playback-error{width:100%;grid-column:1/-1}
 .track audio{height:38px}
 .track-status,.playback-error{color:#d0d9c1;font-size:12px;line-height:1.5}
+.track-original{grid-column:1/-1;justify-self:start;color:#d0d9c1;font-size:12px;text-decoration:underline;text-underline-offset:3px}
 .track-pending{margin-top:16px;color:var(--muted);font-size:12px}
 .related-block{margin-top:18px}
 .related-block h4{margin:0;font-size:13px}

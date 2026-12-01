@@ -69,6 +69,19 @@ function genreLink(genre, className) {
   return link;
 }
 
+function limitPreview(player, end) {
+  function stopAtEnd() {
+    if (player.currentTime < end) return;
+    player.pause();
+    if (player.currentTime > end) player.currentTime = end;
+  }
+  player.addEventListener('seeking', stopAtEnd);
+  player.addEventListener('timeupdate', stopAtEnd);
+  player.addEventListener('play', () => {
+    if (player.currentTime >= end - 0.1) player.currentTime = 0;
+  });
+}
+
 function trackCard(genre, track) {
   const song = genre.song;
   if (!song) return element('p', 'track-pending', '样曲待制作');
@@ -79,23 +92,33 @@ function trackCard(genre, track) {
   const title = element('div');
   title.append(element('p', 'song-title', song.title));
   const type = song.mode === 'instrumental' ? '器乐' : '人声';
-  title.append(element('p', 'song-type', `MUREKA · ${type}`));
+  title.append(element('p', 'song-type', `由 Mureka AI 生成 · ${type}`));
   card.append(mark, title);
   if (!track) {
     card.append(element('p', 'track-status', '试听文件尚未上架，制作提示和歌词见下方。'));
     return card;
   }
   const player = element('audio');
-  player.src = `./audio/${genre.id}.mp3`;
+  const source = `./audio/${genre.id}.mp3`;
+  const end = track.previewEndSeconds;
+  player.src = end ? `${source}#t=0,${end}` : source;
   player.controls = true;
   player.preload = 'none';
   player.setAttribute('aria-label', `播放《${song.title}》`);
+  if (end) limitPreview(player, end);
   player.addEventListener('error', () => {
     if (!card.querySelector('.playback-error')) {
       card.append(element('p', 'playback-error', '暂时无法播放。请刷新页面后再试。'));
     }
   });
   card.append(player);
+  if (end) {
+    const original = element('a', 'track-original', '打开含片尾标识的原版');
+    original.href = source;
+    original.target = '_blank';
+    original.rel = 'noopener';
+    card.append(original);
+  }
   return card;
 }
 
@@ -210,7 +233,7 @@ function searchable(text) {
 
 async function start() {
   const [{ sections, families, relations, facets }, tracks] = await Promise.all([
-    loadJSON('./data/taxonomy.json?v=23'), loadJSON('./data/tracks.json?v=16'),
+    loadJSON('./data/taxonomy.json?v=23'), loadJSON('./data/tracks.json?v=17'),
   ]);
   const facetLabels = Object.fromEntries(Object.entries(facets).map(([axis, choices]) =>
     [axis, new Map(choices.map(({ id, label }) => [id, label]))]));

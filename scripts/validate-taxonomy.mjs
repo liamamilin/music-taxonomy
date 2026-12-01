@@ -92,7 +92,12 @@ assert.deepEqual(new Set(readdirSync(audio).filter((name) => name.endsWith('.mp3
   new Set(trackIds.map((id) => `${id}.mp3`)), 'Audio files and the track manifest differ');
 for (const id of trackIds) {
   assert(entriesById.get(id)?.song?.title, `Missing song metadata for ${id}`);
-  assert(tracks[id].durationSeconds > 0, `Missing track duration for ${id}`);
+  const { durationSeconds, previewEndSeconds } = tracks[id];
+  assert(durationSeconds > 0, `Missing track duration for ${id}`);
+  if (previewEndSeconds !== undefined) {
+    assert(Number.isFinite(previewEndSeconds) && previewEndSeconds > 0 && previewEndSeconds < durationSeconds,
+      `Invalid preview end for ${id}: ${previewEndSeconds}`);
+  }
   assert(statSync(new URL(`${id}.mp3`, audio)).size > 0, `Empty audio file for ${id}`);
 }
 console.log(`${sectionsById.size} sections, ${familiesById.size} families, ${entriesById.size} entries, ${parents.size} parent links, ${relations.length} associations, ${trackIds.length} tracks validated.`);

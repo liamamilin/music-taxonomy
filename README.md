@@ -26,5 +26,5 @@ python3 -m http.server 8080 --directory docs
 ## 内容与音频
 
 - [`docs/data/taxonomy.json`](docs/data/taxonomy.json) 保存分区、家族、风格、资料和关系。已有样曲的条目还记录 Mureka 提示及对应歌词（如有）。
-- [`docs/data/tracks.json`](docs/data/tracks.json) 记录已上架的音频版本和时长。对应文件为 `docs/audio/<子风格 ID>.mp3`。目录页按清单显示播放器。
+- [`docs/data/tracks.json`](docs/data/tracks.json) 记录已上架的音频版本、原版时长与已确认的试听结束位置。播放器在片尾口播前结束试听，旁边可打开保留语音标识的原版。
 - 音频由 Mureka 生成，供线上试听。Mureka Pro 官方页面说明该档位的商业授权与下载能力。音频文件的再使用依其适用授权。[Mureka 会员说明](https://www.mureka.cn/subscribe)

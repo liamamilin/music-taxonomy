@@ -2,886 +2,1063 @@
   "swing": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 207
+    "durationSeconds": 207,
+    "previewEndSeconds": 201.86
   },
   "bebop": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 285
+    "durationSeconds": 285,
+    "previewEndSeconds": 280.02
   },
   "punk-rock": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 96
+    "durationSeconds": 96,
+    "previewEndSeconds": 91.02
   },
   "shoegaze": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 182
+    "durationSeconds": 182,
+    "previewEndSeconds": 177.1
   },
   "deep-house": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 204
+    "durationSeconds": 204,
+    "previewEndSeconds": 199.14
   },
   "detroit-techno": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 215
+    "durationSeconds": 215,
+    "previewEndSeconds": 209.78
   },
   "boom-bap": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 193
+    "durationSeconds": 193,
+    "previewEndSeconds": 188.22
   },
   "trap": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 80
+    "durationSeconds": 80,
+    "previewEndSeconds": 74.82
   },
   "synth-pop": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 201
+    "durationSeconds": 201,
+    "previewEndSeconds": 195.9
   },
   "mandopop-ballad": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 192
+    "durationSeconds": 192,
+    "previewEndSeconds": 187.74
   },
   "neo-soul": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 220
+    "durationSeconds": 220,
+    "previewEndSeconds": 215.22
   },
   "contemporary-rnb": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 177
+    "durationSeconds": 177,
+    "previewEndSeconds": 171.94
   },
   "roots-reggae": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 184
+    "durationSeconds": 184,
+    "previewEndSeconds": 179.34
   },
   "dub": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 214
+    "durationSeconds": 214,
+    "previewEndSeconds": 209.06
   },
   "samba": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 111
+    "durationSeconds": 111,
+    "previewEndSeconds": 106.54
   },
   "bossa-nova": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 180
+    "durationSeconds": 180,
+    "previewEndSeconds": 174.9
   },
   "classic-blues": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 182
+    "durationSeconds": 182,
+    "previewEndSeconds": 177.26
   },
   "new-orleans-jazz": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 204
+    "durationSeconds": 204,
+    "previewEndSeconds": 199.5
   },
   "hard-bop": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 236
+    "durationSeconds": 236,
+    "previewEndSeconds": 231.5
   },
   "afro-cuban-jazz": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 225
+    "durationSeconds": 225,
+    "previewEndSeconds": 220.22
   },
   "italo-disco": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 201
+    "durationSeconds": 201,
+    "previewEndSeconds": 196.42
   },
   "amapiano": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 219
+    "durationSeconds": 219,
+    "previewEndSeconds": 214.14
   },
   "cool-jazz": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 188
+    "durationSeconds": 188,
+    "previewEndSeconds": 182.78
   },
   "city-pop": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 217
+    "durationSeconds": 217,
+    "previewEndSeconds": 212.74
   },
   "acid-house": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 178
+    "durationSeconds": 178,
+    "previewEndSeconds": 173.02
   },
   "ska": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 155
+    "durationSeconds": 155,
+    "previewEndSeconds": 149.82
   },
   "highlife": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 180
+    "durationSeconds": 180,
+    "previewEndSeconds": 175.22
   },
   "baroque-concerto-grosso": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 212
+    "durationSeconds": 212,
+    "previewEndSeconds": 207.66
   },
   "carnatic-kriti": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 199
+    "durationSeconds": 199,
+    "previewEndSeconds": 194.58
   },
   "guqin": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 239
+    "durationSeconds": 239,
+    "previewEndSeconds": 233.86
   },
   "modal-jazz": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 221
+    "durationSeconds": 221,
+    "previewEndSeconds": 216.66
   },
   "french-filter-house": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 178
+    "durationSeconds": 178,
+    "previewEndSeconds": 172.94
   },
   "mambo": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 165
+    "durationSeconds": 165,
+    "previewEndSeconds": 160.7
   },
   "chaharmezrab": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 204
+    "durationSeconds": 204,
+    "previewEndSeconds": 199.02
   },
   "classical-string-quartet": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 202
+    "durationSeconds": 202,
+    "previewEndSeconds": 197.42
   },
   "carnatic-rtp": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 219
+    "durationSeconds": 219,
+    "previewEndSeconds": 214.31
   },
   "jiangnan-sizhu": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 152
+    "durationSeconds": 152,
+    "previewEndSeconds": 147.54
   },
   "hawaiian-slack-key": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 212
+    "durationSeconds": 212,
+    "previewEndSeconds": 206.82
   },
   "jazz-manouche": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 179
+    "durationSeconds": 179,
+    "previewEndSeconds": 174.42
   },
   "blues-rock": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 149
+    "durationSeconds": 149,
+    "previewEndSeconds": 144.22
   },
   "minimal-techno": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 150
+    "durationSeconds": 150,
+    "previewEndSeconds": 145.66
   },
   "colombian-cumbia": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 183
+    "durationSeconds": 183,
+    "previewEndSeconds": 178.22
   },
   "gqom": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 152
+    "durationSeconds": 152,
+    "previewEndSeconds": 146.82
   },
   "romantic-piano-nocturne": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 169
+    "durationSeconds": 169,
+    "previewEndSeconds": 163.9
   },
   "shashmaqom": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 217
+    "durationSeconds": 217,
+    "previewEndSeconds": 211.98
   },
   "guangdong-music": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 164
+    "durationSeconds": 164,
+    "previewEndSeconds": 159.02
   },
   "free-jazz": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 206
+    "durationSeconds": 206,
+    "previewEndSeconds": 201.06
   },
   "psychedelic-rock": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 197
+    "durationSeconds": 197,
+    "previewEndSeconds": 192.1
   },
   "liquid-dnb": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 161
+    "durationSeconds": 161,
+    "previewEndSeconds": 156.38
   },
   "cumbia-sonidera": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 192
+    "durationSeconds": 192,
+    "previewEndSeconds": 187.14
   },
   "soukous": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 168
+    "durationSeconds": 168,
+    "previewEndSeconds": 162.86
   },
   "instrumental-surf-rock": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 186
+    "durationSeconds": 186,
+    "previewEndSeconds": 181.3
   },
   "cantopop-ballad": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 183
+    "durationSeconds": 183,
+    "previewEndSeconds": 178.26
   },
   "chicago-house": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 175
+    "durationSeconds": 175,
+    "previewEndSeconds": 170.54
   },
   "uplifting-trance": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 166
+    "durationSeconds": 166,
+    "previewEndSeconds": 161.74
   },
   "jazz-rock-fusion": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 233
+    "durationSeconds": 233,
+    "previewEndSeconds": 228.26
   },
   "progressive-rock": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 206
+    "durationSeconds": 206,
+    "previewEndSeconds": 201.54
   },
   "brostep": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 159
+    "durationSeconds": 159,
+    "previewEndSeconds": 154.46
   },
   "trinidad-steelband": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 197
+    "durationSeconds": 197,
+    "previewEndSeconds": 192.54
   },
   "taiwan-campus-folk": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 111
+    "durationSeconds": 111,
+    "previewEndSeconds": 106.74
   },
   "nha-nhac": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 200
+    "durationSeconds": 200,
+    "previewEndSeconds": 195.7
   },
   "japanese-gagaku": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 198
+    "durationSeconds": 198,
+    "previewEndSeconds": 193.66
   },
   "central-javanese-court-gamelan": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 198
+    "durationSeconds": 198,
+    "previewEndSeconds": 192.94
   },
   "gong-kebyar": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 187
+    "durationSeconds": 187,
+    "previewEndSeconds": 182.26
   },
   "samulnori": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 220
+    "durationSeconds": 220,
+    "previewEndSeconds": 215.46
   },
   "korean-sanjo": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 164
+    "durationSeconds": 164,
+    "previewEndSeconds": 158.82
   },
   "bluegrass": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 196
+    "durationSeconds": 196,
+    "previewEndSeconds": 191.46
   },
   "aymara-sikuri": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 187
+    "durationSeconds": 187,
+    "previewEndSeconds": 181.98
   },
   "jungle": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 191
+    "durationSeconds": 191,
+    "previewEndSeconds": 186.1
   },
   "two-step-garage": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 177
+    "durationSeconds": 177,
+    "previewEndSeconds": 172.1
   },
   "ambient": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 214
+    "durationSeconds": 214,
+    "previewEndSeconds": 209.38
   },
   "tsugaru-jamisen": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 162
+    "durationSeconds": 162,
+    "previewEndSeconds": 156.94
   },
   "morin-khuur-music": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 185
+    "durationSeconds": 185,
+    "previewEndSeconds": 180.66
   },
   "korean-idol-pop": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 55
+    "durationSeconds": 55,
+    "previewEndSeconds": 49.78
   },
   "funk": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 162
+    "durationSeconds": 162,
+    "previewEndSeconds": 157.34
   },
   "honky-tonk-country": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 181
+    "durationSeconds": 181,
+    "previewEndSeconds": 176.06
   },
   "british-folk-rock": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 152
+    "durationSeconds": 152,
+    "previewEndSeconds": 147.66
   },
   "huaylarsh": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 216
+    "durationSeconds": 216,
+    "previewEndSeconds": 211.14
   },
   "dominican-merengue": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 156
+    "durationSeconds": 156,
+    "previewEndSeconds": 151.54
   },
   "sosso-bala-performance": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 191
+    "durationSeconds": 191,
+    "previewEndSeconds": 186.5
   },
   "noh-hayashi": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 155
+    "durationSeconds": 155,
+    "previewEndSeconds": 150.34
   },
   "nongak": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 192
+    "durationSeconds": 192,
+    "previewEndSeconds": 187.42
   },
   "soca": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 202
+    "durationSeconds": 202,
+    "previewEndSeconds": 197.58
   },
   "nashville-sound": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 225
+    "durationSeconds": 225,
+    "previewEndSeconds": 219.86
   },
   "delta-blues": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 253
+    "durationSeconds": 253,
+    "previewEndSeconds": 248.54
   },
   "chicago-blues": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 221
+    "durationSeconds": 221,
+    "previewEndSeconds": 216.26
   },
   "piedmont-blues": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 218
+    "durationSeconds": 218,
+    "previewEndSeconds": 213.38
   },
   "jump-blues": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 171
+    "durationSeconds": 171,
+    "previewEndSeconds": 165.98
   },
   "early-rnb": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 198
+    "durationSeconds": 198,
+    "previewEndSeconds": 192.82
   },
   "southern-soul": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 185
+    "durationSeconds": 185,
+    "previewEndSeconds": 180.06
   },
   "motown-soul": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 186
+    "durationSeconds": 186,
+    "previewEndSeconds": 181.34
   },
   "philly-soul": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 207
+    "durationSeconds": 207,
+    "previewEndSeconds": 202.5
   },
   "son-cubano": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 183
+    "durationSeconds": 183,
+    "previewEndSeconds": 178.02
   },
   "salsa": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 195
+    "durationSeconds": 195,
+    "previewEndSeconds": 190.22
   },
   "black-gospel": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 214
+    "durationSeconds": 214,
+    "previewEndSeconds": 209.26
   },
   "afrobeats": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 118
+    "durationSeconds": 118,
+    "previewEndSeconds": 113.62
   },
   "jazz-rap": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 261
+    "durationSeconds": 261,
+    "previewEndSeconds": 256.5
   },
   "g-funk": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 111
+    "durationSeconds": 111,
+    "previewEndSeconds": 106.26
   },
   "dominican-bachata": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 190
+    "durationSeconds": 190,
+    "previewEndSeconds": 185.66
   },
   "african-american-spirituals": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 185
+    "durationSeconds": 185,
+    "previewEndSeconds": 179.98
   },
   "jubilee-quartet": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 207
+    "durationSeconds": 207,
+    "previewEndSeconds": 202.22
   },
   "trinidad-calypso": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 196
+    "durationSeconds": 196,
+    "previewEndSeconds": 191.66
   },
   "congolese-rumba": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 222
+    "durationSeconds": 222,
+    "previewEndSeconds": 217.7
   },
   "zanzibar-taarab": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 233
+    "durationSeconds": 233,
+    "previewEndSeconds": 228.42
   },
   "bongo-flava": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 231
+    "durationSeconds": 231,
+    "previewEndSeconds": 225.94
   },
   "grime": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 179
+    "durationSeconds": 179,
+    "previewEndSeconds": 174.18
   },
   "uk-drill": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 193
+    "durationSeconds": 193,
+    "previewEndSeconds": 188.58
   },
   "reggaeton": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 117
+    "durationSeconds": 117,
+    "previewEndSeconds": 112.74
   },
   "latin-trap": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 107
+    "durationSeconds": 107,
+    "previewEndSeconds": 102.06
   },
   "arab-taqsim": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 190
+    "durationSeconds": 190,
+    "previewEndSeconds": 185.1
   },
   "lovers-rock": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 202
+    "durationSeconds": 202,
+    "previewEndSeconds": 196.9
   },
   "rocksteady": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 168
+    "durationSeconds": 168,
+    "previewEndSeconds": 163.62
   },
   "dance-pop": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 158
+    "durationSeconds": 158,
+    "previewEndSeconds": 153.42
   },
   "haitian-konpa": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 245
+    "durationSeconds": 245,
+    "previewEndSeconds": 239.98
   },
   "mauritian-sega-tipik": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 202
+    "durationSeconds": 202,
+    "previewEndSeconds": 197.5
   },
   "rockabilly": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 117
+    "durationSeconds": 117,
+    "previewEndSeconds": 112.7
   },
   "garage-rock": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 177
+    "durationSeconds": 177,
+    "previewEndSeconds": 172.26
   },
   "grunge": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 167
+    "durationSeconds": 167,
+    "previewEndSeconds": 162.22
   },
   "hardcore-punk": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 98
+    "durationSeconds": 98,
+    "previewEndSeconds": 93.7
   },
   "pop-punk": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 100
+    "durationSeconds": 100,
+    "previewEndSeconds": 95.38
   },
   "traditional-heavy-metal": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 206
+    "durationSeconds": 206,
+    "previewEndSeconds": 201.26
   },
   "thrash-metal": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 183
+    "durationSeconds": 183,
+    "previewEndSeconds": 178.1
   },
   "death-metal": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 242
+    "durationSeconds": 242,
+    "previewEndSeconds": 237.62
   },
   "black-metal": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 226
+    "durationSeconds": 226,
+    "previewEndSeconds": 221.26
   },
   "gothic-post-punk": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 187
+    "durationSeconds": 187,
+    "previewEndSeconds": 182.7
   },
   "doom-metal": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 270
+    "durationSeconds": 270,
+    "previewEndSeconds": 265.34
   },
   "hi-nrg": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 176
+    "durationSeconds": 176,
+    "previewEndSeconds": 170.86
   },
   "samba-enredo": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 161
+    "durationSeconds": 161,
+    "previewEndSeconds": 155.86
   },
   "american-folk-revival": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 178
+    "durationSeconds": 178,
+    "previewEndSeconds": 173.58
   },
   "chicago-drill": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 103
+    "durationSeconds": 103,
+    "previewEndSeconds": 98.66
   },
   "gregorian-chant": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 163
+    "durationSeconds": 163,
+    "previewEndSeconds": 158.22
   },
   "cumbia-villera": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 190
+    "durationSeconds": 190,
+    "previewEndSeconds": 185.18
   },
   "son-jarocho": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 195
+    "durationSeconds": 195,
+    "previewEndSeconds": 190.18
   },
   "son-huasteco": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 216
+    "durationSeconds": 216,
+    "previewEndSeconds": 210.86
   },
   "huayno": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 227
+    "durationSeconds": 227,
+    "previewEndSeconds": 222.02
   },
   "rodrigues-sega-tambour": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 191
+    "durationSeconds": 191,
+    "previewEndSeconds": 186.22
   },
   "reunion-maloya": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 113
+    "durationSeconds": 113,
+    "previewEndSeconds": 107.9
   },
   "dancehall": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 121
+    "durationSeconds": 121,
+    "previewEndSeconds": 115.98
   },
   "ndombolo": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 111
+    "durationSeconds": 111,
+    "previewEndSeconds": 106.58
   },
   "zanzibar-kidumbak": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 232
+    "durationSeconds": 232,
+    "previewEndSeconds": 226.82
   },
   "kwaito": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "previewEndSeconds": 114.98
   },
   "flamenco-solea": {
     "model": "Mureka V9",
     "candidate": 1,
-    "durationSeconds": 166
+    "durationSeconds": 166,
+    "previewEndSeconds": 161.7
   },
   "ohangla": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 208
+    "durationSeconds": 208,
+    "previewEndSeconds": 203.58
   },
   "mande-jeli-kora": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 175
+    "durationSeconds": 175,
+    "previewEndSeconds": 170.14
   },
   "uyghur-twelve-muqam": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 205
+    "durationSeconds": 205,
+    "previewEndSeconds": 199.94
   },
   "afrobeat": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 243
+    "durationSeconds": 243,
+    "previewEndSeconds": 238.42
   },
   "singeli": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 162
+    "durationSeconds": 162,
+    "previewEndSeconds": 157.3
   },
   "haitian-rara": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 112
+    "durationSeconds": 112,
+    "previewEndSeconds": 107.58
   },
   "flamenco-bulerias": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 207
+    "durationSeconds": 207,
+    "previewEndSeconds": 202.42
   },
   "iraqi-maqam": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 178
+    "durationSeconds": 178,
+    "previewEndSeconds": 173.14
   },
   "moroccan-al-ala": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 129
+    "durationSeconds": 129,
+    "previewEndSeconds": 124.58
   },
   "algiers-sanaa": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 193
+    "durationSeconds": 193,
+    "previewEndSeconds": 188.46
   },
   "persian-vocal-avaz": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 152
+    "durationSeconds": 152,
+    "previewEndSeconds": 147.38
   },
   "renaissance-sacred-motet": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 158
+    "durationSeconds": 158,
+    "previewEndSeconds": 153.42
   },
   "renaissance-polyphonic-mass": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 184
+    "durationSeconds": 184,
+    "previewEndSeconds": 179.14
   },
   "dhrupad": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 233
+    "durationSeconds": 233,
+    "previewEndSeconds": 227.86
   },
   "khayal": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 246
+    "durationSeconds": 246,
+    "previewEndSeconds": 241.26
   },
   "thumri": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 231
+    "durationSeconds": 231,
+    "previewEndSeconds": 226.74
   },
   "pansori": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 195
+    "durationSeconds": 195,
+    "previewEndSeconds": 190.3
   },
   "kunqu": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 178
+    "durationSeconds": 178,
+    "previewEndSeconds": 173.42
   },
   "peking-opera": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 189
+    "durationSeconds": 189,
+    "previewEndSeconds": 184.46
   },
   "cantonese-opera": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 184
+    "durationSeconds": 184,
+    "previewEndSeconds": 179.42
   },
   "urtiin-duu": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 197
+    "durationSeconds": 197,
+    "previewEndSeconds": 192.58
   },
   "mongolian-khoomei": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 208
+    "durationSeconds": 208,
+    "previewEndSeconds": 203.66
   },
   "ca-tru": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 182
+    "durationSeconds": 182,
+    "previewEndSeconds": 177.18
   },
   "don-ca-tai-tu": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 174
+    "durationSeconds": 174,
+    "previewEndSeconds": 169.06
   },
   "maori-haka": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 78
+    "durationSeconds": 78,
+    "previewEndSeconds": 73.58
   },
   "maori-waiata-a-ringa": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 106
+    "durationSeconds": 106,
+    "previewEndSeconds": 100.82
   },
   "maori-waiata-tangi": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 189
+    "durationSeconds": 189,
+    "previewEndSeconds": 183.9
   },
   "hawaiian-oli": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 193
+    "durationSeconds": 193,
+    "previewEndSeconds": 188.7
   },
   "hula-kahiko": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 192
+    "durationSeconds": 192,
+    "previewEndSeconds": 187.3
   },
   "yolngu-manikay": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 194
+    "durationSeconds": 194,
+    "previewEndSeconds": 189.06
   },
   "yolngu-bunggul": {
     "model": "Mureka V9.5",
     "candidate": 1,
-    "durationSeconds": 177
+    "durationSeconds": 177,
+    "previewEndSeconds": 172.58
   },
   "benga": {
     "model": "Mureka V9",
     "candidate": 1,
-    "durationSeconds": 152
+    "durationSeconds": 152,
+    "previewEndSeconds": 146.78
   },
   "puerto-rican-bomba": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 190
+    "durationSeconds": 190,
+    "previewEndSeconds": 185.66
   },
   "puerto-rican-plena": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 90
+    "durationSeconds": 90,
+    "previewEndSeconds": 85.1
   },
   "puerto-rican-seis": {
     "model": "Mureka V7.6",
     "candidate": 1,
-    "durationSeconds": 198
+    "durationSeconds": 198,
+    "previewEndSeconds": 192.78
   }
 }
